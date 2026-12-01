@@ -1,0 +1,36 @@
+# ==============================================================================
+# .gitignore — Smart Retail Business Operations & Decision Support System
+# Author: Md. Shihab Uddin Chy. (https://github.com/shihab-iiuc)
+# ==============================================================================
+
+# 1. Python Virtual Environments & Bytecode Caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# 2. OS & Editor Metadata
+.DS_Store
+Thumbs.db
+~$*.xlsx
+~$*.docx
+.vscode/
+.idea/
+
+# 3. Uncompressed >85 MB Tables (Included in Repo as Lossless <48 MB .zip/.part Archives!)
+#    GitHub enforces a strict 100 MB per-file push limit (50 MB warning).
+#    All 6 files below are included in the repository as lossless compressed
+#    archives (*.github_archive.zip / *.part*.zip) and restored via:
+#      python python/unpack_github_archives.py   (or rebuilt via python python/pipeline.py)
+data/raw/online_retail_II_combined_raw.csv
+data/processed/clean_retail_transactions.csv
+data/processed/audit_classified_transactions.csv
+data/processed/srob_dss.sqlite
+data/processed/sql_tables/Sales.csv
+powerbi/star_schema/FactSales.csv
+
+# Note: Remove redundant raw zip duplicate since data/raw/online_retail_II.xlsx (43.51 MB) is tracked directly
+data/raw/online_retail_ii.zip

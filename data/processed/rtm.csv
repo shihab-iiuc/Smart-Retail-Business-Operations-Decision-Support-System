@@ -1,0 +1,31 @@
+﻿Requirement_ID,Requirement,Type,Priority,User_Story,Implementation,Phase,Test_Case,Status
+FR-001,Multi-Period Retail Transaction Data Import,Functional,Must Have,US-002,python/load_data.py -> data/raw/online_retail_II_combined_raw.csv,"9, 10",UAT-001,VERIFIED
+FR-002,"Transaction Schema, Data Type & Domain Rule Validation",Functional,Must Have,US-002,python/data_validation.py; canonical_products_master.csv,"9, 10",UAT-002,VERIFIED
+FR-003,Cancelled Transaction & Adjustment Identification,Functional,Must Have,US-003,python/data_cleaning.py -> Returns scope + audit_operations_inventory_adjustments.csv,10,"UAT-003, UAT-004",VERIFIED
+FR-004,Line-Item & Net Revenue Calculation,Functional,Must Have,"US-001, US-003","python/data_cleaning.py + feature_engineering.py (Revenue, Gross_Revenue, Cancelled_Revenue)","10, 11",UAT-005,VERIFIED
+FR-005,Monthly & Quarterly Sales KPI Generation,Functional,Must Have,"US-001, US-005","python/kpi_calculation.py -> kpi_monthly_series.csv, kpi_quarterly_series.csv",16,UAT-006,VERIFIED
+FR-006,Two-Tier Missing Customer ID Treatment (Guest vs. Registered),Functional,Must Have,US-004,python/data_cleaning.py (Customer_ID 0 = Guest); customer_segmentation.py scope filter,"10, 17",UAT-007,VERIFIED
+FR-007,Duplicate Removal & Non-Merchandise StockCode Classification,Functional,Must Have,US-003,"python/data_cleaning.py -> duplicate_records_audit.csv, audit_finance_non_merchandise_fees.csv",10,"UAT-008, UAT-009",VERIFIED
+FR-008,Automated Data Quality & Reconciliation Audit Report,Functional,Must Have,US-002,python/phase9_data_understanding.py; cleaning_reconciliation_report.csv; docs 09 & 10,"9, 10",UAT-010,VERIFIED
+FR-009,Automated Time & Business Feature Engineering,Functional,Must Have,"US-004, US-005",python/feature_engineering.py -> clean_retail_transactions.csv (40 columns),11,UAT-011,VERIFIED
+FR-010,Relational SQL Database Storage (Normalized Schema),Functional,Must Have,US-006,"sql/database_schema.sql, tables.sql, insert_data.sql, views.sql; python/build_sql_database.py -> srob_dss.sqlite","12, 13",UAT-012,VERIFIED
+FR-011,Comprehensive SQL Business Analysis Query Suite,Functional,Must Have,US-006,"sql/sales_analysis.sql, customer_analysis.sql, product_analysis.sql, advanced_analysis.sql; run_phase14_sql_questions.py","13, 14",UAT-013,VERIFIED
+FR-012,Standardized Enterprise KPI Calculation Engine,Functional,Must Have,"US-007, US-011","python/kpi_calculation.py -> kpi_summary.csv, kpi_framework.json",16,UAT-014,VERIFIED
+FR-013,Customer RFM Analysis & Actionable Segmentation,Functional,Must Have,"US-008, US-014","python/customer_segmentation.py -> customer_rfm_segments.csv, rfm_segment_summary.csv",17,UAT-015,VERIFIED
+FR-014,Product Performance 4-Quadrant Matrix & Velocity Analysis,Functional,Must Have,"US-009, US-014","python/product_analysis.py -> product_performance_matrix.csv, product_quadrant_summary.csv",18,UAT-016,VERIFIED
+FR-015,Geographic & Country Market Performance Analysis,Functional,Must Have,US-010,"python/country_analysis.py -> country_market_analysis.csv, country_tier_summary.csv",19,UAT-017,VERIFIED
+FR-016,Multi-Sheet Excel Business Analysis Workbook,Functional,Must Have,US-011,python/build_excel_workbook.py -> excel/Business_Analysis.xlsx (9 sheets),15,UAT-018,VERIFIED
+FR-017,Power BI Star Schema Data Model & DAX Measure Library,Functional,Must Have,"US-007, US-012",python/build_powerbi_star_schema.py -> powerbi/star_schema/*.csv; powerbi/DAX_Measures.dax; verify_dax_measures.py,"20, 22","UAT-019, UAT-020",VERIFIED
+FR-018,Four-Page Interactive Power BI Executive & Operational Dashboard Suite,Functional,Must Have,"US-001, US-007, US-008, US-009, US-010, US-012",documentation/21_Power_BI_Dashboard_Design.md; powerbi/SROB_DSS_Executive_Theme.json; screenshots/PowerBI_Page1-4,21,UAT-021,VERIFIED
+FR-019,Automated Business Alert System,Functional,Should Have,US-013,python/business_alerts.py -> business_alerts.csv,23,UAT-022,VERIFIED
+FR-020,Rule-Based Business Recommendation Engine & One-Command Pipeline Automation,Functional,Should Have,"US-014, US-015",python/recommendation_engine.py; python/pipeline.py,"24, 25","UAT-023, UAT-024",VERIFIED
+NFR-001,Performance — Python ETL Batch Processing Speed,Non-Functional,Must Have,US-015,python/pipeline.py (pipeline_execution_log.json duration),24,UAT-024,VERIFIED
+NFR-002,Performance — SQL Query & Power BI Visual Responsiveness,Non-Functional,Must Have,-,SQLite indexes (build_sql_database.py); star schema single-direction 1:* joins,"13, 20",UAT-013,VERIFIED
+NFR-003,Reliability — Pipeline Fault Tolerance & Idempotency,Non-Functional,Must Have,US-015,"python/pipeline.py (stage try/except, full table rebuild on every run)",24,UAT-024,VERIFIED
+NFR-004,Usability — Executive & Managerial Ease of Use,Non-Functional,Must Have,-,Excel £ formatting & Management_Report sheet; Power BI theme & 4-page layout,"15, 21","UAT-018, UAT-021",VERIFIED
+NFR-005,Maintainability — Modular Codebase & Configuration Centralization,Non-Functional,Must Have,US-015,python/config.py + single-responsibility modules,10–25,UAT-025,VERIFIED
+NFR-006,Scalability — Data Volume & Multi-Year Extensibility,Non-Functional,Should Have,-,Year-agnostic DateKey schema (SQL + star schema),"12, 20",UAT-026,VERIFIED (CONDITIONAL)
+NFR-007,Security — Credential Isolation & Data Privacy,Non-Functional,Must Have,-,No credentials in code; anonymous numeric Customer IDs only,"10, 13",UAT-027,VERIFIED
+NFR-008,Data Accuracy — 100% Raw Record Audit Accounting,Non-Functional,Must Have,-,cleaning_reconciliation_report.csv + duplicate_records_audit.csv,10,UAT-010,VERIFIED
+NFR-009,Data Accuracy — Cross-Platform KPI Reconciliation,Non-Functional,Must Have,-,verify_dax_measures.py; Q01 SQL; kpi_summary.csv; country/star-schema profiles,13–22,"UAT-020, UAT-028",VERIFIED
+NFR-010,Data Accuracy — Deterministic & Reproducible Calculations,Non-Functional,Must Have,-,Fixed RFM reference date (max InvoiceDate + 1 day); deterministic NTILE ordering,17,UAT-028,VERIFIED

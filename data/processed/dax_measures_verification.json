@@ -1,0 +1,233 @@
+{
+  "total_verified_dax_measures": 25,
+  "all_assertions_passed": true,
+  "global_headline_outputs": {
+    "Total Revenue": 18927435.65,
+    "Gross Merchandise Revenue": 19643861.62,
+    "Cancelled Revenue": 716425.97,
+    "Total Orders": 39516,
+    "Cancelled Orders": 7405,
+    "Total Commercial Invoices": 46921,
+    "Gross Units Sold": 11188044,
+    "Net Units Sold": 10720305,
+    "Average Order Value (Gross AOV)": 497.11,
+    "Net Realized AOV": 478.98,
+    "Average Selling Price (ASP)": 1.76,
+    "Total Customers (Active Registered)": 5852,
+    "Customer Count (All Layer 3 Registered)": 5875,
+    "Repeat Customers": 4234,
+    "Repeat Customer %": 72.35,
+    "Average Revenue per Customer (Net)": 2795.39,
+    "Guest Revenue Share %": 13.57,
+    "Cancellation Rate (Revenue Loss %)": 3.65,
+    "Invoice Cancellation Rate %": 15.78,
+    "Nov 2011 Total Revenue": 1427124.54,
+    "Nov 2011 Previous Month Revenue (Oct 2011)": 1061701.22,
+    "Nov 2011 Revenue Growth % (MoM)": 34.42,
+    "Nov 2011 Previous Year Revenue (Nov 2010)": 1394601.8,
+    "Nov 2011 YoY Revenue Growth %": 2.33,
+    "2011-Q4 QoQ Revenue Growth %": 22.59
+  },
+  "measures_catalog": [
+    {
+      "Measure_ID": "DAX-01",
+      "Measure_Name": "Total Revenue",
+      "Display_Folder": "01. Revenue & Basket Economics",
+      "Format_String": "\u00a3#,##0.00",
+      "Verified_Global_Output": "\u00a318,927,435.65",
+      "Simple_Business_Explanation": "Calculates net realized physical merchandise revenue after subtracting cancelled returns (\u00a319,643,861.62 Gross - \u00a3716,425.97 Cancelled = \u00a318,927,435.65 Net), excluding postage and accounting fees."
+    },
+    {
+      "Measure_ID": "DAX-02",
+      "Measure_Name": "Gross Merchandise Revenue",
+      "Display_Folder": "01. Revenue & Basket Economics",
+      "Format_String": "\u00a3#,##0.00",
+      "Verified_Global_Output": "\u00a319,643,861.62",
+      "Simple_Business_Explanation": "Sums gross invoiced sales strictly across Completed physical merchandise orders before return deductions."
+    },
+    {
+      "Measure_ID": "DAX-03",
+      "Measure_Name": "Cancelled Revenue",
+      "Display_Folder": "01. Revenue & Basket Economics",
+      "Format_String": "\u00a3#,##0.00",
+      "Verified_Global_Output": "\u00a3716,425.97",
+      "Simple_Business_Explanation": "Sums the positive pound value lost to 'C'-prefixed customer order cancellations and merchandise returns."
+    },
+    {
+      "Measure_ID": "DAX-04",
+      "Measure_Name": "Average Order Value",
+      "Display_Folder": "01. Revenue & Basket Economics",
+      "Format_String": "\u00a3#,##0.00",
+      "Verified_Global_Output": "\u00a3497.11",
+      "Simple_Business_Explanation": "Divides Gross Merchandise Revenue (\u00a319,643,861.62) by Total Completed Orders (39,516) using DIVIDE() to safely handle zero denominators."
+    },
+    {
+      "Measure_ID": "DAX-05",
+      "Measure_Name": "Net Realized AOV",
+      "Display_Folder": "01. Revenue & Basket Economics",
+      "Format_String": "\u00a3#,##0.00",
+      "Verified_Global_Output": "\u00a3478.98",
+      "Simple_Business_Explanation": "Divides Total Net Revenue (\u00a318,927,435.65) by Total Completed Orders (39,516) to measure net retained revenue per completed order."
+    },
+    {
+      "Measure_ID": "DAX-06",
+      "Measure_Name": "Average Selling Price (ASP)",
+      "Display_Folder": "01. Revenue & Basket Economics",
+      "Format_String": "\u00a3#,##0.00",
+      "Verified_Global_Output": "\u00a31.76",
+      "Simple_Business_Explanation": "Divides Gross Merchandise Revenue (\u00a319,643,861.62) by Gross Units Sold (11,188,044) to show the weighted average selling price per unit."
+    },
+    {
+      "Measure_ID": "DAX-07",
+      "Measure_Name": "% of Global Net Revenue",
+      "Display_Folder": "01. Revenue & Basket Economics",
+      "Format_String": "0.00%",
+      "Verified_Global_Output": "100.00% (UK = 85.43%, Export = 14.57%)",
+      "Simple_Business_Explanation": "Uses ALL(DimCountry, DimProduct, DimCustomer) in the denominator so any sliced country, product, or segment shows its percentage share of total company revenue."
+    },
+    {
+      "Measure_ID": "DAX-08",
+      "Measure_Name": "Total Orders",
+      "Display_Folder": "02. Orders & Unit Volume",
+      "Format_String": "#,##0",
+      "Verified_Global_Output": "39,516",
+      "Simple_Business_Explanation": "Counts unique completed invoice numbers (DISTINCTCOUNT of InvoiceNo) rather than rows so multi-item baskets are counted once."
+    },
+    {
+      "Measure_ID": "DAX-09",
+      "Measure_Name": "Cancelled Orders",
+      "Display_Folder": "02. Orders & Unit Volume",
+      "Format_String": "#,##0",
+      "Verified_Global_Output": "7,405",
+      "Simple_Business_Explanation": "Counts unique 'C'-prefixed cancelled merchandise invoices."
+    },
+    {
+      "Measure_ID": "DAX-10",
+      "Measure_Name": "Total Commercial Invoices",
+      "Display_Folder": "02. Orders & Unit Volume",
+      "Format_String": "#,##0",
+      "Verified_Global_Output": "46,921",
+      "Simple_Business_Explanation": "Counts all unique commercial merchandise invoices (39,516 Completed + 7,405 Cancelled = 46,921)."
+    },
+    {
+      "Measure_ID": "DAX-11",
+      "Measure_Name": "Gross Units Sold",
+      "Display_Folder": "02. Orders & Unit Volume",
+      "Format_String": "#,##0",
+      "Verified_Global_Output": "11,188,044",
+      "Simple_Business_Explanation": "Sums total physical merchandise units shipped on Completed orders."
+    },
+    {
+      "Measure_ID": "DAX-12",
+      "Measure_Name": "Net Units Sold",
+      "Display_Folder": "02. Orders & Unit Volume",
+      "Format_String": "#,##0",
+      "Verified_Global_Output": "10,720,305",
+      "Simple_Business_Explanation": "Sums net physical merchandise units retained after subtracting 467,739 returned units."
+    },
+    {
+      "Measure_ID": "DAX-13",
+      "Measure_Name": "Previous Month Revenue",
+      "Display_Folder": "03. Time Intelligence & Growth",
+      "Format_String": "\u00a3#,##0.00",
+      "Verified_Global_Output": "\u00a31,061,701.22 (in Nov 2011 context)",
+      "Simple_Business_Explanation": "Uses DATEADD(DimDate[Date], -1, MONTH) to fetch Total Net Revenue from the immediately preceding calendar month."
+    },
+    {
+      "Measure_ID": "DAX-14",
+      "Measure_Name": "Revenue Growth %",
+      "Display_Folder": "03. Time Intelligence & Growth",
+      "Format_String": "+0.00%;-0.00%;0.00%",
+      "Verified_Global_Output": "+34.42% MoM (Nov 2011 vs Oct 2011)",
+      "Simple_Business_Explanation": "Calculates Month-over-Month (MoM) percentage revenue change: ([Total Revenue] - [Previous Month Revenue]) / [Previous Month Revenue]."
+    },
+    {
+      "Measure_ID": "DAX-15",
+      "Measure_Name": "Previous Quarter Revenue",
+      "Display_Folder": "03. Time Intelligence & Growth",
+      "Format_String": "\u00a3#,##0.00",
+      "Verified_Global_Output": "\u00a32,389,441.75 (in 2011-Q4 context)",
+      "Simple_Business_Explanation": "Uses DATEADD(DimDate[Date], -1, QUARTER) to fetch Total Net Revenue from the prior calendar quarter."
+    },
+    {
+      "Measure_ID": "DAX-16",
+      "Measure_Name": "QoQ Revenue Growth %",
+      "Display_Folder": "03. Time Intelligence & Growth",
+      "Format_String": "+0.00%;-0.00%;0.00%",
+      "Verified_Global_Output": "+22.59% QoQ (2011-Q4 vs 2011-Q3)",
+      "Simple_Business_Explanation": "Calculates Quarter-over-Quarter percentage revenue change across consecutive quarters."
+    },
+    {
+      "Measure_ID": "DAX-17",
+      "Measure_Name": "Previous Year Revenue",
+      "Display_Folder": "03. Time Intelligence & Growth",
+      "Format_String": "\u00a3#,##0.00",
+      "Verified_Global_Output": "\u00a31,394,601.80 (in Nov 2011 context)",
+      "Simple_Business_Explanation": "Uses SAMEPERIODLASTYEAR(DimDate[Date]) to fetch Total Net Revenue from the exact same month or quarter 1 year earlier."
+    },
+    {
+      "Measure_ID": "DAX-18",
+      "Measure_Name": "YoY Revenue Growth %",
+      "Display_Folder": "03. Time Intelligence & Growth",
+      "Format_String": "+0.00%;-0.00%;0.00%",
+      "Verified_Global_Output": "+2.33% YoY (Nov 2011 vs Nov 2010)",
+      "Simple_Business_Explanation": "Compares current period revenue against the same period last year to remove holiday seasonality bias."
+    },
+    {
+      "Measure_ID": "DAX-19",
+      "Measure_Name": "Total Customers",
+      "Display_Folder": "04. Customers, Loyalty & RFM",
+      "Format_String": "#,##0",
+      "Verified_Global_Output": "5,852",
+      "Simple_Business_Explanation": "Counts unique registered customers (CustomerID > 0) with at least 1 completed merchandise order, strictly excluding Guest ID = 0 per BR-05."
+    },
+    {
+      "Measure_ID": "DAX-20",
+      "Measure_Name": "Customer Count",
+      "Display_Folder": "04. Customers, Loyalty & RFM",
+      "Format_String": "#,##0",
+      "Verified_Global_Output": "5,875 (5,852 Active + 23 Return-Only)",
+      "Simple_Business_Explanation": "Counts unique registered customers (CustomerID > 0) active in any commercial transaction (Sales or Returns) within the current filter selection."
+    },
+    {
+      "Measure_ID": "DAX-21",
+      "Measure_Name": "Repeat Customer %",
+      "Display_Folder": "04. Customers, Loyalty & RFM",
+      "Format_String": "0.00%",
+      "Verified_Global_Output": "72.35% (4,234 / 5,852)",
+      "Simple_Business_Explanation": "Divides Repeat Registered Buyers (4,234 buyers with >= 2 completed orders) by Total Active Registered Buyers (5,852)."
+    },
+    {
+      "Measure_ID": "DAX-22",
+      "Measure_Name": "Average Revenue per Customer",
+      "Display_Folder": "04. Customers, Loyalty & RFM",
+      "Format_String": "\u00a3#,##0.00",
+      "Verified_Global_Output": "\u00a32,795.39 Net (\u00a32,916.71 Gross)",
+      "Simple_Business_Explanation": "Divides Registered Customer Net Merchandise Revenue (\u00a316,358,629.29) by Total Active Registered Customers (5,852)."
+    },
+    {
+      "Measure_ID": "DAX-23",
+      "Measure_Name": "Guest Revenue Share %",
+      "Display_Folder": "04. Customers, Loyalty & RFM",
+      "Format_String": "0.00%",
+      "Verified_Global_Output": "13.57% (\u00a32,568,806.36)",
+      "Simple_Business_Explanation": "Measures the share of total company Net Revenue generated by unregistered Guest checkouts (CustomerID = 0)."
+    },
+    {
+      "Measure_ID": "DAX-24",
+      "Measure_Name": "Cancellation Rate",
+      "Display_Folder": "05. Cancellations & Operations Audit",
+      "Format_String": "0.00%",
+      "Verified_Global_Output": "3.65% (\u00a3716,425.97 / \u00a319,643,861.62)",
+      "Simple_Business_Explanation": "Primary financial cancellation rate: divides Cancelled Merchandise Revenue by Gross Merchandise Revenue."
+    },
+    {
+      "Measure_ID": "DAX-25",
+      "Measure_Name": "Invoice Cancellation Rate %",
+      "Display_Folder": "05. Cancellations & Operations Audit",
+      "Format_String": "0.00%",
+      "Verified_Global_Output": "15.78% (7,405 / 46,921 Invoices)",
+      "Simple_Business_Explanation": "Operational order cancellation frequency: divides Cancelled Merchandise Orders (7,405) by Total Commercial Merchandise Invoices (46,921)."
+    }
+  ]
+}

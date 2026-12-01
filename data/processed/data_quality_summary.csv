@@ -1,0 +1,25 @@
+Metric,Value
+Total Raw Rows (Combined),1067371
+Sheet 1 Rows (Year 2009-2010),525461
+Sheet 2 Rows (Year 2010-2011),541910
+Total Core Columns,8
+Missing Description Rows,4382
+Missing Customer ID Rows,243007
+Missing Customer ID %,22.77%
+Exact Duplicate Rows (Combined),34335
+Unique Invoices (Total),53628
+Unique Cancelled Invoices ('C' prefix),8292
+Unique StockCodes (Raw),5304
+Unique StockCodes (Case-Normalized),5131
+Unique Product Descriptions,5655
+SKUs with Multiple Descriptions,1190
+Unique Registered Customers,5942
+Unique Countries,43
+Date Range Start,2009-12-01 07:45:00
+Date Range End,2011-12-09 12:50:00
+Negative Quantity Rows (Total),22950
+Negative Quantity Rows ('C' Cancellations),19493
+Negative Quantity Rows (Non-'C' Write-Offs),3457
+Zero UnitPrice Rows,6202
+Negative UnitPrice Rows,5
+Non-Merchandise / Accounting Code Rows,5931

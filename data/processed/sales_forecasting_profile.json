@@ -1,0 +1,120 @@
+{
+  "training_window": "2009-12 to 2011-11 (24 Complete Calendar Months)",
+  "partial_month_excluded_from_fit": "2011-12 (Ends Dec 9, 2011: 9 days actual = \u00a3440,399.56 Net / \u00a3614,490.92 Gross)",
+  "overall_24m_monthly_mean_net_rev_gbp": 770293.17,
+  "final_unadjusted_ses_level_gbp": 1079364.31,
+  "final_deseasonalized_ses_level_gbp": 788153.42,
+  "monthly_seasonal_indices": {
+    "1": 0.7683,
+    "2": 0.6652,
+    "3": 0.9291,
+    "4": 0.7259,
+    "5": 0.868,
+    "6": 0.9049,
+    "7": 0.8391,
+    "8": 0.8847,
+    "9": 1.2027,
+    "10": 1.383,
+    "11": 1.8316,
+    "12": 0.9973
+  },
+  "model_accuracy_comparison": [
+    {
+      "Model_Rank": 1,
+      "Model_Name": "Seasonal-Adjusted Exponential Smoothing (SA-ES, alpha=0.35)",
+      "Method_Type": "Deseasonalized SES Level x Monthly Seasonal Index",
+      "Evaluated_Complete_Months": 23,
+      "MAE_GBP": 35706.09,
+      "RMSE_GBP": 46943.2,
+      "MAPE_Pct": 4.85,
+      "Recommended_Use": "Primary Seasonal Budget & Q1/Q4 Inventory Planning Model"
+    },
+    {
+      "Model_Rank": 2,
+      "Model_Name": "3-Month Weighted Moving Average (WMA-3: 0.50/0.30/0.20)",
+      "Method_Type": "Weighted Rolling Mean (Recent Month Weighted 50%)",
+      "Evaluated_Complete_Months": 21,
+      "MAE_GBP": 186579.84,
+      "RMSE_GBP": 245832.55,
+      "MAPE_Pct": 22.91,
+      "Recommended_Use": "Short-Term 30-Day Rolling Trend Tracker"
+    },
+    {
+      "Model_Rank": 3,
+      "Model_Name": "Single Exponential Smoothing (SES, alpha=0.35)",
+      "Method_Type": "Exponentially Weighted Level Smoothing",
+      "Evaluated_Complete_Months": 23,
+      "MAE_GBP": 185546.23,
+      "RMSE_GBP": 244968.45,
+      "MAPE_Pct": 23.3,
+      "Recommended_Use": "Baseline Unadjusted Trend Smoothing Benchmark"
+    },
+    {
+      "Model_Rank": 4,
+      "Model_Name": "3-Month Simple Moving Average (SMA-3)",
+      "Method_Type": "Equal-Weight 3-Month Rolling Average",
+      "Evaluated_Complete_Months": 21,
+      "MAE_GBP": 196018.33,
+      "RMSE_GBP": 265549.72,
+      "MAPE_Pct": 24.04,
+      "Recommended_Use": "Simple Executive Rolling 3-Month Baseline"
+    }
+  ],
+  "horizon_forecasts": [
+    {
+      "year_month": "2011-12",
+      "year": 2011,
+      "month": 12,
+      "month_name": "Dec",
+      "Period_Type": "Partial_Cutoff_Month",
+      "Seasonal_Index": 0.9973,
+      "Actual_Net_Revenue_GBP": 440399.56,
+      "SMA_3_Forecast_GBP": 1166721.83,
+      "WMA_3_Forecast_GBP": 1234340.58,
+      "SES_Forecast_GBP": 1079364.31,
+      "Seasonal_ES_Forecast_GBP": 786025.41
+    },
+    {
+      "year_month": "2012-01",
+      "year": 2012,
+      "month": 1,
+      "month_name": "Jan",
+      "Period_Type": "Out_of_Sample_Forecast",
+      "Seasonal_Index": 0.7683,
+      "Actual_Net_Revenue_GBP": NaN,
+      "SMA_3_Forecast_GBP": 1166721.83,
+      "WMA_3_Forecast_GBP": 1234340.58,
+      "SES_Forecast_GBP": 1079364.31,
+      "Seasonal_ES_Forecast_GBP": 605538.28
+    },
+    {
+      "year_month": "2012-02",
+      "year": 2012,
+      "month": 2,
+      "month_name": "Feb",
+      "Period_Type": "Out_of_Sample_Forecast",
+      "Seasonal_Index": 0.6652,
+      "Actual_Net_Revenue_GBP": NaN,
+      "SMA_3_Forecast_GBP": 1166721.83,
+      "WMA_3_Forecast_GBP": 1234340.58,
+      "SES_Forecast_GBP": 1079364.31,
+      "Seasonal_ES_Forecast_GBP": 524279.66
+    },
+    {
+      "year_month": "2012-03",
+      "year": 2012,
+      "month": 3,
+      "month_name": "Mar",
+      "Period_Type": "Out_of_Sample_Forecast",
+      "Seasonal_Index": 0.9291,
+      "Actual_Net_Revenue_GBP": NaN,
+      "SMA_3_Forecast_GBP": 1166721.83,
+      "WMA_3_Forecast_GBP": 1234340.58,
+      "SES_Forecast_GBP": 1079364.31,
+      "Seasonal_ES_Forecast_GBP": 732273.35
+    }
+  ],
+  "q1_2012_seasonal_es_total_gbp": 1862091.29,
+  "q1_2011_actual_net_rev_gbp": 1757648.75,
+  "q1_2012_vs_q1_2011_projected_yoy_growth_pct": 5.94
+}

@@ -1,0 +1,82 @@
+{
+  "pipeline_name": "SROB-DSS End-to-End Automated Analytics & Reporting Pipeline",
+  "command": "python python/pipeline.py",
+  "status": "SUCCESS",
+  "total_stages": 9,
+  "stages_passed": 9,
+  "total_duration_seconds": 23.17,
+  "stages": [
+    {
+      "stage_number": 1,
+      "stage_name": "Load Data",
+      "module": "python/load_data.py",
+      "status": "PASS",
+      "duration_seconds": 1.72,
+      "output_summary": "Loaded 1,067,371 raw rows across 2 sheets (2009-12-01 to 2011-12-09)."
+    },
+    {
+      "stage_number": 2,
+      "stage_name": "Validate Data",
+      "module": "python/data_validation.py",
+      "status": "PASS",
+      "duration_seconds": 5.74,
+      "output_summary": "Schema valid (8 cols); detected 34,335 exact duplicates, 243,007 missing Customer IDs, 19,494 raw cancelled lines."
+    },
+    {
+      "stage_number": 3,
+      "stage_name": "Clean Data",
+      "module": "python/data_cleaning.py",
+      "status": "PASS",
+      "duration_seconds": 0.0,
+      "output_summary": "Archived 34,335 duplicates; partitioned 1,033,036 rows into Layer 3 Commercial (1,021,254), Ops (6,014), Finance (5,768)."
+    },
+    {
+      "stage_number": 4,
+      "stage_name": "Transform Data",
+      "module": "python/feature_engineering.py",
+      "status": "PASS",
+      "duration_seconds": 0.03,
+      "output_summary": "Engineered 18 temporal & commercial features (33 total columns across 1,021,254 Layer 3 rows)."
+    },
+    {
+      "stage_number": 5,
+      "stage_name": "Calculate KPIs",
+      "module": "python/kpi_calculation.py (+ Phases 17-19)",
+      "status": "PASS",
+      "duration_seconds": 12.49,
+      "output_summary": "Calculated 19 KPIs (\u00a318,927,435.65 Net, \u00a3497.11 Gross AOV, 72.35% Repeat %, 63.16% Retention %), 5,875 Customer RFM rows, 4,738 Product rows, 43 Country rows."
+    },
+    {
+      "stage_number": 6,
+      "stage_name": "Update SQL & Star Schema",
+      "module": "python/build_sql_database.py + verify_dax_measures.py",
+      "status": "PASS",
+      "duration_seconds": 3.09,
+      "output_summary": "Verified 6 SQL tables in srob_dss.sqlite, 5 Power BI Star Schema CSVs (0 orphan FKs), and 25 DAX measures."
+    },
+    {
+      "stage_number": 7,
+      "stage_name": "Generate Excel",
+      "module": "python/build_excel_workbook.py",
+      "status": "PASS",
+      "duration_seconds": 0.0,
+      "output_summary": "Verified 9-sheet Business_Analysis.xlsx (198,050 bytes) with live SUMIFS, COUNTIFS, INDEX/MATCH, IF & charts."
+    },
+    {
+      "stage_number": 8,
+      "stage_name": "Generate Business Alerts",
+      "module": "python/business_alerts.py",
+      "status": "PASS",
+      "duration_seconds": 0.1,
+      "output_summary": "Generated 49 alerts across 4 types (13 Critical, 20 High, 15 Medium, 1 Low)."
+    },
+    {
+      "stage_number": 9,
+      "stage_name": "Generate Summary Report",
+      "module": "python/pipeline.py",
+      "status": "PASS",
+      "duration_seconds": 0.0,
+      "output_summary": "Exported automated_executive_summary_report.md and pipeline_execution_log.json."
+    }
+  ]
+}

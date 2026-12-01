@@ -1,0 +1,115 @@
+{
+  "phase": "Phase 30 \u2014 Final Business Report",
+  "executive_questions": {
+    "1_what_happened": {
+      "raw_rows_ingested": 1067371,
+      "duplicates_removed": 34335,
+      "dec_2010_overlap_inflation_prevented_gbp": 431716.87,
+      "deduplicated_ledger_rows": 1033036,
+      "layer3_commercial_merchandise_rows": 1021254,
+      "gross_merchandise_revenue_gbp": 19643861.62,
+      "cancelled_merchandise_revenue_gbp": 716425.97,
+      "net_merchandise_revenue_gbp": 18927435.65,
+      "full_ledger_net_revenue_gbp": 18855533.7,
+      "annual_breakdown_gbp": {
+        "2009_dec_net": 778343.08,
+        "2010_full_year_net": 9135864.91,
+        "2011_partial_year_net": 9013227.66,
+        "2010_full_year_gross": 9374379.5,
+        "2011_partial_year_gross": 9471580.96,
+        "jan_nov_2010_net": 8377774.41,
+        "jan_nov_2011_net": 8572828.1,
+        "comparable_jan_nov_net_yoy_pct": 2.33,
+        "comparable_jan_nov_gross_yoy_pct": 3.0
+      },
+      "completed_orders": 39516,
+      "cancelled_orders": 7405,
+      "gross_aov_gbp": 497.11,
+      "net_aov_gbp": 478.98,
+      "active_registered_buyers": 5852,
+      "repeat_customer_pct": 72.35,
+      "annual_retention_2010_2011_pct": 63.16,
+      "guest_net_revenue_gbp": 2568806.36,
+      "guest_revenue_share_pct": 13.57
+    },
+    "2_why_did_it_happen": {
+      "repeat_buyer_revenue_share_of_company_net_pct": 83.57,
+      "repeat_vs_onetime_ltv_multiplier": "11.1x (\u00a33,735.81 vs \u00a3335.37)",
+      "vip_segment_buyers": 1327,
+      "vip_segment_net_revenue_gbp": 11409138.6,
+      "vip_share_of_registered_net_pct": 69.73,
+      "top_10_whale_buyers_net_revenue_gbp": 2660068.11,
+      "top_10_whale_share_of_company_net_pct": 14.05,
+      "core_stars_sku_count": 1953,
+      "core_stars_net_revenue_gbp": 17031323.0,
+      "core_stars_revenue_share_pct": 89.98,
+      "abc_class_a_skus": 1037,
+      "abc_class_a_revenue_share_pct": 79.99,
+      "november_seasonal_index": 1.8316,
+      "february_seasonal_index": 0.6652,
+      "export_vs_uk_gross_aov": "\u00a3853.19 vs \u00a3464.32 (1.84x multiplier)"
+    },
+    "3_where_is_the_problem": {
+      "cancellation_revenue_loss_gbp": 716425.97,
+      "cancellation_revenue_rate_pct": 3.65,
+      "cancellation_invoice_rate_pct": 15.78,
+      "top_2_whale_cancellations_gbp": 245653.2,
+      "top_2_whale_share_of_all_cancellations_pct": 34.29,
+      "at_risk_customers_count": 476,
+      "at_risk_historical_net_revenue_gbp": 1327832.69,
+      "lost_customers_count": 1983,
+      "lost_historical_net_revenue_gbp": 741044.37,
+      "dead_stock_quadrant4_skus": 1954,
+      "dead_stock_share_of_catalog_pct": 41.53,
+      "dead_stock_share_of_net_rev_pct": 3.21,
+      "warehouse_damage_writeoff_rows": 3393,
+      "warehouse_damage_writeoff_units": -569314,
+      "uk_domestic_concentration_pct": 85.43,
+      "tier_2_strong_export_yoy_pct": 12.03,
+      "tier_3a_growing_export_yoy_pct": 63.26,
+      "tier_3b_export_pullback_yoy_pct": -39.16
+    },
+    "4_what_should_management_do": {
+      "total_prescribed_recommendations": 24,
+      "distinct_rule_families": 12,
+      "by_priority": {
+        "Critical": 8,
+        "High": 11,
+        "Medium": 5
+      },
+      "q1_2012_seasonal_es_forecast_gbp": 1862091.29,
+      "q1_2012_yoy_projected_growth_pct": 5.94,
+      "q1_overstock_prevented_vs_sma3_gbp": 1638074.2
+    },
+    "5_what_should_be_monitored": {
+      "automated_alerts_triggered": 49,
+      "alerts_by_type": {
+        "Cancellation_Alert": 13,
+        "Customer_Alert": 15,
+        "Product_Alert": 13,
+        "Sales_Alert": 8
+      },
+      "alerts_by_severity": {
+        "Critical": 13,
+        "High": 20,
+        "Low": 1,
+        "Medium": 15
+      },
+      "uat_status": {
+        "PASS": 28,
+        "CONDITIONAL PASS": 1
+      },
+      "rtm_coverage_pct": 100.0,
+      "risk_register_summary": {
+        "total_risks": 16,
+        "by_level": {
+          "High": 6,
+          "Critical": 5,
+          "Medium": 5
+        },
+        "mitigated": 8,
+        "open_monitored": 8
+      }
+    }
+  }
+}

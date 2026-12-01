@@ -1,0 +1,343 @@
+{
+  "rows_and_columns": {
+    "sheet1_rows_2009_2010": 525461,
+    "sheet2_rows_2010_2011": 541910,
+    "combined_raw_rows": 1067371,
+    "column_count": 8,
+    "columns": [
+      "Invoice",
+      "StockCode",
+      "Description",
+      "Quantity",
+      "InvoiceDate",
+      "UnitPrice",
+      "Customer ID",
+      "Country"
+    ]
+  },
+  "data_types": {
+    "Invoice": "str",
+    "StockCode": "str",
+    "Description": "object",
+    "Quantity": "int64",
+    "InvoiceDate": "datetime64[us]",
+    "UnitPrice": "float64",
+    "Customer ID": "float64",
+    "Country": "str"
+  },
+  "missing_values": {
+    "counts": {
+      "Invoice": 0,
+      "StockCode": 0,
+      "Description": 4382,
+      "Quantity": 0,
+      "InvoiceDate": 0,
+      "UnitPrice": 0,
+      "Customer ID": 243007,
+      "Country": 0
+    },
+    "percentages": {
+      "Invoice": 0.0,
+      "StockCode": 0.0,
+      "Description": 0.4105,
+      "Quantity": 0.0,
+      "InvoiceDate": 0.0,
+      "UnitPrice": 0.0,
+      "Customer ID": 22.7669,
+      "Country": 0.0
+    }
+  },
+  "duplicate_rows": {
+    "sheet1_internal_duplicates": 6865,
+    "sheet2_internal_duplicates": 5268,
+    "cross_sheet_overlap_duplicates": 22202,
+    "combined_exact_duplicates": 34335,
+    "duplicate_pct_of_raw": 3.2168,
+    "duplicate_revenue_distortion_gbp": 431716.87
+  },
+  "unique_invoices": {
+    "total_unique_invoices": 53628,
+    "unique_cancelled_invoices_c_prefix": 8292,
+    "unique_non_cancelled_invoices": 45336,
+    "cancelled_line_item_rows": 19494
+  },
+  "unique_products": {
+    "unique_stock_codes_exact": 5304,
+    "unique_stock_codes_case_normalized": 5131,
+    "unique_descriptions_raw": 5655,
+    "skus_with_multiple_descriptions": 1190,
+    "non_merchandise_rows": 5931,
+    "non_merchandise_breakdown": [
+      {
+        "StockCode_Upper": "POST",
+        "Row_Count": 2122,
+        "Net_Value": 112341.0
+      },
+      {
+        "StockCode_Upper": "DOT",
+        "Row_Count": 1446,
+        "Net_Value": 322647.47
+      },
+      {
+        "StockCode_Upper": "M",
+        "Row_Count": 1426,
+        "Net_Value": -82781.27
+      },
+      {
+        "StockCode_Upper": "C2",
+        "Row_Count": 282,
+        "Net_Value": 13386.0
+      },
+      {
+        "StockCode_Upper": "D",
+        "Row_Count": 177,
+        "Net_Value": -13484.539999999999
+      },
+      {
+        "StockCode_Upper": "S",
+        "Row_Count": 104,
+        "Net_Value": -6065.8
+      },
+      {
+        "StockCode_Upper": "BANK CHARGES",
+        "Row_Count": 102,
+        "Net_Value": -35562.629
+      },
+      {
+        "StockCode_Upper": "ADJUST",
+        "Row_Count": 67,
+        "Net_Value": 6835.24
+      },
+      {
+        "StockCode_Upper": "AMAZONFEE",
+        "Row_Count": 43,
+        "Net_Value": -260763.58
+      },
+      {
+        "StockCode_Upper": "GIFT_0001_20",
+        "Row_Count": 29,
+        "Net_Value": 471.06
+      },
+      {
+        "StockCode_Upper": "GIFT_0001_30",
+        "Row_Count": 29,
+        "Net_Value": 610.09
+      },
+      {
+        "StockCode_Upper": "PADS",
+        "Row_Count": 19,
+        "Net_Value": -36.583
+      },
+      {
+        "StockCode_Upper": "CRUK",
+        "Row_Count": 16,
+        "Net_Value": -7933.43
+      },
+      {
+        "StockCode_Upper": "GIFT_0001_10",
+        "Row_Count": 16,
+        "Net_Value": 126.21
+      },
+      {
+        "StockCode_Upper": "TEST001",
+        "Row_Count": 15,
+        "Net_Value": 202.5
+      },
+      {
+        "StockCode_Upper": "GIFT_0001_50",
+        "Row_Count": 8,
+        "Net_Value": 253.59
+      },
+      {
+        "StockCode_Upper": "GIFT_0001_40",
+        "Row_Count": 7,
+        "Net_Value": 166.09
+      },
+      {
+        "StockCode_Upper": "B",
+        "Row_Count": 6,
+        "Net_Value": -147614.08000000002
+      },
+      {
+        "StockCode_Upper": "GIFT_0001_80",
+        "Row_Count": 4,
+        "Net_Value": 0.0
+      },
+      {
+        "StockCode_Upper": "ADJUST2",
+        "Row_Count": 3,
+        "Net_Value": 731.0500000000001
+      },
+      {
+        "StockCode_Upper": "GIFT_0001_70",
+        "Row_Count": 3,
+        "Net_Value": 59.57
+      },
+      {
+        "StockCode_Upper": "GIFT_0001_90",
+        "Row_Count": 2,
+        "Net_Value": 0.0
+      },
+      {
+        "StockCode_Upper": "GIFT_0001_60",
+        "Row_Count": 2,
+        "Net_Value": 0.0
+      },
+      {
+        "StockCode_Upper": "TEST002",
+        "Row_Count": 2,
+        "Net_Value": 1.0
+      },
+      {
+        "StockCode_Upper": "GIFT",
+        "Row_Count": 1,
+        "Net_Value": 0.0
+      }
+    ]
+  },
+  "unique_customers": {
+    "unique_registered_customers": 5942,
+    "missing_customer_id_rows": 243007,
+    "missing_customer_id_pct": 22.7669,
+    "missing_customer_valid_sales_rows": 236121,
+    "missing_customer_valid_gross_revenue_gbp": 3229165.39
+  },
+  "countries": {
+    "unique_country_count": 43,
+    "country_row_distribution": {
+      "United Kingdom": 981330,
+      "EIRE": 17866,
+      "Germany": 17624,
+      "France": 14330,
+      "Netherlands": 5140,
+      "Spain": 3811,
+      "Switzerland": 3189,
+      "Belgium": 3123,
+      "Portugal": 2620,
+      "Australia": 1913,
+      "Channel Islands": 1664,
+      "Italy": 1534,
+      "Norway": 1455,
+      "Sweden": 1364,
+      "Cyprus": 1176,
+      "Finland": 1049,
+      "Austria": 938,
+      "Denmark": 817,
+      "Unspecified": 756,
+      "Greece": 663,
+      "Japan": 582,
+      "USA": 535,
+      "Poland": 535,
+      "United Arab Emirates": 500,
+      "Israel": 371,
+      "Hong Kong": 364,
+      "Singapore": 346,
+      "Malta": 299,
+      "Iceland": 253,
+      "Canada": 228,
+      "Lithuania": 189,
+      "RSA": 169,
+      "Bahrain": 126,
+      "Brazil": 94,
+      "Thailand": 76,
+      "Korea": 63,
+      "European Community": 61,
+      "Lebanon": 58,
+      "West Indies": 54,
+      "Bermuda": 34,
+      "Nigeria": 32,
+      "Czech Republic": 30,
+      "Saudi Arabia": 10
+    }
+  },
+  "date_range": {
+    "sheet1_min": "2009-12-01 07:45:00",
+    "sheet1_max": "2010-12-09 20:01:00",
+    "sheet2_min": "2010-12-01 08:26:00",
+    "sheet2_max": "2011-12-09 12:50:00",
+    "combined_min": "2009-12-01 07:45:00",
+    "combined_max": "2011-12-09 12:50:00",
+    "total_calendar_days": 739
+  },
+  "negative_and_zero_quantities": {
+    "negative_quantity_rows_total": 22950,
+    "zero_quantity_rows_total": 0,
+    "negative_quantity_in_c_cancelled_invoices": 19493,
+    "negative_quantity_in_non_c_inventory_adjustments": 3457,
+    "positive_quantity_in_c_cancelled_invoices": 1
+  },
+  "zero_and_negative_prices": {
+    "zero_price_rows_total": 6202,
+    "negative_price_rows_total": 5,
+    "negative_price_records": [
+      {
+        "Invoice": "A506401",
+        "StockCode": "B",
+        "Description": "Adjust bad debt",
+        "Quantity": "1",
+        "InvoiceDate": "2010-04-29 13:36:00",
+        "UnitPrice": "-53594.36",
+        "Customer ID": "nan",
+        "Country": "United Kingdom"
+      },
+      {
+        "Invoice": "A516228",
+        "StockCode": "B",
+        "Description": "Adjust bad debt",
+        "Quantity": "1",
+        "InvoiceDate": "2010-07-19 11:24:00",
+        "UnitPrice": "-44031.79",
+        "Customer ID": "nan",
+        "Country": "United Kingdom"
+      },
+      {
+        "Invoice": "A528059",
+        "StockCode": "B",
+        "Description": "Adjust bad debt",
+        "Quantity": "1",
+        "InvoiceDate": "2010-10-20 12:04:00",
+        "UnitPrice": "-38925.87",
+        "Customer ID": "nan",
+        "Country": "United Kingdom"
+      },
+      {
+        "Invoice": "A563186",
+        "StockCode": "B",
+        "Description": "Adjust bad debt",
+        "Quantity": "1",
+        "InvoiceDate": "2011-08-12 14:51:00",
+        "UnitPrice": "-11062.06",
+        "Customer ID": "nan",
+        "Country": "United Kingdom"
+      },
+      {
+        "Invoice": "A563187",
+        "StockCode": "B",
+        "Description": "Adjust bad debt",
+        "Quantity": "1",
+        "InvoiceDate": "2011-08-12 14:52:00",
+        "UnitPrice": "-11062.06",
+        "Customer ID": "nan",
+        "Country": "United Kingdom"
+      }
+    ]
+  },
+  "row_accounting_partition": {
+    "raw_total_rows": 1067371,
+    "exact_duplicate_rows_removed": 34335,
+    "deduplicated_total_rows": 1033036,
+    "valid_completed_sales_rows_all": 1007913,
+    "valid_completed_merchandise_rows": 1003340,
+    "valid_completed_non_merch_rows": 4573,
+    "valid_cancelled_rows_all": 19104,
+    "valid_cancelled_merchandise_rows": 17914,
+    "valid_cancelled_non_merch_rows": 1190,
+    "inventory_and_price_adjustment_rows": 6019,
+    "gross_revenue_all_completed_gbp": 20476260.45,
+    "cancelled_revenue_all_gbp": -1462050.61,
+    "net_revenue_all_gbp": 19014209.84,
+    "gross_revenue_merchandise_only_gbp": 19643861.62,
+    "cancelled_revenue_merchandise_only_gbp": -716425.97,
+    "net_revenue_merchandise_only_gbp": 18927435.65
+  }
+}

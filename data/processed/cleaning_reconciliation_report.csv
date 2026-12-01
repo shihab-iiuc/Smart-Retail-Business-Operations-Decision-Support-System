@@ -1,0 +1,16 @@
+Analytics_Scope,TransactionType,InvoiceStatus,CustomerType,Is_Merchandise,Row_Count,Unique_Invoices,Total_Units,Total_Revenue_GBP
+Finance,Non_Merchandise_Charge,Completed,Registered,0,2846,2783,15214,306221.55
+Finance,Non_Merchandise_Charge,Completed,Guest,0,1726,1623,1889,515115.22
+Finance,Non_Merchandise_Credit,Cancelled,Registered,0,804,741,-8684,-374859.55
+Finance,Non_Merchandise_Credit,Cancelled,Guest,0,386,284,-396,-370765.09
+Finance,Bad_Debt_Accounting_Adj,Accounting_Adjustment,N/A,0,6,6,6,-147614.08
+Operations,Warehouse_Damage_WriteOff,Inventory_Adjustment,N/A,1,3392,3392,-569305,0.0
+Operations,Zero_Price_Promo_Or_Adjustment,Inventory_Adjustment,N/A,1,2511,1887,228907,0.0
+Operations,Zero_Price_Promo_Or_Adjustment,Inventory_Adjustment,Registered,1,60,51,14735,0.0
+Operations,Zero_Price_Promo_Or_Adjustment,Inventory_Adjustment,N/A,0,40,40,7099,0.0
+Operations,Zero_Price_Promo_Or_Adjustment,Inventory_Adjustment,Registered,0,10,10,18,0.0
+Operations,Warehouse_Damage_WriteOff,Inventory_Adjustment,N/A,0,1,1,-9,0.0
+Returns,Customer_Return,Cancelled,Registered,1,17586,7282,-464292,-709953.43
+Returns,Guest_Return,Cancelled,Guest,1,328,123,-3447,-6472.54
+Sales,Normal_Sale,Completed,Registered,1,776579,36594,10498738,17068582.72
+Sales,Guest_Sale,Completed,Guest,1,226761,2922,689306,2575278.9

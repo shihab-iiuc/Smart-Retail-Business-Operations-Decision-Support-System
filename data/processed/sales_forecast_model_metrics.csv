@@ -1,0 +1,5 @@
+Model_Rank,Model_Name,Method_Type,Evaluated_Complete_Months,MAE_GBP,RMSE_GBP,MAPE_Pct,Recommended_Use
+1,"Seasonal-Adjusted Exponential Smoothing (SA-ES, alpha=0.35)",Deseasonalized SES Level x Monthly Seasonal Index,23,35706.09,46943.2,4.85,Primary Seasonal Budget & Q1/Q4 Inventory Planning Model
+2,3-Month Weighted Moving Average (WMA-3: 0.50/0.30/0.20),Weighted Rolling Mean (Recent Month Weighted 50%),21,186579.84,245832.55,22.91,Short-Term 30-Day Rolling Trend Tracker
+3,"Single Exponential Smoothing (SES, alpha=0.35)",Exponentially Weighted Level Smoothing,23,185546.23,244968.45,23.3,Baseline Unadjusted Trend Smoothing Benchmark
+4,3-Month Simple Moving Average (SMA-3),Equal-Weight 3-Month Rolling Average,21,196018.33,265549.72,24.04,Simple Executive Rolling 3-Month Baseline

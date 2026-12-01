@@ -1,0 +1,288 @@
+// ============================================================================
+// PHASE 22: POWER BI DAX MEASURE LIBRARY (DAX_Measures.dax)
+// Project: Smart Retail Business Operations & Decision Support System (SROB-DSS)
+// Target Table: _Measures (Dedicated Disconnected Measure Group Table)
+// Star Schema Tables: FactSales, DimDate, DimCustomer, DimProduct, DimCountry
+// Total Measures: 25 Production DAX Measures across 5 Display Folders
+// ============================================================================
+
+
+// ============================================================================
+// DISPLAY FOLDER 01: REVENUE & BASKET ECONOMICS (AOV & ASP)
+// ============================================================================
+
+// [DAX-01] Total Revenue (Net Realized Merchandise Revenue = £18,927,435.65)
+// Business Rule BR-04 & BR-08: Sums signed NetRevenue across physical merchandise
+// sales and returns (Completed Gross £19,643,861.62 - Cancelled £716,425.97).
+Total Revenue = 
+CALCULATE(
+    SUM( FactSales[NetRevenue] ),
+    FactSales[IsMerchandise] = 1,
+    FactSales[AnalyticsScope] IN { "Sales", "Returns" }
+)
+
+// [DAX-02] Gross Merchandise Revenue (Completed Sales = £19,643,861.62)
+// Sums GrossRevenue strictly for Completed physical merchandise orders.
+Gross Merchandise Revenue = 
+CALCULATE(
+    SUM( FactSales[GrossRevenue] ),
+    FactSales[IsMerchandise] = 1,
+    FactSales[InvoiceStatus] = "Completed"
+)
+
+// [DAX-03] Cancelled Revenue (Merchandise Return Loss = £716,425.97)
+// Sums positive CancelledRevenue magnitude for 'C'-prefixed cancelled merchandise lines.
+Cancelled Revenue = 
+CALCULATE(
+    SUM( FactSales[CancelledRevenue] ),
+    FactSales[IsMerchandise] = 1,
+    FactSales[InvoiceStatus] = "Cancelled"
+)
+
+// [DAX-04] Average Order Value (Gross AOV = £497.11)
+// Divides Gross Merchandise Revenue (£19,643,861.62) by Total Completed Orders (39,516).
+Average Order Value = 
+DIVIDE(
+    [Gross Merchandise Revenue],
+    [Total Orders],
+    0
+)
+
+// [DAX-05] Net Realized AOV (£478.98)
+// Divides Total Net Revenue (£18,927,435.65) by Total Completed Orders (39,516).
+Net Realized AOV = 
+DIVIDE(
+    [Total Revenue],
+    [Total Orders],
+    0
+)
+
+// [DAX-06] Average Selling Price (ASP = £1.76 / Unit)
+// Divides Gross Merchandise Revenue (£19,643,861.62) by Gross Units Sold (11,188,044).
+Average Selling Price (ASP) = 
+DIVIDE(
+    [Gross Merchandise Revenue],
+    [Gross Units Sold],
+    0
+)
+
+// [DAX-07] % of Global Net Revenue
+// Calculates each Country, Product, or Segment's share of Total Revenue, ignoring
+// filters on DimCountry, DimProduct, and DimCustomer while respecting DimDate filters.
+% of Global Net Revenue = 
+VAR CurrentNetRevenue = [Total Revenue]
+VAR AllMarketsNetRevenue =
+    CALCULATE(
+        [Total Revenue],
+        ALL( DimCountry ),
+        ALL( DimProduct ),
+        ALL( DimCustomer )
+    )
+RETURN
+    DIVIDE( CurrentNetRevenue, AllMarketsNetRevenue, 0 )
+
+
+// ============================================================================
+// DISPLAY FOLDER 02: ORDERS & UNIT VOLUME
+// ============================================================================
+
+// [DAX-08] Total Orders (Completed Merchandise Orders = 39,516)
+// Counts distinct completed invoice numbers containing physical merchandise.
+Total Orders = 
+CALCULATE(
+    DISTINCTCOUNT( FactSales[InvoiceNo] ),
+    FactSales[IsMerchandise] = 1,
+    FactSales[InvoiceStatus] = "Completed"
+)
+
+// [DAX-09] Cancelled Orders (Cancelled Merchandise Invoices = 7,405)
+// Counts distinct 'C'-prefixed cancelled merchandise invoices.
+Cancelled Orders = 
+CALCULATE(
+    DISTINCTCOUNT( FactSales[InvoiceNo] ),
+    FactSales[IsMerchandise] = 1,
+    FactSales[InvoiceStatus] = "Cancelled"
+)
+
+// [DAX-10] Total Commercial Invoices (Completed + Cancelled = 46,921)
+// Counts all distinct commercial merchandise invoices (39,516 Completed + 7,405 Cancelled).
+Total Commercial Invoices = 
+CALCULATE(
+    DISTINCTCOUNT( FactSales[InvoiceNo] ),
+    FactSales[IsMerchandise] = 1,
+    FactSales[AnalyticsScope] IN { "Sales", "Returns" }
+)
+
+// [DAX-11] Gross Units Sold (11,188,044 Units)
+// Total physical merchandise units dispatched on Completed orders.
+Gross Units Sold = 
+CALCULATE(
+    SUM( FactSales[Quantity] ),
+    FactSales[IsMerchandise] = 1,
+    FactSales[InvoiceStatus] = "Completed"
+)
+
+// [DAX-12] Net Units Sold (10,720,305 Units)
+// Net physical merchandise units retained after subtracting 467,739 returned units.
+Net Units Sold = 
+CALCULATE(
+    SUM( FactSales[Quantity] ),
+    FactSales[IsMerchandise] = 1,
+    FactSales[AnalyticsScope] IN { "Sales", "Returns" }
+)
+
+
+// ============================================================================
+// DISPLAY FOLDER 03: TIME INTELLIGENCE & GROWTH (MoM, QoQ, YoY)
+// ============================================================================
+
+// [DAX-13] Previous Month Revenue
+// Shifts the active DimDate filter context backward by 1 month using DATEADD.
+Previous Month Revenue = 
+CALCULATE(
+    [Total Revenue],
+    DATEADD( DimDate[Date], -1, MONTH )
+)
+
+// [DAX-14] Revenue Growth % (MoM Revenue Growth %)
+// Percentage change from Previous Month Revenue to current month Total Revenue.
+Revenue Growth % = 
+VAR CurrentMonthRev = [Total Revenue]
+VAR PrevMonthRev = [Previous Month Revenue]
+RETURN
+    IF(
+        NOT ISBLANK( PrevMonthRev ) && PrevMonthRev > 0,
+        DIVIDE( CurrentMonthRev - PrevMonthRev, PrevMonthRev ),
+        BLANK()
+    )
+
+// [DAX-15] Previous Quarter Revenue
+// Shifts the active DimDate filter context backward by 1 quarter using DATEADD.
+Previous Quarter Revenue = 
+CALCULATE(
+    [Total Revenue],
+    DATEADD( DimDate[Date], -1, QUARTER )
+)
+
+// [DAX-16] QoQ Revenue Growth %
+// Percentage change from Previous Quarter Revenue to current quarter Total Revenue.
+QoQ Revenue Growth % = 
+VAR CurrentQtrRev = [Total Revenue]
+VAR PrevQtrRev = [Previous Quarter Revenue]
+RETURN
+    IF(
+        NOT ISBLANK( PrevQtrRev ) && PrevQtrRev > 0,
+        DIVIDE( CurrentQtrRev - PrevQtrRev, PrevQtrRev ),
+        BLANK()
+    )
+
+// [DAX-17] Previous Year Revenue
+// Shifts the active DimDate filter context backward by 1 full year (SAMEPERIODLASTYEAR).
+Previous Year Revenue = 
+CALCULATE(
+    [Total Revenue],
+    SAMEPERIODLASTYEAR( DimDate[Date] )
+)
+
+// [DAX-18] YoY Revenue Growth %
+// Year-over-Year percentage revenue growth compared to the same period in the prior year.
+YoY Revenue Growth % = 
+VAR CurrentYrRev = [Total Revenue]
+VAR PrevYrRev = [Previous Year Revenue]
+RETURN
+    IF(
+        NOT ISBLANK( PrevYrRev ) && PrevYrRev > 0,
+        DIVIDE( CurrentYrRev - PrevYrRev, PrevYrRev ),
+        BLANK()
+    )
+
+
+// ============================================================================
+// DISPLAY FOLDER 04: CUSTOMERS, LOYALTY & RFM INTELLIGENCE
+// ============================================================================
+
+// [DAX-19] Total Customers (Active Registered Buyers = 5,852)
+// Business Rule BR-05: Counts distinct registered customers (CustomerID > 0)
+// with at least 1 completed merchandise order, strictly excluding Guest ID = 0.
+Total Customers = 
+CALCULATE(
+    DISTINCTCOUNT( FactSales[CustomerID] ),
+    FactSales[IsMerchandise] = 1,
+    FactSales[InvoiceStatus] = "Completed",
+    FactSales[CustomerID] > 0
+)
+
+// [DAX-20] Customer Count (Context-Responsive Registered Customer Count = 5,875 in Commercial Layer)
+// Counts distinct registered customers (CustomerID > 0) in the active visual context
+// (including the 23 return-only accounts when viewing all commercial rows, or 5,832 in RFM).
+Customer Count = 
+CALCULATE(
+    DISTINCTCOUNT( FactSales[CustomerID] ),
+    FactSales[IsMerchandise] = 1,
+    FactSales[AnalyticsScope] IN { "Sales", "Returns" },
+    FactSales[CustomerID] > 0
+)
+
+// [DAX-21] Repeat Customer % (72.35% = 4,234 Repeat / 5,852 Active Registered Buyers)
+// Business Rule BR-09: Percentage of active registered buyers who have placed >= 2
+// completed merchandise orders.
+Repeat Customer % = 
+VAR TotalActiveRegCustomers = [Total Customers]
+VAR RepeatRegCustomers =
+    CALCULATE(
+        DISTINCTCOUNT( FactSales[CustomerID] ),
+        FactSales[IsMerchandise] = 1,
+        FactSales[InvoiceStatus] = "Completed",
+        FactSales[CustomerID] > 0,
+        DimCustomer[CustomerLoyaltyType] = "Repeat"
+    )
+RETURN
+    DIVIDE( RepeatRegCustomers, TotalActiveRegCustomers, 0 )
+
+// [DAX-22] Average Revenue per Customer (Net LTV = £2,795.39 | Gross = £2,916.71)
+// Calculates net realized merchandise revenue per active registered customer
+// (£16,358,629.29 Registered Net Revenue / 5,852 Active Registered Buyers).
+Average Revenue per Customer = 
+VAR RegisteredNetRevenue =
+    CALCULATE(
+        [Total Revenue],
+        FactSales[CustomerID] > 0
+    )
+RETURN
+    DIVIDE( RegisteredNetRevenue, [Total Customers], 0 )
+
+// [DAX-23] Guest Revenue Share % (13.57% = £2,568,806.36 / £18,927,435.65)
+// Business Rule BR-05: Share of total company Net Revenue generated by Guest checkouts (ID = 0).
+Guest Revenue Share % = 
+VAR GuestNetRevenue =
+    CALCULATE(
+        [Total Revenue],
+        FactSales[CustomerID] = 0
+    )
+RETURN
+    DIVIDE( GuestNetRevenue, [Total Revenue], 0 )
+
+
+// ============================================================================
+// DISPLAY FOLDER 05: CANCELLATIONS, RETURNS & OPERATIONS AUDIT
+// ============================================================================
+
+// [DAX-24] Cancellation Rate (Revenue Cancellation Loss Rate % = 3.65%)
+// Primary financial cancellation KPI: Cancelled Merchandise Revenue (£716,425.97)
+// divided by Gross Merchandise Revenue (£19,643,861.62).
+Cancellation Rate = 
+DIVIDE(
+    [Cancelled Revenue],
+    [Gross Merchandise Revenue],
+    0
+)
+
+// [DAX-25] Invoice Cancellation Rate % (15.78% = 7,405 / 46,921)
+// Secondary operational cancellation KPI: Cancelled Merchandise Orders (7,405)
+// divided by Total Commercial Merchandise Invoices (46,921).
+Invoice Cancellation Rate % = 
+DIVIDE(
+    [Cancelled Orders],
+    [Total Commercial Invoices],
+    0
+)

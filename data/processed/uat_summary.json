@@ -1,0 +1,14 @@
+{
+  "total_test_cases": 29,
+  "status_counts": {
+    "PASS": 28,
+    "CONDITIONAL PASS": 1
+  },
+  "by_priority": {
+    "High": 13,
+    "Critical": 12,
+    "Medium": 3,
+    "Low": 1
+  },
+  "failed_test_ids": []
+}

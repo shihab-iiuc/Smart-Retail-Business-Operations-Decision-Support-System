@@ -1,0 +1,45 @@
+{
+  "name": "SROB-DSS Executive Slate & Cobalt Theme",
+  "dataColors": [
+    "#1E40AF",
+    "#0F766E",
+    "#2563EB",
+    "#D97706",
+    "#E11D48",
+    "#6D28D9",
+    "#15803D",
+    "#64748B"
+  ],
+  "background": "#F1F5F9",
+  "foreground": "#0F172A",
+  "tableAccent": "#1E40AF",
+  "good": "#15803D",
+  "neutral": "#D97706",
+  "bad": "#E11D48",
+  "maximum": "#1E40AF",
+  "center": "#3B82F6",
+  "minimum": "#DBEAFE",
+  "null": "#94A3B8",
+  "textClasses": {
+    "callout": {
+      "fontSize": 22,
+      "fontFace": "Segoe UI Bold",
+      "color": "#0F172A"
+    },
+    "title": {
+      "fontSize": 12,
+      "fontFace": "Segoe UI Bold",
+      "color": "#0F172A"
+    },
+    "header": {
+      "fontSize": 10,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#1E293B"
+    },
+    "label": {
+      "fontSize": 9,
+      "fontFace": "Segoe UI",
+      "color": "#475569"
+    }
+  }
+}

@@ -1,0 +1,3120 @@
+{
+  "Q01": {
+    "title": "What is total revenue (Gross, Cancelled, and Net Realized Merchandise Revenue vs. Full Ledger Reconciliation)?",
+    "business_question": "What is the company's total Gross Revenue, Cancelled Revenue Loss, and Net Realized Revenue for core physical retail merchandise, and how does it reconcile with non-merchandise fees and warehouse adjustments?",
+    "row_count": 3,
+    "results": [
+      {
+        "business_layer": "1. Core Retail Merchandise (Sales + Returns)",
+        "line_item_rows": 1027217,
+        "unique_invoices": 52155,
+        "gross_revenue_gbp": 19643861.62,
+        "cancelled_revenue_gbp": 716425.97,
+        "net_revenue_gbp": 18927435.65
+      },
+      {
+        "business_layer": "2. Non-Merchandise Fees & Bad Debt (Postage/Manual/Amazon/B)",
+        "line_item_rows": 5768,
+        "unique_invoices": 5437,
+        "gross_revenue_gbp": 821336.77,
+        "cancelled_revenue_gbp": 746371.78,
+        "net_revenue_gbp": -71901.95
+      },
+      {
+        "business_layer": "3. Internal Warehouse Inventory Adjustments (\u00a30 Write-Offs)",
+        "line_item_rows": 51,
+        "unique_invoices": 51,
+        "gross_revenue_gbp": 0.0,
+        "cancelled_revenue_gbp": 0.0,
+        "net_revenue_gbp": 0.0
+      }
+    ]
+  },
+  "Q02": {
+    "title": "What are monthly sales across the entire 25-month operating timeline?",
+    "business_question": "What are the monthly Gross Revenue, Cancelled Revenue, Net Revenue, and Completed Order counts for every month from December 2009 to December 2011?",
+    "row_count": 25,
+    "results": [
+      {
+        "year_month": "2009-12",
+        "year": 2009,
+        "month_name": "Dec",
+        "completed_orders": 1666,
+        "active_reg_customers": 951,
+        "gross_units_sold": 425218,
+        "gross_revenue_gbp": 797901.16,
+        "cancelled_revenue_gbp": 19558.08,
+        "net_revenue_gbp": 778343.08
+      },
+      {
+        "year_month": "2010-01",
+        "year": 2010,
+        "month_name": "Jan",
+        "completed_orders": 1049,
+        "active_reg_customers": 701,
+        "gross_units_sold": 390412,
+        "gross_revenue_gbp": 612297.42,
+        "cancelled_revenue_gbp": 7465.63,
+        "net_revenue_gbp": 604831.79
+      },
+      {
+        "year_month": "2010-02",
+        "year": 2010,
+        "month_name": "Feb",
+        "completed_orders": 1189,
+        "active_reg_customers": 771,
+        "gross_units_sold": 381620,
+        "gross_revenue_gbp": 537909.67,
+        "cancelled_revenue_gbp": 12575.44,
+        "net_revenue_gbp": 525334.23
+      },
+      {
+        "year_month": "2010-03",
+        "year": 2010,
+        "month_name": "Mar",
+        "completed_orders": 1647,
+        "active_reg_customers": 1051,
+        "gross_units_sold": 525042,
+        "gross_revenue_gbp": 761705.98,
+        "cancelled_revenue_gbp": 9603.85,
+        "net_revenue_gbp": 752102.13
+      },
+      {
+        "year_month": "2010-04",
+        "year": 2010,
+        "month_name": "Apr",
+        "completed_orders": 1435,
+        "active_reg_customers": 939,
+        "gross_units_sold": 366065,
+        "gross_revenue_gbp": 646340.93,
+        "cancelled_revenue_gbp": 10025.26,
+        "net_revenue_gbp": 636315.67
+      },
+      {
+        "year_month": "2010-05",
+        "year": 2010,
+        "month_name": "May",
+        "completed_orders": 1484,
+        "active_reg_customers": 965,
+        "gross_units_sold": 395438,
+        "gross_revenue_gbp": 643492.03,
+        "cancelled_revenue_gbp": 37192.89,
+        "net_revenue_gbp": 606299.14
+      },
+      {
+        "year_month": "2010-06",
+        "year": 2010,
+        "month_name": "Jun",
+        "completed_orders": 1612,
+        "active_reg_customers": 1034,
+        "gross_units_sold": 406238,
+        "gross_revenue_gbp": 696583.19,
+        "cancelled_revenue_gbp": 26336.86,
+        "net_revenue_gbp": 670246.33
+      },
+      {
+        "year_month": "2010-07",
+        "year": 2010,
+        "month_name": "Jul",
+        "completed_orders": 1507,
+        "active_reg_customers": 924,
+        "gross_units_sold": 337556,
+        "gross_revenue_gbp": 632994.32,
+        "cancelled_revenue_gbp": 17132.73,
+        "net_revenue_gbp": 615861.59
+      },
+      {
+        "year_month": "2010-08",
+        "year": 2010,
+        "month_name": "Aug",
+        "completed_orders": 1402,
+        "active_reg_customers": 910,
+        "gross_units_sold": 471931,
+        "gross_revenue_gbp": 674037.72,
+        "cancelled_revenue_gbp": 12397.6,
+        "net_revenue_gbp": 661640.12
+      },
+      {
+        "year_month": "2010-09",
+        "year": 2010,
+        "month_name": "Sep",
+        "completed_orders": 1789,
+        "active_reg_customers": 1136,
+        "gross_units_sold": 583366,
+        "gross_revenue_gbp": 869243.12,
+        "cancelled_revenue_gbp": 27686.42,
+        "net_revenue_gbp": 841556.7
+      },
+      {
+        "year_month": "2010-10",
+        "year": 2010,
+        "month_name": "Oct",
+        "completed_orders": 2244,
+        "active_reg_customers": 1492,
+        "gross_units_sold": 619511,
+        "gross_revenue_gbp": 1094435.98,
+        "cancelled_revenue_gbp": 25451.07,
+        "net_revenue_gbp": 1068984.91
+      },
+      {
+        "year_month": "2010-11",
+        "year": 2010,
+        "month_name": "Nov",
+        "completed_orders": 2719,
+        "active_reg_customers": 1606,
+        "gross_units_sold": 724263,
+        "gross_revenue_gbp": 1429700.78,
+        "cancelled_revenue_gbp": 35098.98,
+        "net_revenue_gbp": 1394601.8
+      },
+      {
+        "year_month": "2010-12",
+        "year": 2010,
+        "month_name": "Dec",
+        "completed_orders": 1550,
+        "active_reg_customers": 884,
+        "gross_units_sold": 357529,
+        "gross_revenue_gbp": 775638.36,
+        "cancelled_revenue_gbp": 17547.86,
+        "net_revenue_gbp": 758090.5
+      },
+      {
+        "year_month": "2011-01",
+        "year": 2011,
+        "month_name": "Jan",
+        "completed_orders": 1081,
+        "active_reg_customers": 739,
+        "gross_units_sold": 386738,
+        "gross_revenue_gbp": 670380.24,
+        "cancelled_revenue_gbp": 91525.05,
+        "net_revenue_gbp": 578855.19
+      },
+      {
+        "year_month": "2011-02",
+        "year": 2011,
+        "month_name": "Feb",
+        "completed_orders": 1093,
+        "active_reg_customers": 757,
+        "gross_units_sold": 282627,
+        "gross_revenue_gbp": 507799.87,
+        "cancelled_revenue_gbp": 8335.52,
+        "net_revenue_gbp": 499464.35
+      },
+      {
+        "year_month": "2011-03",
+        "year": 2011,
+        "month_name": "Mar",
+        "completed_orders": 1440,
+        "active_reg_customers": 973,
+        "gross_units_sold": 376182,
+        "gross_revenue_gbp": 689833.51,
+        "cancelled_revenue_gbp": 10504.3,
+        "net_revenue_gbp": 679329.21
+      },
+      {
+        "year_month": "2011-04",
+        "year": 2011,
+        "month_name": "Apr",
+        "completed_orders": 1235,
+        "active_reg_customers": 853,
+        "gross_units_sold": 307650,
+        "gross_revenue_gbp": 515377.99,
+        "cancelled_revenue_gbp": 33316.06,
+        "net_revenue_gbp": 482061.93
+      },
+      {
+        "year_month": "2011-05",
+        "year": 2011,
+        "month_name": "May",
+        "completed_orders": 1668,
+        "active_reg_customers": 1054,
+        "gross_units_sold": 394653,
+        "gross_revenue_gbp": 739953.0,
+        "cancelled_revenue_gbp": 8948.23,
+        "net_revenue_gbp": 731004.77
+      },
+      {
+        "year_month": "2011-06",
+        "year": 2011,
+        "month_name": "Jun",
+        "completed_orders": 1525,
+        "active_reg_customers": 990,
+        "gross_units_sold": 388124,
+        "gross_revenue_gbp": 737558.98,
+        "cancelled_revenue_gbp": 13713.84,
+        "net_revenue_gbp": 723845.14
+      },
+      {
+        "year_month": "2011-07",
+        "year": 2011,
+        "month_name": "Jul",
+        "completed_orders": 1452,
+        "active_reg_customers": 946,
+        "gross_units_sold": 399290,
+        "gross_revenue_gbp": 688219.34,
+        "cancelled_revenue_gbp": 11407.26,
+        "net_revenue_gbp": 676812.08
+      },
+      {
+        "year_month": "2011-08",
+        "year": 2011,
+        "month_name": "Aug",
+        "completed_orders": 1339,
+        "active_reg_customers": 933,
+        "gross_units_sold": 420695,
+        "gross_revenue_gbp": 724216.5,
+        "cancelled_revenue_gbp": 22926.57,
+        "net_revenue_gbp": 701289.93
+      },
+      {
+        "year_month": "2011-09",
+        "year": 2011,
+        "month_name": "Sep",
+        "completed_orders": 1818,
+        "active_reg_customers": 1259,
+        "gross_units_sold": 568700,
+        "gross_revenue_gbp": 1028320.38,
+        "cancelled_revenue_gbp": 16980.64,
+        "net_revenue_gbp": 1011339.74
+      },
+      {
+        "year_month": "2011-10",
+        "year": 2011,
+        "month_name": "Oct",
+        "completed_orders": 2005,
+        "active_reg_customers": 1361,
+        "gross_units_sold": 619597,
+        "gross_revenue_gbp": 1103314.25,
+        "cancelled_revenue_gbp": 41613.03,
+        "net_revenue_gbp": 1061701.22
+      },
+      {
+        "year_month": "2011-11",
+        "year": 2011,
+        "month_name": "Nov",
+        "completed_orders": 2751,
+        "active_reg_customers": 1660,
+        "gross_units_sold": 746952,
+        "gross_revenue_gbp": 1452115.98,
+        "cancelled_revenue_gbp": 24991.44,
+        "net_revenue_gbp": 1427124.54
+      },
+      {
+        "year_month": "2011-12",
+        "year": 2011,
+        "month_name": "Dec",
+        "completed_orders": 816,
+        "active_reg_customers": 614,
+        "gross_units_sold": 312647,
+        "gross_revenue_gbp": 614490.92,
+        "cancelled_revenue_gbp": 174091.36,
+        "net_revenue_gbp": 440399.56
+      }
+    ]
+  },
+  "Q03": {
+    "title": "Which products generate the most revenue (Top 15 Revenue-Driving SKUs)?",
+    "business_question": "Which 15 physical retail products generate the highest Net Realized Revenue over the two-year period?",
+    "row_count": 15,
+    "results": [
+      {
+        "rev_rank": 1,
+        "stock_code": "22423",
+        "product_name": "REGENCY CAKESTAND 3 TIER",
+        "completed_orders": 3918,
+        "gross_units_sold": 26478,
+        "net_units_sold": 25028,
+        "gross_revenue_gbp": 330590.32,
+        "cancelled_revenue_gbp": 16545.3,
+        "net_revenue_gbp": 314045.02
+      },
+      {
+        "rev_rank": 2,
+        "stock_code": "85123A",
+        "product_name": "WHITE HANGING HEART T-LIGHT HOLDER",
+        "completed_orders": 5464,
+        "gross_units_sold": 94719,
+        "net_units_sold": 91082,
+        "gross_revenue_gbp": 261168.73,
+        "cancelled_revenue_gbp": 9387.1,
+        "net_revenue_gbp": 251781.63
+      },
+      {
+        "rev_rank": 3,
+        "stock_code": "85099B",
+        "product_name": "JUMBO BAG RED RETROSPOT",
+        "completed_orders": 4013,
+        "gross_units_sold": 97176,
+        "net_units_sold": 95963,
+        "gross_revenue_gbp": 182680.98,
+        "cancelled_revenue_gbp": 2168.82,
+        "net_revenue_gbp": 180512.16
+      },
+      {
+        "rev_rank": 4,
+        "stock_code": "47566",
+        "product_name": "PARTY BUNTING",
+        "completed_orders": 2674,
+        "gross_units_sold": 28200,
+        "net_units_sold": 27915,
+        "gross_revenue_gbp": 148318.28,
+        "cancelled_revenue_gbp": 1238.55,
+        "net_revenue_gbp": 147079.73
+      },
+      {
+        "rev_rank": 5,
+        "stock_code": "84879",
+        "product_name": "ASSORTED COLOUR BIRD ORNAMENT",
+        "completed_orders": 2807,
+        "gross_units_sold": 80082,
+        "net_units_sold": 79571,
+        "gross_revenue_gbp": 129324.49,
+        "cancelled_revenue_gbp": 774.07,
+        "net_revenue_gbp": 128550.42
+      },
+      {
+        "rev_rank": 6,
+        "stock_code": "22086",
+        "product_name": "PAPER CHAIN KIT 50'S CHRISTMAS",
+        "completed_orders": 2018,
+        "gross_units_sold": 35084,
+        "net_units_sold": 34494,
+        "gross_revenue_gbp": 117760.29,
+        "cancelled_revenue_gbp": 1461.7,
+        "net_revenue_gbp": 116298.59
+      },
+      {
+        "rev_rank": 7,
+        "stock_code": "79321",
+        "product_name": "CHILLI LIGHTS",
+        "completed_orders": 1135,
+        "gross_units_sold": 15841,
+        "net_units_sold": 15696,
+        "gross_revenue_gbp": 80540.88,
+        "cancelled_revenue_gbp": 635.75,
+        "net_revenue_gbp": 79905.13
+      },
+      {
+        "rev_rank": 8,
+        "stock_code": "22197",
+        "product_name": "SMALL POPCORN HOLDER",
+        "completed_orders": 2322,
+        "gross_units_sold": 88499,
+        "net_units_sold": 87695,
+        "gross_revenue_gbp": 79520.2,
+        "cancelled_revenue_gbp": 616.58,
+        "net_revenue_gbp": 78903.62
+      },
+      {
+        "rev_rank": 9,
+        "stock_code": "22386",
+        "product_name": "JUMBO BAG PINK POLKADOT",
+        "completed_orders": 2245,
+        "gross_units_sold": 39437,
+        "net_units_sold": 38955,
+        "gross_revenue_gbp": 76324.62,
+        "cancelled_revenue_gbp": 866.98,
+        "net_revenue_gbp": 75457.64
+      },
+      {
+        "rev_rank": 10,
+        "stock_code": "84347",
+        "product_name": "ROTATING SILVER ANGELS T-LIGHT HLDR",
+        "completed_orders": 756,
+        "gross_units_sold": 31409,
+        "net_units_sold": 22028,
+        "gross_revenue_gbp": 71300.4,
+        "cancelled_revenue_gbp": 330.45,
+        "net_revenue_gbp": 70969.95
+      },
+      {
+        "rev_rank": 11,
+        "stock_code": "20725",
+        "product_name": "LUNCH BAG RED RETROSPOT",
+        "completed_orders": 3056,
+        "gross_units_sold": 40317,
+        "net_units_sold": 39386,
+        "gross_revenue_gbp": 71106.29,
+        "cancelled_revenue_gbp": 1383.75,
+        "net_revenue_gbp": 69722.54
+      },
+      {
+        "rev_rank": 12,
+        "stock_code": "85099F",
+        "product_name": "JUMBO BAG STRAWBERRY",
+        "completed_orders": 1855,
+        "gross_units_sold": 37061,
+        "net_units_sold": 36778,
+        "gross_revenue_gbp": 69002.13,
+        "cancelled_revenue_gbp": 512.24,
+        "net_revenue_gbp": 68489.89
+      },
+      {
+        "rev_rank": 13,
+        "stock_code": "23084",
+        "product_name": "RABBIT NIGHT LIGHT",
+        "completed_orders": 994,
+        "gross_units_sold": 30739,
+        "net_units_sold": 30631,
+        "gross_revenue_gbp": 66870.03,
+        "cancelled_revenue_gbp": 208.4,
+        "net_revenue_gbp": 66661.63
+      },
+      {
+        "rev_rank": 14,
+        "stock_code": "48138",
+        "product_name": "DOORMAT UNION FLAG",
+        "completed_orders": 1664,
+        "gross_units_sold": 10077,
+        "net_units_sold": 10026,
+        "gross_revenue_gbp": 67010.31,
+        "cancelled_revenue_gbp": 359.41,
+        "net_revenue_gbp": 66650.9
+      },
+      {
+        "rev_rank": 15,
+        "stock_code": "20685",
+        "product_name": "DOORMAT RED RETROSPOT",
+        "completed_orders": 1725,
+        "gross_units_sold": 9783,
+        "net_units_sold": 9692,
+        "gross_revenue_gbp": 66417.47,
+        "cancelled_revenue_gbp": 632.53,
+        "net_revenue_gbp": 65784.94
+      }
+    ]
+  },
+  "Q04": {
+    "title": "Which products sell the most units (Top 15 High-Volume SKUs)?",
+    "business_question": "Which 15 retail products have the highest net unit sales volume, and how do their average unit prices compare to high-revenue products?",
+    "row_count": 15,
+    "results": [
+      {
+        "vol_rank": 1,
+        "stock_code": "84077",
+        "product_name": "WORLD WAR 2 GLIDERS ASSTD DESIGNS",
+        "gross_units_sold": 106139,
+        "cancelled_units": 1704,
+        "net_units_sold": 104435,
+        "completed_orders": 1019,
+        "net_revenue_gbp": 24083.93,
+        "avg_unit_price_gbp": 0.23
+      },
+      {
+        "vol_rank": 2,
+        "stock_code": "85099B",
+        "product_name": "JUMBO BAG RED RETROSPOT",
+        "gross_units_sold": 97176,
+        "cancelled_units": 1213,
+        "net_units_sold": 95963,
+        "completed_orders": 4013,
+        "net_revenue_gbp": 180512.16,
+        "avg_unit_price_gbp": 1.88
+      },
+      {
+        "vol_rank": 3,
+        "stock_code": "21212",
+        "product_name": "PACK OF 72 RETROSPOT CAKE CASES",
+        "gross_units_sold": 94884,
+        "cancelled_units": 1110,
+        "net_units_sold": 93774,
+        "completed_orders": 3118,
+        "net_revenue_gbp": 51275.49,
+        "avg_unit_price_gbp": 0.55
+      },
+      {
+        "vol_rank": 4,
+        "stock_code": "85123A",
+        "product_name": "WHITE HANGING HEART T-LIGHT HOLDER",
+        "gross_units_sold": 94719,
+        "cancelled_units": 3637,
+        "net_units_sold": 91082,
+        "completed_orders": 5464,
+        "net_revenue_gbp": 251781.63,
+        "avg_unit_price_gbp": 2.76
+      },
+      {
+        "vol_rank": 5,
+        "stock_code": "22197",
+        "product_name": "SMALL POPCORN HOLDER",
+        "gross_units_sold": 88499,
+        "cancelled_units": 804,
+        "net_units_sold": 87695,
+        "completed_orders": 2322,
+        "net_revenue_gbp": 78903.62,
+        "avg_unit_price_gbp": 0.9
+      },
+      {
+        "vol_rank": 6,
+        "stock_code": "84879",
+        "product_name": "ASSORTED COLOUR BIRD ORNAMENT",
+        "gross_units_sold": 80082,
+        "cancelled_units": 511,
+        "net_units_sold": 79571,
+        "completed_orders": 2807,
+        "net_revenue_gbp": 128550.42,
+        "avg_unit_price_gbp": 1.61
+      },
+      {
+        "vol_rank": 7,
+        "stock_code": "17003",
+        "product_name": "BROCADE RING PURSE",
+        "gross_units_sold": 70369,
+        "cancelled_units": 740,
+        "net_units_sold": 69629,
+        "completed_orders": 456,
+        "net_revenue_gbp": 14550.64,
+        "avg_unit_price_gbp": 0.21
+      },
+      {
+        "vol_rank": 8,
+        "stock_code": "21977",
+        "product_name": "PACK OF 60 PINK PAISLEY CAKE CASES",
+        "gross_units_sold": 56061,
+        "cancelled_units": 219,
+        "net_units_sold": 55842,
+        "completed_orders": 1993,
+        "net_revenue_gbp": 27964.43,
+        "avg_unit_price_gbp": 0.5
+      },
+      {
+        "vol_rank": 9,
+        "stock_code": "84991",
+        "product_name": "60 TEATIME FAIRY CAKE CASES",
+        "gross_units_sold": 54028,
+        "cancelled_units": 350,
+        "net_units_sold": 53678,
+        "completed_orders": 2127,
+        "net_revenue_gbp": 26853.26,
+        "avg_unit_price_gbp": 0.5
+      },
+      {
+        "vol_rank": 10,
+        "stock_code": "15036",
+        "product_name": "ASSORTED COLOURS SILK FAN",
+        "gross_units_sold": 44272,
+        "cancelled_units": 929,
+        "net_units_sold": 43343,
+        "completed_orders": 991,
+        "net_revenue_gbp": 32323.0,
+        "avg_unit_price_gbp": 0.74
+      },
+      {
+        "vol_rank": 11,
+        "stock_code": "22492",
+        "product_name": "MINI PAINT SET VINTAGE",
+        "gross_units_sold": 43546,
+        "cancelled_units": 281,
+        "net_units_sold": 43265,
+        "completed_orders": 732,
+        "net_revenue_gbp": 27634.94,
+        "avg_unit_price_gbp": 0.64
+      },
+      {
+        "vol_rank": 12,
+        "stock_code": "21213",
+        "product_name": "PACK OF 72 SKULL CAKE CASES",
+        "gross_units_sold": 40263,
+        "cancelled_units": 89,
+        "net_units_sold": 40174,
+        "completed_orders": 1481,
+        "net_revenue_gbp": 21341.81,
+        "avg_unit_price_gbp": 0.53
+      },
+      {
+        "vol_rank": 13,
+        "stock_code": "84755",
+        "product_name": "COLOUR GLASS T-LIGHT HOLDER HANGING",
+        "gross_units_sold": 40439,
+        "cancelled_units": 729,
+        "net_units_sold": 39710,
+        "completed_orders": 1259,
+        "net_revenue_gbp": 24789.78,
+        "avg_unit_price_gbp": 0.62
+      },
+      {
+        "vol_rank": 14,
+        "stock_code": "20725",
+        "product_name": "LUNCH BAG RED RETROSPOT",
+        "gross_units_sold": 40317,
+        "cancelled_units": 931,
+        "net_units_sold": 39386,
+        "completed_orders": 3056,
+        "net_revenue_gbp": 69722.54,
+        "avg_unit_price_gbp": 1.76
+      },
+      {
+        "vol_rank": 15,
+        "stock_code": "22616",
+        "product_name": "PACK OF 12 LONDON TISSUES",
+        "gross_units_sold": 39147,
+        "cancelled_units": 72,
+        "net_units_sold": 39075,
+        "completed_orders": 825,
+        "net_revenue_gbp": 12438.08,
+        "avg_unit_price_gbp": 0.32
+      }
+    ]
+  },
+  "Q05": {
+    "title": "Which countries generate the most revenue (Top 15 Geographic Markets)?",
+    "business_question": "Which countries generate the highest Net Merchandise Revenue, what is their percentage share of global sales, and how does their Average Order Value (AOV) compare?",
+    "row_count": 15,
+    "results": [
+      {
+        "rank_no": 1,
+        "country_name": "United Kingdom",
+        "region_group": "UK Domestic",
+        "completed_orders": 36184,
+        "unique_customers": 5334,
+        "gross_revenue_gbp": 16801019.37,
+        "cancelled_revenue_gbp": 632076.84,
+        "net_revenue_gbp": 16168942.53,
+        "revenue_share_pct": 85.43,
+        "gross_aov_gbp": 464.32
+      },
+      {
+        "rank_no": 2,
+        "country_name": "EIRE",
+        "region_group": "Europe",
+        "completed_orders": 581,
+        "unique_customers": 3,
+        "gross_revenue_gbp": 623414.16,
+        "cancelled_revenue_gbp": 20297.55,
+        "net_revenue_gbp": 603116.61,
+        "revenue_share_pct": 3.19,
+        "gross_aov_gbp": 1073.0
+      },
+      {
+        "rank_no": 3,
+        "country_name": "Netherlands",
+        "region_group": "Europe",
+        "completed_orders": 216,
+        "unique_customers": 22,
+        "gross_revenue_gbp": 549773.41,
+        "cancelled_revenue_gbp": 3677.98,
+        "net_revenue_gbp": 546095.43,
+        "revenue_share_pct": 2.89,
+        "gross_aov_gbp": 2545.25
+      },
+      {
+        "rank_no": 4,
+        "country_name": "Germany",
+        "region_group": "Europe",
+        "completed_orders": 753,
+        "unique_customers": 107,
+        "gross_revenue_gbp": 383289.0,
+        "cancelled_revenue_gbp": 8715.49,
+        "net_revenue_gbp": 374573.51,
+        "revenue_share_pct": 1.98,
+        "gross_aov_gbp": 509.02
+      },
+      {
+        "rank_no": 5,
+        "country_name": "France",
+        "region_group": "Europe",
+        "completed_orders": 598,
+        "unique_customers": 93,
+        "gross_revenue_gbp": 311090.29,
+        "cancelled_revenue_gbp": 17659.09,
+        "net_revenue_gbp": 293431.2,
+        "revenue_share_pct": 1.55,
+        "gross_aov_gbp": 520.22
+      },
+      {
+        "rank_no": 6,
+        "country_name": "Australia",
+        "region_group": "Asia-Pacific",
+        "completed_orders": 89,
+        "unique_customers": 15,
+        "gross_revenue_gbp": 167800.01,
+        "cancelled_revenue_gbp": 1517.86,
+        "net_revenue_gbp": 166282.15,
+        "revenue_share_pct": 0.88,
+        "gross_aov_gbp": 1885.39
+      },
+      {
+        "rank_no": 7,
+        "country_name": "Switzerland",
+        "region_group": "Europe",
+        "completed_orders": 85,
+        "unique_customers": 22,
+        "gross_revenue_gbp": 94024.59,
+        "cancelled_revenue_gbp": 1106.53,
+        "net_revenue_gbp": 92918.06,
+        "revenue_share_pct": 0.49,
+        "gross_aov_gbp": 1106.17
+      },
+      {
+        "rank_no": 8,
+        "country_name": "Spain",
+        "region_group": "Europe",
+        "completed_orders": 144,
+        "unique_customers": 38,
+        "gross_revenue_gbp": 97766.75,
+        "cancelled_revenue_gbp": 12955.19,
+        "net_revenue_gbp": 84811.56,
+        "revenue_share_pct": 0.45,
+        "gross_aov_gbp": 678.94
+      },
+      {
+        "rank_no": 9,
+        "country_name": "Sweden",
+        "region_group": "Europe",
+        "completed_orders": 99,
+        "unique_customers": 19,
+        "gross_revenue_gbp": 86319.14,
+        "cancelled_revenue_gbp": 1973.97,
+        "net_revenue_gbp": 84345.17,
+        "revenue_share_pct": 0.45,
+        "gross_aov_gbp": 871.91
+      },
+      {
+        "rank_no": 10,
+        "country_name": "Denmark",
+        "region_group": "Europe",
+        "completed_orders": 42,
+        "unique_customers": 12,
+        "gross_revenue_gbp": 67422.69,
+        "cancelled_revenue_gbp": 4067.1,
+        "net_revenue_gbp": 63355.59,
+        "revenue_share_pct": 0.33,
+        "gross_aov_gbp": 1605.3
+      },
+      {
+        "rank_no": 11,
+        "country_name": "Belgium",
+        "region_group": "Europe",
+        "completed_orders": 143,
+        "unique_customers": 29,
+        "gross_revenue_gbp": 56993.17,
+        "cancelled_revenue_gbp": 394.28,
+        "net_revenue_gbp": 56598.89,
+        "revenue_share_pct": 0.3,
+        "gross_aov_gbp": 398.55
+      },
+      {
+        "rank_no": 12,
+        "country_name": "Portugal",
+        "region_group": "Europe",
+        "completed_orders": 85,
+        "unique_customers": 23,
+        "gross_revenue_gbp": 47338.27,
+        "cancelled_revenue_gbp": 630.28,
+        "net_revenue_gbp": 46707.99,
+        "revenue_share_pct": 0.25,
+        "gross_aov_gbp": 556.92
+      },
+      {
+        "rank_no": 13,
+        "country_name": "Channel Islands",
+        "region_group": "Europe",
+        "completed_orders": 54,
+        "unique_customers": 13,
+        "gross_revenue_gbp": 44030.33,
+        "cancelled_revenue_gbp": 2188.52,
+        "net_revenue_gbp": 41841.81,
+        "revenue_share_pct": 0.22,
+        "gross_aov_gbp": 815.38
+      },
+      {
+        "rank_no": 14,
+        "country_name": "Japan",
+        "region_group": "Asia-Pacific",
+        "completed_orders": 33,
+        "unique_customers": 10,
+        "gross_revenue_gbp": 43023.91,
+        "cancelled_revenue_gbp": 3277.14,
+        "net_revenue_gbp": 39746.77,
+        "revenue_share_pct": 0.21,
+        "gross_aov_gbp": 1303.75
+      },
+      {
+        "rank_no": 15,
+        "country_name": "Norway",
+        "region_group": "Europe",
+        "completed_orders": 39,
+        "unique_customers": 12,
+        "gross_revenue_gbp": 38575.36,
+        "cancelled_revenue_gbp": 161.68,
+        "net_revenue_gbp": 38413.68,
+        "revenue_share_pct": 0.2,
+        "gross_aov_gbp": 989.11
+      }
+    ]
+  },
+  "Q06": {
+    "title": "Who are the highest-value customers (Top 15 VIP Registered Buyers)?",
+    "business_question": "Who are the Top 15 registered customers by lifetime Net Realized Merchandise Revenue, and what are their order frequencies, recency days, and Average Order Values?",
+    "row_count": 15,
+    "results": [
+      {
+        "vip_rank": 1,
+        "customer_id": 18102,
+        "country_name": "United Kingdom",
+        "completed_orders": 145,
+        "cancelled_orders": 2,
+        "last_order_date": "2011-12-09",
+        "recency_days": 1,
+        "gross_revenue_gbp": 580987.04,
+        "cancelled_revenue_gbp": 2578.4,
+        "net_revenue_gbp": 578408.64,
+        "customer_aov_gbp": 4006.81
+      },
+      {
+        "vip_rank": 2,
+        "customer_id": 14646,
+        "country_name": "Netherlands",
+        "completed_orders": 145,
+        "cancelled_orders": 7,
+        "last_order_date": "2011-12-08",
+        "recency_days": 2,
+        "gross_revenue_gbp": 526751.52,
+        "cancelled_revenue_gbp": 3548.78,
+        "net_revenue_gbp": 523202.74,
+        "customer_aov_gbp": 3632.77
+      },
+      {
+        "vip_rank": 3,
+        "customer_id": 14156,
+        "country_name": "EIRE",
+        "completed_orders": 144,
+        "cancelled_orders": 38,
+        "last_order_date": "2011-11-30",
+        "recency_days": 10,
+        "gross_revenue_gbp": 303069.88,
+        "cancelled_revenue_gbp": 5294.87,
+        "net_revenue_gbp": 297775.01,
+        "customer_aov_gbp": 2104.65
+      },
+      {
+        "vip_rank": 4,
+        "customer_id": 14911,
+        "country_name": "EIRE",
+        "completed_orders": 373,
+        "cancelled_orders": 93,
+        "last_order_date": "2011-12-08",
+        "recency_days": 2,
+        "gross_revenue_gbp": 272252.79,
+        "cancelled_revenue_gbp": 13730.36,
+        "net_revenue_gbp": 258522.43,
+        "customer_aov_gbp": 729.9
+      },
+      {
+        "vip_rank": 5,
+        "customer_id": 17450,
+        "country_name": "United Kingdom",
+        "completed_orders": 51,
+        "cancelled_orders": 4,
+        "last_order_date": "2011-12-01",
+        "recency_days": 9,
+        "gross_revenue_gbp": 244784.25,
+        "cancelled_revenue_gbp": 11140.34,
+        "net_revenue_gbp": 233643.91,
+        "customer_aov_gbp": 4799.69
+      },
+      {
+        "vip_rank": 6,
+        "customer_id": 13694,
+        "country_name": "United Kingdom",
+        "completed_orders": 143,
+        "cancelled_orders": 15,
+        "last_order_date": "2011-12-06",
+        "recency_days": 4,
+        "gross_revenue_gbp": 195640.69,
+        "cancelled_revenue_gbp": 5249.19,
+        "net_revenue_gbp": 190391.5,
+        "customer_aov_gbp": 1368.12
+      },
+      {
+        "vip_rank": 7,
+        "customer_id": 17511,
+        "country_name": "United Kingdom",
+        "completed_orders": 60,
+        "cancelled_orders": 24,
+        "last_order_date": "2011-12-07",
+        "recency_days": 3,
+        "gross_revenue_gbp": 172132.87,
+        "cancelled_revenue_gbp": 3628.43,
+        "net_revenue_gbp": 168504.44,
+        "customer_aov_gbp": 2868.88
+      },
+      {
+        "vip_rank": 8,
+        "customer_id": 12415,
+        "country_name": "Australia",
+        "completed_orders": 24,
+        "cancelled_orders": 4,
+        "last_order_date": "2011-11-15",
+        "recency_days": 25,
+        "gross_revenue_gbp": 144033.37,
+        "cancelled_revenue_gbp": 926.35,
+        "net_revenue_gbp": 143107.02,
+        "customer_aov_gbp": 6001.39
+      },
+      {
+        "vip_rank": 9,
+        "customer_id": 16684,
+        "country_name": "United Kingdom",
+        "completed_orders": 55,
+        "cancelled_orders": 9,
+        "last_order_date": "2011-12-05",
+        "recency_days": 5,
+        "gross_revenue_gbp": 147142.77,
+        "cancelled_revenue_gbp": 5612.48,
+        "net_revenue_gbp": 141530.29,
+        "customer_aov_gbp": 2675.32
+      },
+      {
+        "vip_rank": 10,
+        "customer_id": 15061,
+        "country_name": "United Kingdom",
+        "completed_orders": 127,
+        "cancelled_orders": 10,
+        "last_order_date": "2011-12-06",
+        "recency_days": 4,
+        "gross_revenue_gbp": 126387.57,
+        "cancelled_revenue_gbp": 1405.44,
+        "net_revenue_gbp": 124982.13,
+        "customer_aov_gbp": 995.18
+      },
+      {
+        "vip_rank": 11,
+        "customer_id": 15311,
+        "country_name": "United Kingdom",
+        "completed_orders": 207,
+        "cancelled_orders": 62,
+        "last_order_date": "2011-12-09",
+        "recency_days": 1,
+        "gross_revenue_gbp": 114671.42,
+        "cancelled_revenue_gbp": 3227.06,
+        "net_revenue_gbp": 111444.36,
+        "customer_aov_gbp": 553.97
+      },
+      {
+        "vip_rank": 12,
+        "customer_id": 13089,
+        "country_name": "United Kingdom",
+        "completed_orders": 203,
+        "cancelled_orders": 44,
+        "last_order_date": "2011-12-07",
+        "recency_days": 3,
+        "gross_revenue_gbp": 113416.91,
+        "cancelled_revenue_gbp": 3523.67,
+        "net_revenue_gbp": 109893.24,
+        "customer_aov_gbp": 558.7
+      },
+      {
+        "vip_rank": 13,
+        "customer_id": 17949,
+        "country_name": "United Kingdom",
+        "completed_orders": 116,
+        "cancelled_orders": 12,
+        "last_order_date": "2011-12-08",
+        "recency_days": 2,
+        "gross_revenue_gbp": 107833.48,
+        "cancelled_revenue_gbp": 9364.42,
+        "net_revenue_gbp": 98469.06,
+        "customer_aov_gbp": 929.6
+      },
+      {
+        "vip_rank": 14,
+        "customer_id": 16029,
+        "country_name": "United Kingdom",
+        "completed_orders": 106,
+        "cancelled_orders": 6,
+        "last_order_date": "2011-11-01",
+        "recency_days": 39,
+        "gross_revenue_gbp": 109620.87,
+        "cancelled_revenue_gbp": 12554.16,
+        "net_revenue_gbp": 97066.71,
+        "customer_aov_gbp": 1034.16
+      },
+      {
+        "vip_rank": 15,
+        "customer_id": 14298,
+        "country_name": "United Kingdom",
+        "completed_orders": 82,
+        "cancelled_orders": 2,
+        "last_order_date": "2011-12-01",
+        "recency_days": 9,
+        "gross_revenue_gbp": 91194.49,
+        "cancelled_revenue_gbp": 705.18,
+        "net_revenue_gbp": 90489.31,
+        "customer_aov_gbp": 1112.13
+      }
+    ]
+  },
+  "Q07": {
+    "title": "What is the Average Order Value (AOV) and Average Basket Size overall and by year?",
+    "business_question": "What is the company's overall and annual Average Order Value (Gross AOV and Net Realized AOV) and average physical units per order?",
+    "row_count": 4,
+    "results": [
+      {
+        "period_label": "2009",
+        "completed_orders": 1666,
+        "gross_units_sold": 425218,
+        "gross_revenue_gbp": 797901.16,
+        "net_revenue_gbp": 778343.08,
+        "gross_aov_gbp": 478.93,
+        "net_realized_aov_gbp": 467.19,
+        "avg_units_per_order": 255.2
+      },
+      {
+        "period_label": "2010",
+        "completed_orders": 19627,
+        "gross_units_sold": 5558971,
+        "gross_revenue_gbp": 9374379.5,
+        "net_revenue_gbp": 9135864.91,
+        "gross_aov_gbp": 477.63,
+        "net_realized_aov_gbp": 465.47,
+        "avg_units_per_order": 283.2
+      },
+      {
+        "period_label": "2011",
+        "completed_orders": 18223,
+        "gross_units_sold": 5203855,
+        "gross_revenue_gbp": 9471580.96,
+        "net_revenue_gbp": 9013227.66,
+        "gross_aov_gbp": 519.76,
+        "net_realized_aov_gbp": 494.61,
+        "avg_units_per_order": 285.6
+      },
+      {
+        "period_label": "ALL YEARS (2009-2011)",
+        "completed_orders": 39516,
+        "gross_units_sold": 11188044,
+        "gross_revenue_gbp": 19643861.62,
+        "net_revenue_gbp": 18927435.65,
+        "gross_aov_gbp": 497.11,
+        "net_realized_aov_gbp": 478.98,
+        "avg_units_per_order": 283.1
+      }
+    ]
+  },
+  "Q08": {
+    "title": "What is the cancellation rate (by Invoice Count and by Revenue Value) across years and quarters?",
+    "business_question": "What percentage of commercial invoices and gross revenue is lost to order cancellations (`'C'`-prefixed invoices), and how has the cancellation rate changed over time?",
+    "row_count": 9,
+    "results": [
+      {
+        "year_quarter": "2009-Q4",
+        "completed_invoices": 1666,
+        "cancelled_invoices": 379,
+        "total_invoices": 2045,
+        "invoice_cancellation_rate_pct": 18.53,
+        "gross_revenue_gbp": 797901.16,
+        "cancelled_revenue_gbp": 19558.08,
+        "revenue_cancellation_loss_pct": 2.45
+      },
+      {
+        "year_quarter": "2010-Q1",
+        "completed_invoices": 3885,
+        "cancelled_invoices": 811,
+        "total_invoices": 4696,
+        "invoice_cancellation_rate_pct": 17.27,
+        "gross_revenue_gbp": 1911913.07,
+        "cancelled_revenue_gbp": 29644.92,
+        "revenue_cancellation_loss_pct": 1.55
+      },
+      {
+        "year_quarter": "2010-Q2",
+        "completed_invoices": 4531,
+        "cancelled_invoices": 968,
+        "total_invoices": 5499,
+        "invoice_cancellation_rate_pct": 17.6,
+        "gross_revenue_gbp": 1986416.15,
+        "cancelled_revenue_gbp": 73555.01,
+        "revenue_cancellation_loss_pct": 3.7
+      },
+      {
+        "year_quarter": "2010-Q3",
+        "completed_invoices": 4698,
+        "cancelled_invoices": 875,
+        "total_invoices": 5573,
+        "invoice_cancellation_rate_pct": 15.7,
+        "gross_revenue_gbp": 2176275.16,
+        "cancelled_revenue_gbp": 57216.75,
+        "revenue_cancellation_loss_pct": 2.63
+      },
+      {
+        "year_quarter": "2010-Q4",
+        "completed_invoices": 6513,
+        "cancelled_invoices": 1251,
+        "total_invoices": 7764,
+        "invoice_cancellation_rate_pct": 16.11,
+        "gross_revenue_gbp": 3299775.12,
+        "cancelled_revenue_gbp": 78097.91,
+        "revenue_cancellation_loss_pct": 2.37
+      },
+      {
+        "year_quarter": "2011-Q1",
+        "completed_invoices": 3614,
+        "cancelled_invoices": 719,
+        "total_invoices": 4333,
+        "invoice_cancellation_rate_pct": 16.59,
+        "gross_revenue_gbp": 1868013.62,
+        "cancelled_revenue_gbp": 110364.87,
+        "revenue_cancellation_loss_pct": 5.91
+      },
+      {
+        "year_quarter": "2011-Q2",
+        "completed_invoices": 4428,
+        "cancelled_invoices": 786,
+        "total_invoices": 5214,
+        "invoice_cancellation_rate_pct": 15.07,
+        "gross_revenue_gbp": 1992889.97,
+        "cancelled_revenue_gbp": 55978.13,
+        "revenue_cancellation_loss_pct": 2.81
+      },
+      {
+        "year_quarter": "2011-Q3",
+        "completed_invoices": 4609,
+        "cancelled_invoices": 775,
+        "total_invoices": 5384,
+        "invoice_cancellation_rate_pct": 14.39,
+        "gross_revenue_gbp": 2440756.22,
+        "cancelled_revenue_gbp": 51314.47,
+        "revenue_cancellation_loss_pct": 2.1
+      },
+      {
+        "year_quarter": "2011-Q4",
+        "completed_invoices": 5572,
+        "cancelled_invoices": 841,
+        "total_invoices": 6413,
+        "invoice_cancellation_rate_pct": 13.11,
+        "gross_revenue_gbp": 3169921.15,
+        "cancelled_revenue_gbp": 240695.83,
+        "revenue_cancellation_loss_pct": 7.59
+      }
+    ]
+  },
+  "Q09": {
+    "title": "What is the Month-over-Month (MoM) revenue growth % and cumulative running total?",
+    "business_question": "How does Net Merchandise Revenue grow or contract Month-over-Month (MoM %), and how does cumulative company revenue build across the 25-month timeline?",
+    "row_count": 25,
+    "results": [
+      {
+        "year_month": "2009-12",
+        "completed_orders": 1666,
+        "net_revenue_gbp": 778343.08,
+        "prev_month_net_rev_gbp": NaN,
+        "mom_change_gbp": NaN,
+        "mom_growth_pct": NaN,
+        "running_total_net_rev_gbp": 778343.08
+      },
+      {
+        "year_month": "2010-01",
+        "completed_orders": 1049,
+        "net_revenue_gbp": 604831.79,
+        "prev_month_net_rev_gbp": 778343.08,
+        "mom_change_gbp": -173511.29,
+        "mom_growth_pct": -22.29,
+        "running_total_net_rev_gbp": 1383174.87
+      },
+      {
+        "year_month": "2010-02",
+        "completed_orders": 1189,
+        "net_revenue_gbp": 525334.23,
+        "prev_month_net_rev_gbp": 604831.79,
+        "mom_change_gbp": -79497.56,
+        "mom_growth_pct": -13.14,
+        "running_total_net_rev_gbp": 1908509.1
+      },
+      {
+        "year_month": "2010-03",
+        "completed_orders": 1647,
+        "net_revenue_gbp": 752102.13,
+        "prev_month_net_rev_gbp": 525334.23,
+        "mom_change_gbp": 226767.9,
+        "mom_growth_pct": 43.17,
+        "running_total_net_rev_gbp": 2660611.23
+      },
+      {
+        "year_month": "2010-04",
+        "completed_orders": 1435,
+        "net_revenue_gbp": 636315.67,
+        "prev_month_net_rev_gbp": 752102.13,
+        "mom_change_gbp": -115786.46,
+        "mom_growth_pct": -15.4,
+        "running_total_net_rev_gbp": 3296926.9
+      },
+      {
+        "year_month": "2010-05",
+        "completed_orders": 1484,
+        "net_revenue_gbp": 606299.14,
+        "prev_month_net_rev_gbp": 636315.67,
+        "mom_change_gbp": -30016.53,
+        "mom_growth_pct": -4.72,
+        "running_total_net_rev_gbp": 3903226.04
+      },
+      {
+        "year_month": "2010-06",
+        "completed_orders": 1612,
+        "net_revenue_gbp": 670246.33,
+        "prev_month_net_rev_gbp": 606299.14,
+        "mom_change_gbp": 63947.19,
+        "mom_growth_pct": 10.55,
+        "running_total_net_rev_gbp": 4573472.37
+      },
+      {
+        "year_month": "2010-07",
+        "completed_orders": 1507,
+        "net_revenue_gbp": 615861.59,
+        "prev_month_net_rev_gbp": 670246.33,
+        "mom_change_gbp": -54384.74,
+        "mom_growth_pct": -8.11,
+        "running_total_net_rev_gbp": 5189333.96
+      },
+      {
+        "year_month": "2010-08",
+        "completed_orders": 1402,
+        "net_revenue_gbp": 661640.12,
+        "prev_month_net_rev_gbp": 615861.59,
+        "mom_change_gbp": 45778.53,
+        "mom_growth_pct": 7.43,
+        "running_total_net_rev_gbp": 5850974.08
+      },
+      {
+        "year_month": "2010-09",
+        "completed_orders": 1789,
+        "net_revenue_gbp": 841556.7,
+        "prev_month_net_rev_gbp": 661640.12,
+        "mom_change_gbp": 179916.58,
+        "mom_growth_pct": 27.19,
+        "running_total_net_rev_gbp": 6692530.78
+      },
+      {
+        "year_month": "2010-10",
+        "completed_orders": 2244,
+        "net_revenue_gbp": 1068984.91,
+        "prev_month_net_rev_gbp": 841556.7,
+        "mom_change_gbp": 227428.21,
+        "mom_growth_pct": 27.02,
+        "running_total_net_rev_gbp": 7761515.69
+      },
+      {
+        "year_month": "2010-11",
+        "completed_orders": 2719,
+        "net_revenue_gbp": 1394601.8,
+        "prev_month_net_rev_gbp": 1068984.91,
+        "mom_change_gbp": 325616.89,
+        "mom_growth_pct": 30.46,
+        "running_total_net_rev_gbp": 9156117.49
+      },
+      {
+        "year_month": "2010-12",
+        "completed_orders": 1550,
+        "net_revenue_gbp": 758090.5,
+        "prev_month_net_rev_gbp": 1394601.8,
+        "mom_change_gbp": -636511.3,
+        "mom_growth_pct": -45.64,
+        "running_total_net_rev_gbp": 9914207.99
+      },
+      {
+        "year_month": "2011-01",
+        "completed_orders": 1081,
+        "net_revenue_gbp": 578855.19,
+        "prev_month_net_rev_gbp": 758090.5,
+        "mom_change_gbp": -179235.31,
+        "mom_growth_pct": -23.64,
+        "running_total_net_rev_gbp": 10493063.18
+      },
+      {
+        "year_month": "2011-02",
+        "completed_orders": 1093,
+        "net_revenue_gbp": 499464.35,
+        "prev_month_net_rev_gbp": 578855.19,
+        "mom_change_gbp": -79390.84,
+        "mom_growth_pct": -13.72,
+        "running_total_net_rev_gbp": 10992527.53
+      },
+      {
+        "year_month": "2011-03",
+        "completed_orders": 1440,
+        "net_revenue_gbp": 679329.21,
+        "prev_month_net_rev_gbp": 499464.35,
+        "mom_change_gbp": 179864.86,
+        "mom_growth_pct": 36.01,
+        "running_total_net_rev_gbp": 11671856.74
+      },
+      {
+        "year_month": "2011-04",
+        "completed_orders": 1235,
+        "net_revenue_gbp": 482061.93,
+        "prev_month_net_rev_gbp": 679329.21,
+        "mom_change_gbp": -197267.28,
+        "mom_growth_pct": -29.04,
+        "running_total_net_rev_gbp": 12153918.67
+      },
+      {
+        "year_month": "2011-05",
+        "completed_orders": 1668,
+        "net_revenue_gbp": 731004.77,
+        "prev_month_net_rev_gbp": 482061.93,
+        "mom_change_gbp": 248942.84,
+        "mom_growth_pct": 51.64,
+        "running_total_net_rev_gbp": 12884923.44
+      },
+      {
+        "year_month": "2011-06",
+        "completed_orders": 1525,
+        "net_revenue_gbp": 723845.14,
+        "prev_month_net_rev_gbp": 731004.77,
+        "mom_change_gbp": -7159.63,
+        "mom_growth_pct": -0.98,
+        "running_total_net_rev_gbp": 13608768.58
+      },
+      {
+        "year_month": "2011-07",
+        "completed_orders": 1452,
+        "net_revenue_gbp": 676812.08,
+        "prev_month_net_rev_gbp": 723845.14,
+        "mom_change_gbp": -47033.06,
+        "mom_growth_pct": -6.5,
+        "running_total_net_rev_gbp": 14285580.66
+      },
+      {
+        "year_month": "2011-08",
+        "completed_orders": 1339,
+        "net_revenue_gbp": 701289.93,
+        "prev_month_net_rev_gbp": 676812.08,
+        "mom_change_gbp": 24477.85,
+        "mom_growth_pct": 3.62,
+        "running_total_net_rev_gbp": 14986870.59
+      },
+      {
+        "year_month": "2011-09",
+        "completed_orders": 1818,
+        "net_revenue_gbp": 1011339.74,
+        "prev_month_net_rev_gbp": 701289.93,
+        "mom_change_gbp": 310049.81,
+        "mom_growth_pct": 44.21,
+        "running_total_net_rev_gbp": 15998210.33
+      },
+      {
+        "year_month": "2011-10",
+        "completed_orders": 2005,
+        "net_revenue_gbp": 1061701.22,
+        "prev_month_net_rev_gbp": 1011339.74,
+        "mom_change_gbp": 50361.48,
+        "mom_growth_pct": 4.98,
+        "running_total_net_rev_gbp": 17059911.55
+      },
+      {
+        "year_month": "2011-11",
+        "completed_orders": 2751,
+        "net_revenue_gbp": 1427124.54,
+        "prev_month_net_rev_gbp": 1061701.22,
+        "mom_change_gbp": 365423.32,
+        "mom_growth_pct": 34.42,
+        "running_total_net_rev_gbp": 18487036.09
+      },
+      {
+        "year_month": "2011-12",
+        "completed_orders": 816,
+        "net_revenue_gbp": 440399.56,
+        "prev_month_net_rev_gbp": 1427124.54,
+        "mom_change_gbp": -986724.98,
+        "mom_growth_pct": -69.14,
+        "running_total_net_rev_gbp": 18927435.65
+      }
+    ]
+  },
+  "Q10": {
+    "title": "Which major products have declining sales (2011 vs. 2010 YoY Revenue Drop)?",
+    "business_question": "Which top-tier products (generating at least \u00a315,000 in 2010 Net Revenue) suffered the largest Pound Sterling (\u00a3) and percentage sales declines in 2011?",
+    "row_count": 15,
+    "results": [
+      {
+        "stock_code": "85123A",
+        "product_name": "WHITE HANGING HEART T-LIGHT HOLDER",
+        "net_rev_2010_gbp": 144723.07,
+        "net_rev_2011_gbp": 89913.11,
+        "yoy_revenue_drop_gbp": -54809.96,
+        "yoy_decline_pct": -37.87,
+        "net_units_2010": 52705,
+        "net_units_2011": 32013
+      },
+      {
+        "stock_code": "22423",
+        "product_name": "REGENCY CAKESTAND 3 TIER",
+        "net_rev_2010_gbp": 176307.69,
+        "net_rev_2011_gbp": 137737.33,
+        "yoy_revenue_drop_gbp": -38570.36,
+        "yoy_decline_pct": -21.88,
+        "net_units_2010": 14021,
+        "net_units_2011": 11007
+      },
+      {
+        "stock_code": "84347",
+        "product_name": "ROTATING SILVER ANGELS T-LIGHT HLDR",
+        "net_rev_2010_gbp": 46944.6,
+        "net_rev_2011_gbp": 19675.72,
+        "yoy_revenue_drop_gbp": -27268.88,
+        "yoy_decline_pct": -58.09,
+        "net_units_2010": 13010,
+        "net_units_2011": 7113
+      },
+      {
+        "stock_code": "21843",
+        "product_name": "RED RETROSPOT CAKE STAND",
+        "net_rev_2010_gbp": 38424.25,
+        "net_rev_2011_gbp": 16994.5,
+        "yoy_revenue_drop_gbp": -21429.75,
+        "yoy_decline_pct": -55.77,
+        "net_units_2010": 3656,
+        "net_units_2011": 1516
+      },
+      {
+        "stock_code": "37503",
+        "product_name": "TEA TIME CAKE STAND IN GIFT BOX",
+        "net_rev_2010_gbp": 20653.73,
+        "net_rev_2011_gbp": 0.0,
+        "yoy_revenue_drop_gbp": -20653.73,
+        "yoy_decline_pct": -100.0,
+        "net_units_2010": 2019,
+        "net_units_2011": 0
+      },
+      {
+        "stock_code": "48138",
+        "product_name": "DOORMAT UNION FLAG",
+        "net_rev_2010_gbp": 42842.1,
+        "net_rev_2011_gbp": 23794.93,
+        "yoy_revenue_drop_gbp": -19047.17,
+        "yoy_decline_pct": -44.46,
+        "net_units_2010": 6502,
+        "net_units_2011": 3523
+      },
+      {
+        "stock_code": "84467",
+        "product_name": "ENGLISH ROSE DESIGN QUILTED THROW",
+        "net_rev_2010_gbp": 17317.86,
+        "net_rev_2011_gbp": 0.0,
+        "yoy_revenue_drop_gbp": -17317.86,
+        "yoy_decline_pct": -100.0,
+        "net_units_2010": 812,
+        "net_units_2011": 0
+      },
+      {
+        "stock_code": "21232",
+        "product_name": "STRAWBERRY CERAMIC TRINKET BOX",
+        "net_rev_2010_gbp": 30274.13,
+        "net_rev_2011_gbp": 13776.62,
+        "yoy_revenue_drop_gbp": -16497.51,
+        "yoy_decline_pct": -54.49,
+        "net_units_2010": 23800,
+        "net_units_2011": 10074
+      },
+      {
+        "stock_code": "21527",
+        "product_name": "RED RETROSPOT TRADITIONAL TEAPOT",
+        "net_rev_2010_gbp": 18804.5,
+        "net_rev_2011_gbp": 2313.19,
+        "yoy_revenue_drop_gbp": -16491.31,
+        "yoy_decline_pct": -87.7,
+        "net_units_2010": 2575,
+        "net_units_2011": 293
+      },
+      {
+        "stock_code": "20914",
+        "product_name": "SET/5 RED RETROSPOT LID GLASS BOWLS",
+        "net_rev_2010_gbp": 32519.14,
+        "net_rev_2011_gbp": 16612.64,
+        "yoy_revenue_drop_gbp": -15906.5,
+        "yoy_decline_pct": -48.91,
+        "net_units_2010": 11709,
+        "net_units_2011": 5768
+      },
+      {
+        "stock_code": "22837",
+        "product_name": "HOT WATER BOTTLE BABUSHKA",
+        "net_rev_2010_gbp": 15960.31,
+        "net_rev_2011_gbp": 337.22,
+        "yoy_revenue_drop_gbp": -15623.09,
+        "yoy_decline_pct": -97.89,
+        "net_units_2010": 3445,
+        "net_units_2011": 52
+      },
+      {
+        "stock_code": "21622",
+        "product_name": "VINTAGE UNION JACK CUSHION COVER",
+        "net_rev_2010_gbp": 16693.01,
+        "net_rev_2011_gbp": 1620.18,
+        "yoy_revenue_drop_gbp": -15072.83,
+        "yoy_decline_pct": -90.29,
+        "net_units_2010": 3086,
+        "net_units_2011": 312
+      },
+      {
+        "stock_code": "21754",
+        "product_name": "HOME BUILDING BLOCK WORD",
+        "net_rev_2010_gbp": 28884.67,
+        "net_rev_2011_gbp": 14786.15,
+        "yoy_revenue_drop_gbp": -14098.52,
+        "yoy_decline_pct": -48.81,
+        "net_units_2010": 4715,
+        "net_units_2011": 2431
+      },
+      {
+        "stock_code": "84029E",
+        "product_name": "RED WOOLLY HOTTIE WHITE HEART.",
+        "net_rev_2010_gbp": 26382.47,
+        "net_rev_2011_gbp": 12477.55,
+        "yoy_revenue_drop_gbp": -13904.92,
+        "yoy_decline_pct": -52.71,
+        "net_units_2010": 6576,
+        "net_units_2011": 2829
+      },
+      {
+        "stock_code": "22188",
+        "product_name": "BLACK HEART CARD HOLDER",
+        "net_rev_2010_gbp": 20644.45,
+        "net_rev_2011_gbp": 7279.13,
+        "yoy_revenue_drop_gbp": -13365.32,
+        "yoy_decline_pct": -64.74,
+        "net_units_2010": 7605,
+        "net_units_2011": 2711
+      }
+    ]
+  },
+  "Q11": {
+    "title": "What is Quarterly Revenue and Quarter-over-Quarter (QoQ) Growth %?",
+    "business_question": "How do Net Merchandise Revenue, Gross Revenue, and Completed Orders progress across all 9 calendar quarters (`2009-Q4` through `2011-Q4`), and what is the QoQ Growth %?",
+    "row_count": 9,
+    "results": [
+      {
+        "year_quarter": "2009-Q4",
+        "completed_orders": 1666,
+        "gross_revenue_gbp": 797901.16,
+        "cancelled_revenue_gbp": 19558.08,
+        "net_revenue_gbp": 778343.08,
+        "prev_quarter_net_rev_gbp": NaN,
+        "qoq_net_growth_pct": NaN
+      },
+      {
+        "year_quarter": "2010-Q1",
+        "completed_orders": 3885,
+        "gross_revenue_gbp": 1911913.07,
+        "cancelled_revenue_gbp": 29644.92,
+        "net_revenue_gbp": 1882268.15,
+        "prev_quarter_net_rev_gbp": 778343.08,
+        "qoq_net_growth_pct": 141.83
+      },
+      {
+        "year_quarter": "2010-Q2",
+        "completed_orders": 4531,
+        "gross_revenue_gbp": 1986416.15,
+        "cancelled_revenue_gbp": 73555.01,
+        "net_revenue_gbp": 1912861.14,
+        "prev_quarter_net_rev_gbp": 1882268.15,
+        "qoq_net_growth_pct": 1.63
+      },
+      {
+        "year_quarter": "2010-Q3",
+        "completed_orders": 4698,
+        "gross_revenue_gbp": 2176275.16,
+        "cancelled_revenue_gbp": 57216.75,
+        "net_revenue_gbp": 2119058.41,
+        "prev_quarter_net_rev_gbp": 1912861.14,
+        "qoq_net_growth_pct": 10.78
+      },
+      {
+        "year_quarter": "2010-Q4",
+        "completed_orders": 6513,
+        "gross_revenue_gbp": 3299775.12,
+        "cancelled_revenue_gbp": 78097.91,
+        "net_revenue_gbp": 3221677.21,
+        "prev_quarter_net_rev_gbp": 2119058.41,
+        "qoq_net_growth_pct": 52.03
+      },
+      {
+        "year_quarter": "2011-Q1",
+        "completed_orders": 3614,
+        "gross_revenue_gbp": 1868013.62,
+        "cancelled_revenue_gbp": 110364.87,
+        "net_revenue_gbp": 1757648.75,
+        "prev_quarter_net_rev_gbp": 3221677.21,
+        "qoq_net_growth_pct": -45.44
+      },
+      {
+        "year_quarter": "2011-Q2",
+        "completed_orders": 4428,
+        "gross_revenue_gbp": 1992889.97,
+        "cancelled_revenue_gbp": 55978.13,
+        "net_revenue_gbp": 1936911.84,
+        "prev_quarter_net_rev_gbp": 1757648.75,
+        "qoq_net_growth_pct": 10.2
+      },
+      {
+        "year_quarter": "2011-Q3",
+        "completed_orders": 4609,
+        "gross_revenue_gbp": 2440756.22,
+        "cancelled_revenue_gbp": 51314.47,
+        "net_revenue_gbp": 2389441.75,
+        "prev_quarter_net_rev_gbp": 1936911.84,
+        "qoq_net_growth_pct": 23.36
+      },
+      {
+        "year_quarter": "2011-Q4",
+        "completed_orders": 5572,
+        "gross_revenue_gbp": 3169921.15,
+        "cancelled_revenue_gbp": 240695.83,
+        "net_revenue_gbp": 2929225.32,
+        "prev_quarter_net_rev_gbp": 2389441.75,
+        "qoq_net_growth_pct": 22.59
+      }
+    ]
+  },
+  "Q12": {
+    "title": "Which Days of the Week generate the highest order volume and revenue?",
+    "business_question": "How are orders, units sold, and net revenue distributed across the 7 days of the week (`Monday` through `Sunday`)?",
+    "row_count": 7,
+    "results": [
+      {
+        "day_of_week": 1,
+        "day_name": "Monday",
+        "completed_orders": 6245,
+        "gross_units_sold": 2027549,
+        "net_revenue_gbp": 3316715.84,
+        "pct_of_weekly_net_rev": 17.52
+      },
+      {
+        "day_of_week": 2,
+        "day_name": "Tuesday",
+        "completed_orders": 7147,
+        "gross_units_sold": 2138778,
+        "net_revenue_gbp": 3694296.51,
+        "pct_of_weekly_net_rev": 19.52
+      },
+      {
+        "day_of_week": 3,
+        "day_name": "Wednesday",
+        "completed_orders": 7115,
+        "gross_units_sold": 1996391,
+        "net_revenue_gbp": 3301275.3,
+        "pct_of_weekly_net_rev": 17.44
+      },
+      {
+        "day_of_week": 4,
+        "day_name": "Thursday",
+        "completed_orders": 8167,
+        "gross_units_sold": 2317322,
+        "net_revenue_gbp": 3905502.39,
+        "pct_of_weekly_net_rev": 20.63
+      },
+      {
+        "day_of_week": 5,
+        "day_name": "Friday",
+        "completed_orders": 5988,
+        "gross_units_sold": 1676617,
+        "net_revenue_gbp": 2932095.02,
+        "pct_of_weekly_net_rev": 15.49
+      },
+      {
+        "day_of_week": 6,
+        "day_name": "Saturday",
+        "completed_orders": 30,
+        "gross_units_sold": 5119,
+        "net_revenue_gbp": 9803.05,
+        "pct_of_weekly_net_rev": 0.05
+      },
+      {
+        "day_of_week": 7,
+        "day_name": "Sunday",
+        "completed_orders": 4824,
+        "gross_units_sold": 1026268,
+        "net_revenue_gbp": 1767747.54,
+        "pct_of_weekly_net_rev": 9.34
+      }
+    ]
+  },
+  "Q13": {
+    "title": "What are the peak ordering Hours of the Day?",
+    "business_question": "How do order counts and Net Revenue distribute across the hours of the day (`06:00` to `21:00`) and operational shift slots?",
+    "row_count": 16,
+    "results": [
+      {
+        "invoice_hour": 6,
+        "time_of_day_slot": "Morning (06:00-11:59)",
+        "completed_orders": 1,
+        "gross_revenue_gbp": 4.25,
+        "net_revenue_gbp": -281.35,
+        "pct_of_daily_net_rev": -0.0
+      },
+      {
+        "invoice_hour": 7,
+        "time_of_day_slot": "Morning (06:00-11:59)",
+        "completed_orders": 76,
+        "gross_revenue_gbp": 75029.57,
+        "net_revenue_gbp": 72738.22,
+        "pct_of_daily_net_rev": 0.38
+      },
+      {
+        "invoice_hour": 8,
+        "time_of_day_slot": "Morning (06:00-11:59)",
+        "completed_orders": 995,
+        "gross_revenue_gbp": 521950.2,
+        "net_revenue_gbp": 513902.73,
+        "pct_of_daily_net_rev": 2.72
+      },
+      {
+        "invoice_hour": 9,
+        "time_of_day_slot": "Morning (06:00-11:59)",
+        "completed_orders": 2720,
+        "gross_revenue_gbp": 1704555.73,
+        "net_revenue_gbp": 1506859.16,
+        "pct_of_daily_net_rev": 7.96
+      },
+      {
+        "invoice_hour": 10,
+        "time_of_day_slot": "Morning (06:00-11:59)",
+        "completed_orders": 4563,
+        "gross_revenue_gbp": 2508729.23,
+        "net_revenue_gbp": 2361908.68,
+        "pct_of_daily_net_rev": 12.48
+      },
+      {
+        "invoice_hour": 11,
+        "time_of_day_slot": "Morning (06:00-11:59)",
+        "completed_orders": 4837,
+        "gross_revenue_gbp": 2423362.12,
+        "net_revenue_gbp": 2353216.81,
+        "pct_of_daily_net_rev": 12.43
+      },
+      {
+        "invoice_hour": 12,
+        "time_of_day_slot": "Afternoon (12:00-16:59)",
+        "completed_orders": 6368,
+        "gross_revenue_gbp": 2785120.16,
+        "net_revenue_gbp": 2742017.18,
+        "pct_of_daily_net_rev": 14.49
+      },
+      {
+        "invoice_hour": 13,
+        "time_of_day_slot": "Afternoon (12:00-16:59)",
+        "completed_orders": 5638,
+        "gross_revenue_gbp": 2479914.54,
+        "net_revenue_gbp": 2410573.28,
+        "pct_of_daily_net_rev": 12.74
+      },
+      {
+        "invoice_hour": 14,
+        "time_of_day_slot": "Afternoon (12:00-16:59)",
+        "completed_orders": 4974,
+        "gross_revenue_gbp": 2216435.35,
+        "net_revenue_gbp": 2175220.64,
+        "pct_of_daily_net_rev": 11.49
+      },
+      {
+        "invoice_hour": 15,
+        "time_of_day_slot": "Afternoon (12:00-16:59)",
+        "completed_orders": 4487,
+        "gross_revenue_gbp": 2228673.31,
+        "net_revenue_gbp": 2186729.49,
+        "pct_of_daily_net_rev": 11.55
+      },
+      {
+        "invoice_hour": 16,
+        "time_of_day_slot": "Afternoon (12:00-16:59)",
+        "completed_orders": 2628,
+        "gross_revenue_gbp": 1457666.26,
+        "net_revenue_gbp": 1419269.16,
+        "pct_of_daily_net_rev": 7.5
+      },
+      {
+        "invoice_hour": 17,
+        "time_of_day_slot": "Evening (17:00-21:00)",
+        "completed_orders": 1381,
+        "gross_revenue_gbp": 814966.46,
+        "net_revenue_gbp": 782486.32,
+        "pct_of_daily_net_rev": 4.13
+      },
+      {
+        "invoice_hour": 18,
+        "time_of_day_slot": "Evening (17:00-21:00)",
+        "completed_orders": 465,
+        "gross_revenue_gbp": 263096.94,
+        "net_revenue_gbp": 248743.51,
+        "pct_of_daily_net_rev": 1.31
+      },
+      {
+        "invoice_hour": 19,
+        "time_of_day_slot": "Evening (17:00-21:00)",
+        "completed_orders": 330,
+        "gross_revenue_gbp": 125469.61,
+        "net_revenue_gbp": 118811.33,
+        "pct_of_daily_net_rev": 0.63
+      },
+      {
+        "invoice_hour": 20,
+        "time_of_day_slot": "Evening (17:00-21:00)",
+        "completed_orders": 53,
+        "gross_revenue_gbp": 38887.89,
+        "net_revenue_gbp": 35245.44,
+        "pct_of_daily_net_rev": 0.19
+      },
+      {
+        "invoice_hour": 21,
+        "time_of_day_slot": "Evening (17:00-21:00)",
+        "completed_orders": 0,
+        "gross_revenue_gbp": 0.0,
+        "net_revenue_gbp": -4.95,
+        "pct_of_daily_net_rev": -0.0
+      }
+    ]
+  },
+  "Q14": {
+    "title": "How does revenue split between Repeat Customers, One-Time Customers, and Guest Orders?",
+    "business_question": "What share of total orders and Net Merchandise Revenue is generated by Registered Repeat Customers (`>= 2` orders), Registered One-Time Customers (`1` order), and Unregistered Guest Orders (`Customer_ID = 0`)?",
+    "row_count": 4,
+    "results": [
+      {
+        "customer_type": "Registered",
+        "customer_loyalty_type": "Repeat",
+        "unique_registered_customers": 4234,
+        "completed_orders": 34976,
+        "gross_revenue_gbp": 16512582.75,
+        "cancelled_revenue_gbp": 695175.13,
+        "net_revenue_gbp": 15817407.62,
+        "share_of_total_net_rev_pct": 83.57
+      },
+      {
+        "customer_type": "Guest",
+        "customer_loyalty_type": "Guest",
+        "unique_registered_customers": 0,
+        "completed_orders": 2922,
+        "gross_revenue_gbp": 2575278.9,
+        "cancelled_revenue_gbp": 6472.54,
+        "net_revenue_gbp": 2568806.36,
+        "share_of_total_net_rev_pct": 13.57
+      },
+      {
+        "customer_type": "Registered",
+        "customer_loyalty_type": "One-Time",
+        "unique_registered_customers": 1618,
+        "completed_orders": 1618,
+        "gross_revenue_gbp": 555999.97,
+        "cancelled_revenue_gbp": 13372.17,
+        "net_revenue_gbp": 542627.8,
+        "share_of_total_net_rev_pct": 2.87
+      },
+      {
+        "customer_type": "Registered",
+        "customer_loyalty_type": "Return-Only",
+        "unique_registered_customers": 23,
+        "completed_orders": 0,
+        "gross_revenue_gbp": 0.0,
+        "cancelled_revenue_gbp": 1406.13,
+        "net_revenue_gbp": -1406.13,
+        "share_of_total_net_rev_pct": -0.01
+      }
+    ]
+  },
+  "Q15": {
+    "title": "How are registered customers distributed across the 6 RFM (Recency, Frequency, Monetary) Segments in SQL?",
+    "business_question": "When we score all active positive-net registered buyers using SQL `NTILE(5)` quantiles for Recency, Frequency, and Monetary value, how many customers and how much revenue fall into `VIP`, `Loyal`, `Potential Loyal`, `New`, `At Risk`, and `Lost`?",
+    "row_count": 6,
+    "results": [
+      {
+        "rfm_segment": "1. VIP",
+        "customer_count": 1327,
+        "pct_of_customers": 22.75,
+        "avg_recency_days": 20.1,
+        "avg_frequency_orders": 16.56,
+        "avg_monetary_net_gbp": 8597.69,
+        "segment_total_net_rev_gbp": 11409138.6,
+        "pct_of_registered_net_rev": 69.73
+      },
+      {
+        "rfm_segment": "2. Loyal",
+        "customer_count": 1157,
+        "pct_of_customers": 19.84,
+        "avg_recency_days": 73.8,
+        "avg_frequency_orders": 5.78,
+        "avg_monetary_net_gbp": 2152.93,
+        "segment_total_net_rev_gbp": 2490944.06,
+        "pct_of_registered_net_rev": 15.22
+      },
+      {
+        "rfm_segment": "3. At Risk",
+        "customer_count": 476,
+        "pct_of_customers": 8.16,
+        "avg_recency_days": 358.7,
+        "avg_frequency_orders": 6.31,
+        "avg_monetary_net_gbp": 2789.56,
+        "segment_total_net_rev_gbp": 1327832.69,
+        "pct_of_registered_net_rev": 8.12
+      },
+      {
+        "rfm_segment": "4. New",
+        "customer_count": 165,
+        "pct_of_customers": 2.83,
+        "avg_recency_days": 29.5,
+        "avg_frequency_orders": 1.0,
+        "avg_monetary_net_gbp": 192.05,
+        "segment_total_net_rev_gbp": 31689.06,
+        "pct_of_registered_net_rev": 0.19
+      },
+      {
+        "rfm_segment": "5. Potential Loyal",
+        "customer_count": 724,
+        "pct_of_customers": 12.41,
+        "avg_recency_days": 64.4,
+        "avg_frequency_orders": 2.19,
+        "avg_monetary_net_gbp": 498.53,
+        "segment_total_net_rev_gbp": 360936.1,
+        "pct_of_registered_net_rev": 2.21
+      },
+      {
+        "rfm_segment": "6. Lost",
+        "customer_count": 1983,
+        "pct_of_customers": 34.0,
+        "avg_recency_days": 420.8,
+        "avg_frequency_orders": 1.59,
+        "avg_monetary_net_gbp": 373.7,
+        "segment_total_net_rev_gbp": 741044.37,
+        "pct_of_registered_net_rev": 4.53
+      }
+    ]
+  },
+  "Q16": {
+    "title": "Which specific High-Value VIP/Loyal Customers are currently At-Risk (Inactive > 90 Days)?",
+    "business_question": "Which individual registered customers with at least \u00a310,000 in lifetime Net Spend and >= 5 orders have not placed an order in over 90 days?",
+    "row_count": 15,
+    "results": [
+      {
+        "customer_id": 16754,
+        "country_name": "United Kingdom",
+        "completed_orders": 29,
+        "first_order_date": "2010-03-08",
+        "last_order_date": "2010-12-02",
+        "days_inactive_recency": 373,
+        "lifetime_net_revenue_gbp": 54692.82,
+        "customer_aov_gbp": 2258.62
+      },
+      {
+        "customer_id": 13093,
+        "country_name": "United Kingdom",
+        "completed_orders": 55,
+        "first_order_date": "2009-12-04",
+        "last_order_date": "2011-03-09",
+        "days_inactive_recency": 276,
+        "lifetime_net_revenue_gbp": 53283.3,
+        "customer_aov_gbp": 984.44
+      },
+      {
+        "customer_id": 17850,
+        "country_name": "United Kingdom",
+        "completed_orders": 155,
+        "first_order_date": "2009-12-05",
+        "last_order_date": "2010-12-02",
+        "days_inactive_recency": 373,
+        "lifetime_net_revenue_gbp": 50407.77,
+        "customer_aov_gbp": 330.38
+      },
+      {
+        "customer_id": 13902,
+        "country_name": "Denmark",
+        "completed_orders": 5,
+        "first_order_date": "2009-12-15",
+        "last_order_date": "2010-03-17",
+        "days_inactive_recency": 633,
+        "lifetime_net_revenue_gbp": 30375.26,
+        "customer_aov_gbp": 6804.65
+      },
+      {
+        "customer_id": 13802,
+        "country_name": "United Kingdom",
+        "completed_orders": 19,
+        "first_order_date": "2010-02-16",
+        "last_order_date": "2011-07-24",
+        "days_inactive_recency": 139,
+        "lifetime_net_revenue_gbp": 25491.56,
+        "customer_aov_gbp": 1382.06
+      },
+      {
+        "customer_id": 12482,
+        "country_name": "Sweden",
+        "completed_orders": 27,
+        "first_order_date": "2010-02-24",
+        "last_order_date": "2010-05-12",
+        "days_inactive_recency": 577,
+        "lifetime_net_revenue_gbp": 21941.72,
+        "customer_aov_gbp": 812.66
+      },
+      {
+        "customer_id": 13027,
+        "country_name": "United Kingdom",
+        "completed_orders": 19,
+        "first_order_date": "2010-01-20",
+        "last_order_date": "2011-08-18",
+        "days_inactive_recency": 114,
+        "lifetime_net_revenue_gbp": 17143.2,
+        "customer_aov_gbp": 907.33
+      },
+      {
+        "customer_id": 15808,
+        "country_name": "United Kingdom",
+        "completed_orders": 21,
+        "first_order_date": "2009-12-01",
+        "last_order_date": "2011-02-06",
+        "days_inactive_recency": 307,
+        "lifetime_net_revenue_gbp": 17038.95,
+        "customer_aov_gbp": 818.11
+      },
+      {
+        "customer_id": 16553,
+        "country_name": "United Kingdom",
+        "completed_orders": 33,
+        "first_order_date": "2010-02-11",
+        "last_order_date": "2011-06-29",
+        "days_inactive_recency": 164,
+        "lifetime_net_revenue_gbp": 16500.12,
+        "customer_aov_gbp": 502.55
+      },
+      {
+        "customer_id": 16180,
+        "country_name": "United Kingdom",
+        "completed_orders": 13,
+        "first_order_date": "2010-06-23",
+        "last_order_date": "2011-08-31",
+        "days_inactive_recency": 101,
+        "lifetime_net_revenue_gbp": 16170.27,
+        "customer_aov_gbp": 1249.99
+      },
+      {
+        "customer_id": 12980,
+        "country_name": "United Kingdom",
+        "completed_orders": 21,
+        "first_order_date": "2009-12-02",
+        "last_order_date": "2011-07-05",
+        "days_inactive_recency": 158,
+        "lifetime_net_revenue_gbp": 15909.39,
+        "customer_aov_gbp": 773.61
+      },
+      {
+        "customer_id": 13564,
+        "country_name": "United Kingdom",
+        "completed_orders": 36,
+        "first_order_date": "2009-12-02",
+        "last_order_date": "2010-12-20",
+        "days_inactive_recency": 355,
+        "lifetime_net_revenue_gbp": 15613.1,
+        "customer_aov_gbp": 441.12
+      },
+      {
+        "customer_id": 15768,
+        "country_name": "United Kingdom",
+        "completed_orders": 34,
+        "first_order_date": "2009-12-03",
+        "last_order_date": "2011-08-16",
+        "days_inactive_recency": 116,
+        "lifetime_net_revenue_gbp": 15307.26,
+        "customer_aov_gbp": 450.26
+      },
+      {
+        "customer_id": 17448,
+        "country_name": "United Kingdom",
+        "completed_orders": 41,
+        "first_order_date": "2010-03-04",
+        "last_order_date": "2010-06-28",
+        "days_inactive_recency": 530,
+        "lifetime_net_revenue_gbp": 14375.01,
+        "customer_aov_gbp": 352.41
+      },
+      {
+        "customer_id": 18087,
+        "country_name": "United Kingdom",
+        "completed_orders": 16,
+        "first_order_date": "2009-12-01",
+        "last_order_date": "2011-02-22",
+        "days_inactive_recency": 291,
+        "lifetime_net_revenue_gbp": 13563.62,
+        "customer_aov_gbp": 869.29
+      }
+    ]
+  },
+  "Q17": {
+    "title": "What is the Year-over-Year (YoY) Customer Retention Rate % from 2010 to 2011?",
+    "business_question": "Out of all registered customers who placed a completed merchandise order in calendar year 2010, what percentage returned to place at least one completed order in 2011?",
+    "row_count": 1,
+    "results": [
+      {
+        "active_customers_2010": 4205,
+        "active_customers_2011": 4214,
+        "retained_2010_to_2011": 2656,
+        "churned_after_2010": 1549,
+        "newly_acquired_in_2011": 1537,
+        "annual_customer_retention_rate_pct": 63.16
+      }
+    ]
+  },
+  "Q18": {
+    "title": "How do products distribute across the 4-Quadrant Product Performance Matrix (High/Low Revenue \u00d7 High/Low Volume)?",
+    "business_question": "When active merchandise products are split at the median for Net Revenue and Unit Volume, how many SKUs and how much revenue fall into each of the 4 strategic product quadrants?",
+    "row_count": 4,
+    "results": [
+      {
+        "product_quadrant": "1. High Revenue / High Volume (Core Stars)",
+        "sku_count": 1953,
+        "pct_of_active_skus": 41.51,
+        "total_gross_units": 9962089,
+        "total_net_revenue_gbp": 17031323.0,
+        "pct_of_net_revenue": 89.98
+      },
+      {
+        "product_quadrant": "2. High Revenue / Low Volume (Premium Anchors)",
+        "sku_count": 399,
+        "pct_of_active_skus": 8.48,
+        "total_gross_units": 151193,
+        "total_net_revenue_gbp": 1014922.62,
+        "pct_of_net_revenue": 5.36
+      },
+      {
+        "product_quadrant": "3. Low Revenue / High Volume (Traffic Builders)",
+        "sku_count": 399,
+        "pct_of_active_skus": 8.48,
+        "total_gross_units": 694917,
+        "total_net_revenue_gbp": 274441.95,
+        "pct_of_net_revenue": 1.45
+      },
+      {
+        "product_quadrant": "4. Low Revenue / Low Volume (Dead Stock / Rationalize)",
+        "sku_count": 1954,
+        "pct_of_active_skus": 41.53,
+        "total_gross_units": 298214,
+        "total_net_revenue_gbp": 607275.76,
+        "pct_of_net_revenue": 3.21
+      }
+    ]
+  },
+  "Q19": {
+    "title": "Which major products (Gross Revenue >= \u00a310,000) have the highest cancellation rates?",
+    "business_question": "Which commercial products with at least \u00a310,000 in Gross Invoiced Sales lose the highest percentage of their revenue to order cancellations/returns?",
+    "row_count": 15,
+    "results": [
+      {
+        "stock_code": "23843",
+        "product_name": "PAPER CRAFT , LITTLE BIRDIE",
+        "completed_orders": 1,
+        "cancelled_orders": 1,
+        "gross_revenue_gbp": 168469.6,
+        "cancelled_revenue_gbp": 168469.6,
+        "net_revenue_gbp": 0.0,
+        "cancellation_loss_pct": 100.0
+      },
+      {
+        "stock_code": "23166",
+        "product_name": "MEDIUM CERAMIC TOP STORAGE JAR",
+        "completed_orders": 247,
+        "cancelled_orders": 10,
+        "gross_revenue_gbp": 81700.92,
+        "cancelled_revenue_gbp": 77479.64,
+        "net_revenue_gbp": 4221.28,
+        "cancellation_loss_pct": 94.83
+      },
+      {
+        "stock_code": "79323W",
+        "product_name": "WHITE CHERRY LIGHTS",
+        "completed_orders": 349,
+        "cancelled_orders": 124,
+        "gross_revenue_gbp": 18048.72,
+        "cancelled_revenue_gbp": 6421.1,
+        "net_revenue_gbp": 11627.62,
+        "cancellation_loss_pct": 35.58
+      },
+      {
+        "stock_code": "79323P",
+        "product_name": "PINK CHERRY LIGHTS",
+        "completed_orders": 265,
+        "cancelled_orders": 86,
+        "gross_revenue_gbp": 13787.93,
+        "cancelled_revenue_gbp": 4021.35,
+        "net_revenue_gbp": 9766.58,
+        "cancellation_loss_pct": 29.17
+      },
+      {
+        "stock_code": "21108",
+        "product_name": "FAIRY CAKE FLANNEL ASSORTED COLOUR",
+        "completed_orders": 613,
+        "cancelled_orders": 4,
+        "gross_revenue_gbp": 25407.27,
+        "cancelled_revenue_gbp": 6614.37,
+        "net_revenue_gbp": 18792.9,
+        "cancellation_loss_pct": 26.03
+      },
+      {
+        "stock_code": "21735",
+        "product_name": "TWO DOOR CURIO CABINET",
+        "completed_orders": 262,
+        "cancelled_orders": 37,
+        "gross_revenue_gbp": 11112.85,
+        "cancelled_revenue_gbp": 2535.6,
+        "net_revenue_gbp": 8577.25,
+        "cancellation_loss_pct": 22.82
+      },
+      {
+        "stock_code": "22655",
+        "product_name": "VINTAGE RED KITCHEN CABINET",
+        "completed_orders": 53,
+        "cancelled_orders": 10,
+        "gross_revenue_gbp": 12845.0,
+        "cancelled_revenue_gbp": 2320.5,
+        "net_revenue_gbp": 10524.5,
+        "cancellation_loss_pct": 18.07
+      },
+      {
+        "stock_code": "22273",
+        "product_name": "FELTCRAFT DOLL MOLLY",
+        "completed_orders": 810,
+        "cancelled_orders": 8,
+        "gross_revenue_gbp": 20150.99,
+        "cancelled_revenue_gbp": 3562.8,
+        "net_revenue_gbp": 16588.19,
+        "cancellation_loss_pct": 17.68
+      },
+      {
+        "stock_code": "22191",
+        "product_name": "IVORY DINER WALL CLOCK",
+        "completed_orders": 620,
+        "cancelled_orders": 22,
+        "gross_revenue_gbp": 16216.05,
+        "cancelled_revenue_gbp": 2703.85,
+        "net_revenue_gbp": 13512.2,
+        "cancellation_loss_pct": 16.67
+      },
+      {
+        "stock_code": "47566B",
+        "product_name": "TEA TIME PARTY BUNTING",
+        "completed_orders": 874,
+        "cancelled_orders": 11,
+        "gross_revenue_gbp": 27564.75,
+        "cancelled_revenue_gbp": 4490.5,
+        "net_revenue_gbp": 23074.25,
+        "cancellation_loss_pct": 16.29
+      },
+      {
+        "stock_code": "71477",
+        "product_name": "COLOUR GLASS. STAR T-LIGHT HOLDER",
+        "completed_orders": 809,
+        "cancelled_orders": 67,
+        "gross_revenue_gbp": 44680.75,
+        "cancelled_revenue_gbp": 7164.12,
+        "net_revenue_gbp": 37516.63,
+        "cancellation_loss_pct": 16.03
+      },
+      {
+        "stock_code": "22838",
+        "product_name": "3 TIER CAKE TIN RED AND CREAM",
+        "completed_orders": 271,
+        "cancelled_orders": 21,
+        "gross_revenue_gbp": 13220.86,
+        "cancelled_revenue_gbp": 1801.75,
+        "net_revenue_gbp": 11419.11,
+        "cancellation_loss_pct": 13.63
+      },
+      {
+        "stock_code": "21749",
+        "product_name": "LARGE RED RETROSPOT WINDMILL",
+        "completed_orders": 286,
+        "cancelled_orders": 8,
+        "gross_revenue_gbp": 10980.98,
+        "cancelled_revenue_gbp": 1381.9,
+        "net_revenue_gbp": 9599.08,
+        "cancellation_loss_pct": 12.58
+      },
+      {
+        "stock_code": "22333",
+        "product_name": "RETROSPOT PARTY BAG + STICKER SET",
+        "completed_orders": 697,
+        "cancelled_orders": 22,
+        "gross_revenue_gbp": 15639.65,
+        "cancelled_revenue_gbp": 1947.9,
+        "net_revenue_gbp": 13691.75,
+        "cancellation_loss_pct": 12.45
+      },
+      {
+        "stock_code": "84078A",
+        "product_name": "SET/4 WHITE RETRO STORAGE CUBES",
+        "completed_orders": 328,
+        "cancelled_orders": 20,
+        "gross_revenue_gbp": 43844.96,
+        "cancelled_revenue_gbp": 5187.65,
+        "net_revenue_gbp": 38657.31,
+        "cancellation_loss_pct": 11.83
+      }
+    ]
+  },
+  "Q20": {
+    "title": "Which products are the bottom-performing 'Dead Stock' items?",
+    "business_question": "Which active retail merchandise SKUs sit at the very bottom of the catalog with positive net revenue under \u00a35.00 and 1\u20132 lifetime orders?",
+    "row_count": 15,
+    "results": [
+      {
+        "stock_code": "35930",
+        "product_name": "PINK HEART CHRISTMAS DECORATION",
+        "completed_orders": 1,
+        "gross_units_sold": 1,
+        "net_revenue_gbp": 0.38
+      },
+      {
+        "stock_code": "84205C",
+        "product_name": "HAPPY BIRTHDAY GINGER CAT CARD",
+        "completed_orders": 1,
+        "gross_units_sold": 2,
+        "net_revenue_gbp": 0.38
+      },
+      {
+        "stock_code": "20721",
+        "product_name": "OWLS CHARLOTTE BAG",
+        "completed_orders": 1,
+        "gross_units_sold": 1,
+        "net_revenue_gbp": 0.85
+      },
+      {
+        "stock_code": "84845A",
+        "product_name": "HOLLYHOCK SQUARE HANDY TIN",
+        "completed_orders": 1,
+        "gross_units_sold": 1,
+        "net_revenue_gbp": 1.25
+      },
+      {
+        "stock_code": "35950",
+        "product_name": "FOLKART HEART CHRISTMAS DECORATIONS",
+        "completed_orders": 1,
+        "gross_units_sold": 1,
+        "net_revenue_gbp": 1.25
+      },
+      {
+        "stock_code": "35980B",
+        "product_name": "RED TOP SCANDINAVIAN HEART",
+        "completed_orders": 2,
+        "gross_units_sold": 4,
+        "net_revenue_gbp": 1.52
+      },
+      {
+        "stock_code": "85024A",
+        "product_name": "CRYSTAL SMALL JEWELLED PHOTOFRAME",
+        "completed_orders": 1,
+        "gross_units_sold": 1,
+        "net_revenue_gbp": 1.65
+      },
+      {
+        "stock_code": "72796C",
+        "product_name": "S/3 ROSE GARDEN SCENT SQU CANDLE",
+        "completed_orders": 1,
+        "gross_units_sold": 1,
+        "net_revenue_gbp": 1.65
+      },
+      {
+        "stock_code": "23664",
+        "product_name": "FLOWER SHOP DESIGN MUG",
+        "completed_orders": 1,
+        "gross_units_sold": 1,
+        "net_revenue_gbp": 1.65
+      },
+      {
+        "stock_code": "21585",
+        "product_name": "SWALLOW SMALL TUBE MATCHES",
+        "completed_orders": 1,
+        "gross_units_sold": 1,
+        "net_revenue_gbp": 1.65
+      },
+      {
+        "stock_code": "10109",
+        "product_name": "BENDY COLOUR PENCILS",
+        "completed_orders": 1,
+        "gross_units_sold": 4,
+        "net_revenue_gbp": 1.68
+      },
+      {
+        "stock_code": "72754D",
+        "product_name": "F FAIRY POTPOURRI CUSHIONS SUMMER",
+        "completed_orders": 1,
+        "gross_units_sold": 1,
+        "net_revenue_gbp": 1.69
+      },
+      {
+        "stock_code": "30086C",
+        "product_name": "ASSORTED FRUIT STRAWS",
+        "completed_orders": 1,
+        "gross_units_sold": 1,
+        "net_revenue_gbp": 1.7
+      },
+      {
+        "stock_code": "20737",
+        "product_name": "RED MINI TAPE MEASURE",
+        "completed_orders": 1,
+        "gross_units_sold": 1,
+        "net_revenue_gbp": 1.7
+      },
+      {
+        "stock_code": "35837",
+        "product_name": "SET OF SIX SILVER+RED FLOCK BAUBLES",
+        "completed_orders": 1,
+        "gross_units_sold": 2,
+        "net_revenue_gbp": 1.7
+      }
+    ]
+  },
+  "Q21": {
+    "title": "Pareto 80/20 Product Concentration Analysis (ABC Catalog Classification)",
+    "business_question": "Does the Pareto 80/20 rule hold for our product catalog\u2014specifically, what percentage of active SKUs generates 80% (`Class A`), the next 15% (`Class B`), and the bottom 5% (`Class C`) of company Net Merchandise Revenue?",
+    "row_count": 3,
+    "results": [
+      {
+        "abc_pareto_class": "Class A (Top ~80% Revenue Drivers)",
+        "sku_count": 1037,
+        "pct_of_all_active_skus": 22.04,
+        "class_net_revenue_gbp": 15140029.08,
+        "pct_of_total_net_revenue": 79.99
+      },
+      {
+        "abc_pareto_class": "Class B (Next 15% Revenue Contributors)",
+        "sku_count": 1257,
+        "pct_of_all_active_skus": 26.72,
+        "class_net_revenue_gbp": 2841199.22,
+        "pct_of_total_net_revenue": 15.01
+      },
+      {
+        "abc_pareto_class": "Class C (Bottom 5% Long-Tail SKUs)",
+        "sku_count": 2411,
+        "pct_of_all_active_skus": 51.24,
+        "class_net_revenue_gbp": 946735.03,
+        "pct_of_total_net_revenue": 5.0
+      }
+    ]
+  },
+  "Q22": {
+    "title": "Pareto Customer Revenue Concentration Analysis (Top 5%, 10%, 20%, and Bottom 50% Buyers)",
+    "business_question": "What percentage of Registered Customer Net Revenue is concentrated in the Top 5%, Top 10%, Top 20%, and Bottom 50% of registered customers?",
+    "row_count": 5,
+    "results": [
+      {
+        "concentration_tier": "1. Top 5% VIP Customers",
+        "customer_count": 291,
+        "tier_net_revenue_gbp": 8358753.49,
+        "share_of_registered_net_rev_pct": 51.09,
+        "avg_revenue_per_customer_gbp": 28724.24
+      },
+      {
+        "concentration_tier": "2. Top 6% - 10% Customers",
+        "customer_count": 292,
+        "tier_net_revenue_gbp": 1977476.81,
+        "share_of_registered_net_rev_pct": 12.09,
+        "avg_revenue_per_customer_gbp": 6772.18
+      },
+      {
+        "concentration_tier": "3. Top 11% - 20% Customers",
+        "customer_count": 583,
+        "tier_net_revenue_gbp": 2212346.86,
+        "share_of_registered_net_rev_pct": 13.52,
+        "avg_revenue_per_customer_gbp": 3794.76
+      },
+      {
+        "concentration_tier": "4. Middle 21% - 50% Customers",
+        "customer_count": 1750,
+        "tier_net_revenue_gbp": 2729630.06,
+        "share_of_registered_net_rev_pct": 16.68,
+        "avg_revenue_per_customer_gbp": 1559.79
+      },
+      {
+        "concentration_tier": "5. Bottom 50% Customers",
+        "customer_count": 2916,
+        "tier_net_revenue_gbp": 1083377.66,
+        "share_of_registered_net_rev_pct": 6.62,
+        "avg_revenue_per_customer_gbp": 371.53
+      }
+    ]
+  },
+  "Q23": {
+    "title": "Market Basket / Product Affinity Analysis (Top 15 Co-Purchased Product Pairs)",
+    "business_question": "Which pairs of retail products are most frequently bought together on the exact same completed invoice (cross-selling / bundling affinity)?",
+    "row_count": 15,
+    "results": [
+      {
+        "product_a_code": "22386",
+        "product_a_name": "JUMBO BAG PINK POLKADOT",
+        "product_b_code": "85099B",
+        "product_b_name": "JUMBO BAG RED RETROSPOT",
+        "co_purchased_orders": 1428
+      },
+      {
+        "product_a_code": "21931",
+        "product_a_name": "JUMBO STORAGE BAG SUKI",
+        "product_b_code": "85099B",
+        "product_b_name": "JUMBO BAG RED RETROSPOT",
+        "co_purchased_orders": 1328
+      },
+      {
+        "product_a_code": "21733",
+        "product_a_name": "RED HANGING HEART T-LIGHT HOLDER",
+        "product_b_code": "85123A",
+        "product_b_name": "WHITE HANGING HEART T-LIGHT HOLDER",
+        "co_purchased_orders": 1242
+      },
+      {
+        "product_a_code": "20725",
+        "product_a_name": "LUNCH BAG RED RETROSPOT",
+        "product_b_code": "20727",
+        "product_b_name": "LUNCH BAG BLACK SKULL.",
+        "co_purchased_orders": 1202
+      },
+      {
+        "product_a_code": "21212",
+        "product_a_name": "PACK OF 72 RETROSPOT CAKE CASES",
+        "product_b_code": "84991",
+        "product_b_name": "60 TEATIME FAIRY CAKE CASES",
+        "co_purchased_orders": 1197
+      },
+      {
+        "product_a_code": "85099B",
+        "product_a_name": "JUMBO BAG RED RETROSPOT",
+        "product_b_code": "85099F",
+        "product_b_name": "JUMBO BAG STRAWBERRY",
+        "co_purchased_orders": 1189
+      },
+      {
+        "product_a_code": "20725",
+        "product_a_name": "LUNCH BAG RED RETROSPOT",
+        "product_b_code": "22383",
+        "product_b_name": "LUNCH BAG SUKI DESIGN",
+        "co_purchased_orders": 1177
+      },
+      {
+        "product_a_code": "22411",
+        "product_a_name": "JUMBO SHOPPER VINTAGE RED PAISLEY",
+        "product_b_code": "85099B",
+        "product_b_name": "JUMBO BAG RED RETROSPOT",
+        "co_purchased_orders": 1163
+      },
+      {
+        "product_a_code": "20725",
+        "product_a_name": "LUNCH BAG RED RETROSPOT",
+        "product_b_code": "22384",
+        "product_b_name": "LUNCH BAG PINK POLKADOT",
+        "co_purchased_orders": 1156
+      },
+      {
+        "product_a_code": "82482",
+        "product_a_name": "WOODEN PICTURE FRAME WHITE FINISH",
+        "product_b_code": "82494L",
+        "product_b_name": "WOODEN FRAME ANTIQUE WHITE",
+        "co_purchased_orders": 1114
+      },
+      {
+        "product_a_code": "85099B",
+        "product_a_name": "JUMBO BAG RED RETROSPOT",
+        "product_b_code": "85099C",
+        "product_b_name": "JUMBO BAG BAROQUE BLACK WHITE",
+        "co_purchased_orders": 1113
+      },
+      {
+        "product_a_code": "21212",
+        "product_a_name": "PACK OF 72 RETROSPOT CAKE CASES",
+        "product_b_code": "21977",
+        "product_b_name": "PACK OF 60 PINK PAISLEY CAKE CASES",
+        "co_purchased_orders": 1111
+      },
+      {
+        "product_a_code": "21231",
+        "product_a_name": "SWEETHEART CERAMIC TRINKET BOX",
+        "product_b_code": "21232",
+        "product_b_name": "STRAWBERRY CERAMIC TRINKET BOX",
+        "co_purchased_orders": 1109
+      },
+      {
+        "product_a_code": "20725",
+        "product_a_name": "LUNCH BAG RED RETROSPOT",
+        "product_b_code": "85099B",
+        "product_b_name": "JUMBO BAG RED RETROSPOT",
+        "co_purchased_orders": 1105
+      },
+      {
+        "product_a_code": "20724",
+        "product_a_name": "RED RETROSPOT CHARLOTTE BAG",
+        "product_b_code": "22356",
+        "product_b_name": "CHARLOTTE BAG PINK POLKADOT",
+        "co_purchased_orders": 1077
+      }
+    ]
+  },
+  "Q24": {
+    "title": "Non-Merchandise & Accounting Fee Audit (Finance Scope Breakdown)",
+    "business_question": "What is the exact financial breakdown of all non-merchandise codes (`POST`, `DOT`, `M`, `AMAZONFEE`, `BANK CHARGES`, `B` Bad Debt, `C2`, `D`, `S`, `CRUK`) isolated in the Finance scope?",
+    "row_count": 15,
+    "results": [
+      {
+        "stock_code": "DOT",
+        "fee_description": "DOTCOM POSTAGE",
+        "stock_code_category": "Postage",
+        "transaction_rows": 1418,
+        "unique_invoices": 1418,
+        "completed_charges_gbp": 309854.11,
+        "cancelled_credits_gbp": 10.01,
+        "net_financial_impact_gbp": 309844.1
+      },
+      {
+        "stock_code": "AMAZONFEE",
+        "fee_description": "AMAZON FEE",
+        "stock_code_category": "Marketplace_Fee",
+        "transaction_rows": 36,
+        "unique_invoices": 36,
+        "completed_charges_gbp": 20467.8,
+        "cancelled_credits_gbp": 241988.3,
+        "net_financial_impact_gbp": -221520.5
+      },
+      {
+        "stock_code": "B",
+        "fee_description": "ADJUST BAD DEBT",
+        "stock_code_category": "Bad_Debt",
+        "transaction_rows": 6,
+        "unique_invoices": 6,
+        "completed_charges_gbp": 0.0,
+        "cancelled_credits_gbp": 0.0,
+        "net_financial_impact_gbp": -147614.08
+      },
+      {
+        "stock_code": "POST",
+        "fee_description": "POSTAGE",
+        "stock_code_category": "Postage",
+        "transaction_rows": 2079,
+        "unique_invoices": 2077,
+        "completed_charges_gbp": 125682.42,
+        "cancelled_credits_gbp": 15252.01,
+        "net_financial_impact_gbp": 110430.41
+      },
+      {
+        "stock_code": "M",
+        "fee_description": "MANUAL",
+        "stock_code_category": "Manual_Adjustment",
+        "transaction_rows": 1385,
+        "unique_invoices": 1284,
+        "completed_charges_gbp": 339241.29,
+        "cancelled_credits_gbp": 423299.71,
+        "net_financial_impact_gbp": -83311.28
+      },
+      {
+        "stock_code": "BANK CHARGES",
+        "fee_description": "BANK CHARGES",
+        "stock_code_category": "Bank_Fee",
+        "transaction_rows": 100,
+        "unique_invoices": 95,
+        "completed_charges_gbp": 519.24,
+        "cancelled_credits_gbp": 36001.49,
+        "net_financial_impact_gbp": -35482.25
+      },
+      {
+        "stock_code": "C2",
+        "fee_description": "CARRIAGE",
+        "stock_code_category": "Postage",
+        "transaction_rows": 274,
+        "unique_invoices": 274,
+        "completed_charges_gbp": 13426.0,
+        "cancelled_credits_gbp": 290.0,
+        "net_financial_impact_gbp": 13136.0
+      },
+      {
+        "stock_code": "D",
+        "fee_description": "DISCOUNT",
+        "stock_code_category": "Discount",
+        "transaction_rows": 173,
+        "unique_invoices": 151,
+        "completed_charges_gbp": 397.89,
+        "cancelled_credits_gbp": 13277.52,
+        "net_financial_impact_gbp": -12879.63
+      },
+      {
+        "stock_code": "CRUK",
+        "fee_description": "CRUK COMMISSION",
+        "stock_code_category": "Charity_Commission",
+        "transaction_rows": 16,
+        "unique_invoices": 16,
+        "completed_charges_gbp": 0.0,
+        "cancelled_credits_gbp": 7933.43,
+        "net_financial_impact_gbp": -7933.43
+      },
+      {
+        "stock_code": "ADJUST",
+        "fee_description": "ADJUSTMENT BY JOHN ON 26/01/2010 16",
+        "stock_code_category": "Accounting_Adjustment",
+        "transaction_rows": 67,
+        "unique_invoices": 67,
+        "completed_charges_gbp": 8897.93,
+        "cancelled_credits_gbp": 2062.69,
+        "net_financial_impact_gbp": 6835.24
+      },
+      {
+        "stock_code": "S",
+        "fee_description": "SAMPLES",
+        "stock_code_category": "Sample",
+        "transaction_rows": 101,
+        "unique_invoices": 37,
+        "completed_charges_gbp": 136.85,
+        "cancelled_credits_gbp": 6127.96,
+        "net_financial_impact_gbp": -5991.11
+      },
+      {
+        "stock_code": "ADJUST2",
+        "fee_description": "ADJUSTMENT BY PETER ON JUN 25 2010",
+        "stock_code_category": "Accounting_Adjustment",
+        "transaction_rows": 3,
+        "unique_invoices": 3,
+        "completed_charges_gbp": 731.05,
+        "cancelled_credits_gbp": 0.0,
+        "net_financial_impact_gbp": 731.05
+      },
+      {
+        "stock_code": "GIFT_0001_30",
+        "fee_description": "DOTCOMGIFTSHOP GIFT VOUCHER \u00a330.00",
+        "stock_code_category": "Gift_Voucher",
+        "transaction_rows": 24,
+        "unique_invoices": 24,
+        "completed_charges_gbp": 610.09,
+        "cancelled_credits_gbp": 0.0,
+        "net_financial_impact_gbp": 610.09
+      },
+      {
+        "stock_code": "GIFT_0001_20",
+        "fee_description": "DOTCOMGIFTSHOP GIFT VOUCHER \u00a320.00",
+        "stock_code_category": "Gift_Voucher",
+        "transaction_rows": 26,
+        "unique_invoices": 26,
+        "completed_charges_gbp": 471.06,
+        "cancelled_credits_gbp": 0.0,
+        "net_financial_impact_gbp": 471.06
+      },
+      {
+        "stock_code": "GIFT_0001_50",
+        "fee_description": "DOTCOMGIFTSHOP GIFT VOUCHER \u00a350.00",
+        "stock_code_category": "Gift_Voucher",
+        "transaction_rows": 6,
+        "unique_invoices": 6,
+        "completed_charges_gbp": 253.59,
+        "cancelled_credits_gbp": 0.0,
+        "net_financial_impact_gbp": 253.59
+      }
+    ]
+  },
+  "Q25": {
+    "title": "Warehouse Operations Inventory Write-Off Audit (Top 15 Damaged/Lost SKUs)",
+    "business_question": "Which physical products have the largest negative-quantity warehouse stock write-offs (`Warehouse_Damage_WriteOff`) in the Operations audit scope?",
+    "row_count": 15,
+    "results": [
+      {
+        "stock_code": "84016",
+        "product_name": "FLAG OF ST GEORGE CAR FLAG",
+        "writeoff_events": 5,
+        "total_units_written_off": -20899
+      },
+      {
+        "stock_code": "23005",
+        "product_name": "TRAVEL CARD WALLET I LOVE LONDON",
+        "writeoff_events": 2,
+        "total_units_written_off": -19200
+      },
+      {
+        "stock_code": "20852",
+        "product_name": "GIVEN AWAY",
+        "writeoff_events": 5,
+        "total_units_written_off": -18800
+      },
+      {
+        "stock_code": "22126",
+        "product_name": "GIVEN AWAY",
+        "writeoff_events": 3,
+        "total_units_written_off": -16400
+      },
+      {
+        "stock_code": "22197",
+        "product_name": "SMALL POPCORN HOLDER",
+        "writeoff_events": 2,
+        "total_units_written_off": -10220
+      },
+      {
+        "stock_code": "22759",
+        "product_name": "SET OF 3 NOTEBOOKS IN PARCEL",
+        "writeoff_events": 2,
+        "total_units_written_off": -9927
+      },
+      {
+        "stock_code": "23003",
+        "product_name": "TRAVEL CARD WALLET VINTAGE ROSE",
+        "writeoff_events": 1,
+        "total_units_written_off": -9058
+      },
+      {
+        "stock_code": "10120",
+        "product_name": "DOGGY RUBBER",
+        "writeoff_events": 1,
+        "total_units_written_off": -9000
+      },
+      {
+        "stock_code": "16235",
+        "product_name": "RECYCLED PENCIL WITH RABBIT ERASER",
+        "writeoff_events": 1,
+        "total_units_written_off": -9000
+      },
+      {
+        "stock_code": "22752",
+        "product_name": "SET 7 BABUSHKA NESTING BOXES",
+        "writeoff_events": 1,
+        "total_units_written_off": -6000
+      },
+      {
+        "stock_code": "72140F",
+        "product_name": "HAPPY ANNIVERSARY CANDLE LETTERS",
+        "writeoff_events": 1,
+        "total_units_written_off": -5368
+      },
+      {
+        "stock_code": "22753",
+        "product_name": "SMALL YELLOW BABUSHKA NOTEBOOK",
+        "writeoff_events": 1,
+        "total_units_written_off": -5000
+      },
+      {
+        "stock_code": "22754",
+        "product_name": "SMALL RED BABUSHKA NOTEBOOK",
+        "writeoff_events": 1,
+        "total_units_written_off": -5000
+      },
+      {
+        "stock_code": "22755",
+        "product_name": "SMALL PURPLE BABUSHKA NOTEBOOK",
+        "writeoff_events": 1,
+        "total_units_written_off": -5000
+      },
+      {
+        "stock_code": "22756",
+        "product_name": "LARGE YELLOW BABUSHKA NOTEBOOK",
+        "writeoff_events": 1,
+        "total_units_written_off": -5000
+      }
+    ]
+  },
+  "Q26": {
+    "title": "International Export Market Growth & Strategic Classification (2011 vs. 2010)",
+    "business_question": "How did non-UK international export markets perform in 2011 compared to 2010 across Net Revenue, Orders, Customers, and AOV, and which markets are empirically classified as Strong vs. Growing vs. Small?",
+    "row_count": 18,
+    "results": [
+      {
+        "country_name": "EIRE",
+        "region_group": "Europe",
+        "total_completed_orders": 581,
+        "unique_customers": 3,
+        "net_rev_2010_gbp": 333638.6,
+        "net_rev_2011_gbp": 250700.07,
+        "lifetime_net_rev_gbp": 603116.61,
+        "yoy_growth_2011_pct": -24.86,
+        "aov_gbp": 1073.0,
+        "market_classification": "Strong Established Export Market"
+      },
+      {
+        "country_name": "Netherlands",
+        "region_group": "Europe",
+        "total_completed_orders": 216,
+        "unique_customers": 22,
+        "net_rev_2010_gbp": 256324.64,
+        "net_rev_2011_gbp": 274725.06,
+        "lifetime_net_rev_gbp": 546095.43,
+        "yoy_growth_2011_pct": 7.18,
+        "aov_gbp": 2545.25,
+        "market_classification": "Strong Established Export Market"
+      },
+      {
+        "country_name": "Germany",
+        "region_group": "Europe",
+        "total_completed_orders": 753,
+        "unique_customers": 107,
+        "net_rev_2010_gbp": 178083.25,
+        "net_rev_2011_gbp": 188036.22,
+        "lifetime_net_rev_gbp": 374573.51,
+        "yoy_growth_2011_pct": 5.59,
+        "aov_gbp": 509.02,
+        "market_classification": "Strong Established Export Market"
+      },
+      {
+        "country_name": "France",
+        "region_group": "Europe",
+        "total_completed_orders": 598,
+        "unique_customers": 93,
+        "net_rev_2010_gbp": 114846.92,
+        "net_rev_2011_gbp": 173587.24,
+        "lifetime_net_rev_gbp": 293431.2,
+        "yoy_growth_2011_pct": 51.15,
+        "aov_gbp": 520.22,
+        "market_classification": "Strong Established Export Market"
+      },
+      {
+        "country_name": "Australia",
+        "region_group": "Asia-Pacific",
+        "total_completed_orders": 89,
+        "unique_customers": 15,
+        "net_rev_2010_gbp": 30247.0,
+        "net_rev_2011_gbp": 135984.9,
+        "lifetime_net_rev_gbp": 166282.15,
+        "yoy_growth_2011_pct": 349.58,
+        "aov_gbp": 1885.39,
+        "market_classification": "Growing / Potential Export Market"
+      },
+      {
+        "country_name": "Switzerland",
+        "region_group": "Europe",
+        "total_completed_orders": 85,
+        "unique_customers": 22,
+        "net_rev_2010_gbp": 41190.53,
+        "net_rev_2011_gbp": 51258.13,
+        "lifetime_net_rev_gbp": 92918.06,
+        "yoy_growth_2011_pct": 24.44,
+        "aov_gbp": 1106.17,
+        "market_classification": "Growing / Potential Export Market"
+      },
+      {
+        "country_name": "Spain",
+        "region_group": "Europe",
+        "total_completed_orders": 144,
+        "unique_customers": 38,
+        "net_rev_2010_gbp": 27017.81,
+        "net_rev_2011_gbp": 50042.92,
+        "lifetime_net_rev_gbp": 84811.56,
+        "yoy_growth_2011_pct": 85.22,
+        "aov_gbp": 678.94,
+        "market_classification": "Growing / Potential Export Market"
+      },
+      {
+        "country_name": "Sweden",
+        "region_group": "Europe",
+        "total_completed_orders": 99,
+        "unique_customers": 19,
+        "net_rev_2010_gbp": 51565.26,
+        "net_rev_2011_gbp": 32520.11,
+        "lifetime_net_rev_gbp": 84345.17,
+        "yoy_growth_2011_pct": -36.93,
+        "aov_gbp": 871.91,
+        "market_classification": "Small / Opportunistic Export Market"
+      },
+      {
+        "country_name": "Denmark",
+        "region_group": "Europe",
+        "total_completed_orders": 42,
+        "unique_customers": 12,
+        "net_rev_2010_gbp": 45102.49,
+        "net_rev_2011_gbp": 16904.64,
+        "lifetime_net_rev_gbp": 63355.59,
+        "yoy_growth_2011_pct": -62.52,
+        "aov_gbp": 1605.3,
+        "market_classification": "Small / Opportunistic Export Market"
+      },
+      {
+        "country_name": "Belgium",
+        "region_group": "Europe",
+        "total_completed_orders": 143,
+        "unique_customers": 29,
+        "net_rev_2010_gbp": 21248.24,
+        "net_rev_2011_gbp": 35063.05,
+        "lifetime_net_rev_gbp": 56598.89,
+        "yoy_growth_2011_pct": 65.02,
+        "aov_gbp": 398.55,
+        "market_classification": "Growing / Potential Export Market"
+      },
+      {
+        "country_name": "Portugal",
+        "region_group": "Europe",
+        "total_completed_orders": 85,
+        "unique_customers": 23,
+        "net_rev_2010_gbp": 19123.06,
+        "net_rev_2011_gbp": 24819.35,
+        "lifetime_net_rev_gbp": 46707.99,
+        "yoy_growth_2011_pct": 29.79,
+        "aov_gbp": 556.92,
+        "market_classification": "Growing / Potential Export Market"
+      },
+      {
+        "country_name": "Channel Islands",
+        "region_group": "Europe",
+        "total_completed_orders": 54,
+        "unique_customers": 13,
+        "net_rev_2010_gbp": 21283.57,
+        "net_rev_2011_gbp": 19612.86,
+        "lifetime_net_rev_gbp": 41841.81,
+        "yoy_growth_2011_pct": -7.85,
+        "aov_gbp": 815.38,
+        "market_classification": "Small / Opportunistic Export Market"
+      },
+      {
+        "country_name": "Japan",
+        "region_group": "Asia-Pacific",
+        "total_completed_orders": 33,
+        "unique_customers": 10,
+        "net_rev_2010_gbp": 12240.8,
+        "net_rev_2011_gbp": 27714.72,
+        "lifetime_net_rev_gbp": 39746.77,
+        "yoy_growth_2011_pct": 126.41,
+        "aov_gbp": 1303.75,
+        "market_classification": "Growing / Potential Export Market"
+      },
+      {
+        "country_name": "Norway",
+        "region_group": "Europe",
+        "total_completed_orders": 39,
+        "unique_customers": 12,
+        "net_rev_2010_gbp": 9542.53,
+        "net_rev_2011_gbp": 28505.84,
+        "lifetime_net_rev_gbp": 38413.68,
+        "yoy_growth_2011_pct": 198.72,
+        "aov_gbp": 989.11,
+        "market_classification": "Growing / Potential Export Market"
+      },
+      {
+        "country_name": "Italy",
+        "region_group": "Europe",
+        "total_completed_orders": 59,
+        "unique_customers": 17,
+        "net_rev_2010_gbp": 13185.76,
+        "net_rev_2011_gbp": 14642.84,
+        "lifetime_net_rev_gbp": 28226.8,
+        "yoy_growth_2011_pct": 11.05,
+        "aov_gbp": 490.47,
+        "market_classification": "Growing / Potential Export Market"
+      },
+      {
+        "country_name": "Finland",
+        "region_group": "Europe",
+        "total_completed_orders": 54,
+        "unique_customers": 13,
+        "net_rev_2010_gbp": 6969.84,
+        "net_rev_2011_gbp": 17650.74,
+        "lifetime_net_rev_gbp": 25089.66,
+        "yoy_growth_2011_pct": 153.24,
+        "aov_gbp": 466.3,
+        "market_classification": "Growing / Potential Export Market"
+      },
+      {
+        "country_name": "Cyprus",
+        "region_group": "Europe",
+        "total_completed_orders": 35,
+        "unique_customers": 11,
+        "net_rev_2010_gbp": 9321.09,
+        "net_rev_2011_gbp": 11256.69,
+        "lifetime_net_rev_gbp": 23987.56,
+        "yoy_growth_2011_pct": 20.77,
+        "aov_gbp": 699.55,
+        "market_classification": "Growing / Potential Export Market"
+      },
+      {
+        "country_name": "Austria",
+        "region_group": "Europe",
+        "total_completed_orders": 40,
+        "unique_customers": 13,
+        "net_rev_2010_gbp": 9591.98,
+        "net_rev_2011_gbp": 8561.28,
+        "lifetime_net_rev_gbp": 20071.6,
+        "yoy_growth_2011_pct": -10.75,
+        "aov_gbp": 507.43,
+        "market_classification": "Small / Opportunistic Export Market"
+      }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+Market_Tier,Country_Count,Countries_List,Completed_Orders,Unique_Registered_Customers,Gross_Units_Sold,Gross_Revenue_GBP,Cancelled_Revenue_GBP,Net_Revenue_GBP,Global_Revenue_Share_Pct,Net_Rev_2010_GBP,Net_Rev_2011_GBP,Weighted_Gross_AOV_GBP,Tier_Cancel_Rate_Pct
+1. Core Domestic Anchor,1,United Kingdom,36184,5334,9176174,16801019.37,632076.84,16168942.53,85.43,7868958.11,7590460.61,464.32,3.76
+2. Strong Export Market,5,"EIRE, Netherlands, Germany, France, Australia",2237,240,1317136,2035366.87,51867.97,1983498.9,10.48,913140.41,1023033.49,909.86,2.55
+3A. Growing Potential Market (YoY Expanding),9,"Switzerland, Spain, Belgium, Portugal, Japan, Norway, Italy, Finland, Cyprus",677,175,260135,456323.91,19822.94,436500.97,2.31,159839.66,260954.28,674.04,4.34
+3B. Mid-Tier Export Market (YoY Pullback — Stabilize),4,"Sweden, Denmark, Channel Islands, Austria",235,57,358831,218069.17,8455.0,209614.17,1.11,127543.3,77598.89,927.95,3.88
+4. Weak / Opportunistic Long-Tail Market (<£20k),24,"Greece, Hong Kong, Singapore, Israel, Unspecified, Poland, United Arab Emirates, USA, Iceland, Lithuania, Malta, Canada, RSA, Thailand, Bahrain, Lebanon, Brazil, Bermuda, European Community, Korea, Czech Republic, West Indies, Saudi Arabia, Nigeria",183,58,75768,133082.3,4203.22,128879.08,0.68,66383.43,61180.39,727.23,3.16

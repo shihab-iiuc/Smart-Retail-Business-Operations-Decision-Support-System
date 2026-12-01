@@ -1,0 +1,58 @@
+{
+  "github_owner": "shihab-iiuc",
+  "github_profile_url": "https://github.com/shihab-iiuc",
+  "author_name": "Md. Shihab Uddin Chy.",
+  "recommended_repo_name": "Smart-Retail-Business-Operations-Decision-Support-System",
+  "total_tracked_files": 155,
+  "total_tracked_size_mb": 214.71,
+  "files_over_50mb_count": 0,
+  "files_over_100mb_count": 0,
+  "folder_file_counts": {
+    "(root)": 3,
+    "data": 52,
+    "documentation": 43,
+    "excel": 1,
+    "powerbi": 7,
+    "python": 31,
+    "screenshots": 10,
+    "sql": 8
+  },
+  "packaged_large_datasets": {
+    "data/raw/online_retail_II_combined_raw.csv": [
+      {
+        "archive_file": "data/raw/online_retail_II_combined_raw.csv.github_archive.zip",
+        "size_mb": 15.11
+      }
+    ],
+    "data/processed/clean_retail_transactions.csv": [
+      {
+        "archive_file": "data/processed/clean_retail_transactions.csv.github_archive.zip",
+        "size_mb": 34.2
+      }
+    ],
+    "data/processed/audit_classified_transactions.csv": [
+      {
+        "archive_file": "data/processed/audit_classified_transactions.csv.github_archive.zip",
+        "size_mb": 31.9
+      }
+    ],
+    "data/processed/srob_dss.sqlite": [
+      {
+        "archive_file": "data/processed/srob_dss.sqlite.github_archive.zip",
+        "size_mb": 38.04
+      }
+    ],
+    "data/processed/sql_tables/Sales.csv": [
+      {
+        "archive_file": "data/processed/sql_tables/Sales.csv.github_archive.zip",
+        "size_mb": 11.26
+      }
+    ],
+    "powerbi/star_schema/FactSales.csv": [
+      {
+        "archive_file": "powerbi/star_schema/FactSales.csv.github_archive.zip",
+        "size_mb": 11.98
+      }
+    ]
+  }
+}

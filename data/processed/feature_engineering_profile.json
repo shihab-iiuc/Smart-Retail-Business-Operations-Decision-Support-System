@@ -1,0 +1,351 @@
+{
+  "total_commercial_rows": 1021254,
+  "total_columns_after_engineering": 40,
+  "engineered_columns": [
+    "Invoice",
+    "StockCode",
+    "Description",
+    "Quantity",
+    "InvoiceDate",
+    "UnitPrice",
+    "Customer ID",
+    "Country",
+    "Source_Sheet",
+    "Raw_StockCode",
+    "CanonicalStockCode",
+    "StockCode_Category",
+    "Is_Merchandise",
+    "Raw_Description",
+    "Was_Description_Missing",
+    "CanonicalDescription",
+    "InvoiceStatus",
+    "Customer_ID",
+    "CustomerType",
+    "Analytics_Scope",
+    "TransactionType",
+    "Revenue",
+    "Gross_Revenue",
+    "Cancelled_Revenue",
+    "InvoiceDateKey",
+    "Year",
+    "Quarter",
+    "QuarterLabel",
+    "YearQuarter",
+    "Month",
+    "MonthName",
+    "YearMonth",
+    "Week",
+    "Day",
+    "DayOfWeek",
+    "DayName",
+    "IsWeekend",
+    "Hour",
+    "TimeOfDaySlot",
+    "CustomerLoyaltyType"
+  ],
+  "by_year": [
+    {
+      "Year": 2009,
+      "Rows": 44302,
+      "Unique_Invoices": 2045,
+      "Gross_Revenue": 797901.16,
+      "Cancelled_Revenue": 19558.08,
+      "Net_Revenue": 778343.08
+    },
+    {
+      "Year": 2010,
+      "Rows": 487262,
+      "Unique_Invoices": 23532,
+      "Gross_Revenue": 9374379.5,
+      "Cancelled_Revenue": 238514.59,
+      "Net_Revenue": 9135864.91
+    },
+    {
+      "Year": 2011,
+      "Rows": 489690,
+      "Unique_Invoices": 21344,
+      "Gross_Revenue": 9471580.96,
+      "Cancelled_Revenue": 458353.3,
+      "Net_Revenue": 9013227.66
+    }
+  ],
+  "by_quarter": [
+    {
+      "YearQuarter": "2009-Q4",
+      "Rows": 44302,
+      "Unique_Invoices": 2045,
+      "Net_Revenue": 778343.08
+    },
+    {
+      "YearQuarter": "2010-Q1",
+      "Rows": 99535,
+      "Unique_Invoices": 4696,
+      "Net_Revenue": 1882268.15
+    },
+    {
+      "YearQuarter": "2010-Q2",
+      "Rows": 106352,
+      "Unique_Invoices": 5499,
+      "Net_Revenue": 1912861.14
+    },
+    {
+      "YearQuarter": "2010-Q3",
+      "Rows": 106289,
+      "Unique_Invoices": 5573,
+      "Net_Revenue": 2119058.41
+    },
+    {
+      "YearQuarter": "2010-Q4",
+      "Rows": 175086,
+      "Unique_Invoices": 7764,
+      "Net_Revenue": 3221677.21
+    },
+    {
+      "YearQuarter": "2011-Q1",
+      "Rows": 97675,
+      "Unique_Invoices": 4333,
+      "Net_Revenue": 1757648.75
+    },
+    {
+      "YearQuarter": "2011-Q2",
+      "Rows": 101741,
+      "Unique_Invoices": 5214,
+      "Net_Revenue": 1936911.84
+    },
+    {
+      "YearQuarter": "2011-Q3",
+      "Rows": 123008,
+      "Unique_Invoices": 5384,
+      "Net_Revenue": 2389441.75
+    },
+    {
+      "YearQuarter": "2011-Q4",
+      "Rows": 167266,
+      "Unique_Invoices": 6413,
+      "Net_Revenue": 2929225.32
+    }
+  ],
+  "by_day_of_week": [
+    {
+      "DayOfWeek": 1,
+      "DayName": "Monday",
+      "Rows": 181504,
+      "Unique_Invoices": 7394,
+      "Net_Revenue": 3316715.84
+    },
+    {
+      "DayOfWeek": 2,
+      "DayName": "Tuesday",
+      "Rows": 189380,
+      "Unique_Invoices": 8743,
+      "Net_Revenue": 3694296.51
+    },
+    {
+      "DayOfWeek": 3,
+      "DayName": "Wednesday",
+      "Rows": 175429,
+      "Unique_Invoices": 8436,
+      "Net_Revenue": 3301275.3
+    },
+    {
+      "DayOfWeek": 4,
+      "DayName": "Thursday",
+      "Rows": 193939,
+      "Unique_Invoices": 9984,
+      "Net_Revenue": 3905502.39
+    },
+    {
+      "DayOfWeek": 5,
+      "DayName": "Friday",
+      "Rows": 147925,
+      "Unique_Invoices": 7110,
+      "Net_Revenue": 2932095.02
+    },
+    {
+      "DayOfWeek": 6,
+      "DayName": "Saturday",
+      "Rows": 400,
+      "Unique_Invoices": 30,
+      "Net_Revenue": 9803.05
+    },
+    {
+      "DayOfWeek": 7,
+      "DayName": "Sunday",
+      "Rows": 132677,
+      "Unique_Invoices": 5224,
+      "Net_Revenue": 1767747.54
+    }
+  ],
+  "by_hour": [
+    {
+      "Hour": 6,
+      "TimeOfDaySlot": "Morning (06:00-11:59)",
+      "Rows": 39,
+      "Unique_Invoices": 20,
+      "Net_Revenue": -281.35
+    },
+    {
+      "Hour": 7,
+      "TimeOfDaySlot": "Morning (06:00-11:59)",
+      "Rows": 1110,
+      "Unique_Invoices": 109,
+      "Net_Revenue": 72738.22
+    },
+    {
+      "Hour": 8,
+      "TimeOfDaySlot": "Morning (06:00-11:59)",
+      "Rows": 15718,
+      "Unique_Invoices": 1136,
+      "Net_Revenue": 513902.73
+    },
+    {
+      "Hour": 9,
+      "TimeOfDaySlot": "Morning (06:00-11:59)",
+      "Rows": 66362,
+      "Unique_Invoices": 3154,
+      "Net_Revenue": 1506859.16
+    },
+    {
+      "Hour": 10,
+      "TimeOfDaySlot": "Morning (06:00-11:59)",
+      "Rows": 89643,
+      "Unique_Invoices": 5349,
+      "Net_Revenue": 2361908.68
+    },
+    {
+      "Hour": 11,
+      "TimeOfDaySlot": "Morning (06:00-11:59)",
+      "Rows": 116106,
+      "Unique_Invoices": 5829,
+      "Net_Revenue": 2353189.46
+    },
+    {
+      "Hour": 12,
+      "TimeOfDaySlot": "Afternoon (12:00-16:59)",
+      "Rows": 152832,
+      "Unique_Invoices": 7263,
+      "Net_Revenue": 2742044.53
+    },
+    {
+      "Hour": 13,
+      "TimeOfDaySlot": "Afternoon (12:00-16:59)",
+      "Rows": 144373,
+      "Unique_Invoices": 6509,
+      "Net_Revenue": 2410573.28
+    },
+    {
+      "Hour": 14,
+      "TimeOfDaySlot": "Afternoon (12:00-16:59)",
+      "Rows": 134113,
+      "Unique_Invoices": 5719,
+      "Net_Revenue": 2175220.64
+    },
+    {
+      "Hour": 15,
+      "TimeOfDaySlot": "Afternoon (12:00-16:59)",
+      "Rows": 129076,
+      "Unique_Invoices": 5185,
+      "Net_Revenue": 2186729.49
+    },
+    {
+      "Hour": 16,
+      "TimeOfDaySlot": "Afternoon (12:00-16:59)",
+      "Rows": 89847,
+      "Unique_Invoices": 3347,
+      "Net_Revenue": 1419269.16
+    },
+    {
+      "Hour": 17,
+      "TimeOfDaySlot": "Evening (17:00-21:00)",
+      "Rows": 55312,
+      "Unique_Invoices": 1940,
+      "Net_Revenue": 782486.32
+    },
+    {
+      "Hour": 18,
+      "TimeOfDaySlot": "Evening (17:00-21:00)",
+      "Rows": 16004,
+      "Unique_Invoices": 709,
+      "Net_Revenue": 248743.51
+    },
+    {
+      "Hour": 19,
+      "TimeOfDaySlot": "Evening (17:00-21:00)",
+      "Rows": 8672,
+      "Unique_Invoices": 552,
+      "Net_Revenue": 118811.33
+    },
+    {
+      "Hour": 20,
+      "TimeOfDaySlot": "Evening (17:00-21:00)",
+      "Rows": 2046,
+      "Unique_Invoices": 100,
+      "Net_Revenue": 35245.44
+    },
+    {
+      "Hour": 21,
+      "TimeOfDaySlot": "Evening (17:00-21:00)",
+      "Rows": 1,
+      "Unique_Invoices": 1,
+      "Net_Revenue": -4.95
+    }
+  ],
+  "by_invoice_status": [
+    {
+      "InvoiceStatus": "Cancelled",
+      "Rows": 17914,
+      "Unique_Invoices": 7405,
+      "Total_Units": -467739,
+      "Total_Revenue": -716425.97
+    },
+    {
+      "InvoiceStatus": "Completed",
+      "Rows": 1003340,
+      "Unique_Invoices": 39516,
+      "Total_Units": 11188044,
+      "Total_Revenue": 19643861.62
+    }
+  ],
+  "by_customer_type": [
+    {
+      "CustomerType": "Guest",
+      "CustomerLoyaltyType": "Guest",
+      "Rows": 227089,
+      "Unique_Customers": 0,
+      "Unique_Invoices": 3045,
+      "Gross_Revenue": 2575278.9,
+      "Cancelled_Revenue": 6472.54,
+      "Net_Revenue": 2568806.36
+    },
+    {
+      "CustomerType": "Registered",
+      "CustomerLoyaltyType": "One-Time",
+      "Rows": 35518,
+      "Unique_Customers": 1618,
+      "Unique_Invoices": 1854,
+      "Gross_Revenue": 555999.97,
+      "Cancelled_Revenue": 13372.17,
+      "Net_Revenue": 542627.8
+    },
+    {
+      "CustomerType": "Registered",
+      "CustomerLoyaltyType": "Repeat",
+      "Rows": 758560,
+      "Unique_Customers": 4234,
+      "Unique_Invoices": 41997,
+      "Gross_Revenue": 16512582.75,
+      "Cancelled_Revenue": 695175.13,
+      "Net_Revenue": 15817407.62
+    },
+    {
+      "CustomerType": "Registered",
+      "CustomerLoyaltyType": "Return-Only",
+      "Rows": 87,
+      "Unique_Customers": 23,
+      "Unique_Invoices": 25,
+      "Gross_Revenue": 0.0,
+      "Cancelled_Revenue": 1406.13,
+      "Net_Revenue": -1406.13
+    }
+  ]
+}

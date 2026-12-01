@@ -1,0 +1,147 @@
+{
+  "generated_in_seconds": 7.1,
+  "headline_kpis": [
+    {
+      "KPI_ID": "KPI-01",
+      "KPI_Name": "Total Revenue (Net Realized Merchandise Revenue)",
+      "Empirical_Value": "\u00a318,927,435.65",
+      "Raw_Numeric_Value": 18927435.65,
+      "Formula": "Net Revenue = Gross Completed Merchandise Revenue - |Cancelled Merchandise Revenue|",
+      "Business_Meaning": "Measures actual top-line merchandise revenue retained by the business after deducting customer order cancellations/returns.",
+      "Assumed_Target_Benchmark": "\u00a318,000,000.00 (Proposed / Assumed 2-Year Portfolio Target)",
+      "Status_vs_Assumed_Target": "ON TARGET (+5.15% vs assumed target)",
+      "Data_Source": "Sales Fact Table (is_merchandise=1, analytics_scope IN ('Sales','Returns'))"
+    },
+    {
+      "KPI_ID": "KPI-01B",
+      "KPI_Name": "Total Gross Merchandise Revenue (Before Cancellations)",
+      "Empirical_Value": "\u00a319,643,861.62",
+      "Raw_Numeric_Value": 19643861.62,
+      "Formula": "Gross Revenue = SUM(Quantity * UnitPrice) WHERE InvoiceStatus = 'Completed' AND Is_Merchandise = 1",
+      "Business_Meaning": "Measures total commercial customer demand generated before order cancellations and returns.",
+      "Assumed_Target_Benchmark": "\u00a319,000,000.00 (Proposed / Assumed 2-Year Demand Target)",
+      "Status_vs_Assumed_Target": "ON TARGET (+3.39% vs assumed target)",
+      "Data_Source": "Sales Fact Table (InvoiceStatus='Completed', is_merchandise=1)"
+    },
+    {
+      "KPI_ID": "KPI-02",
+      "KPI_Name": "Total Orders (Completed Commercial Merchandise Orders)",
+      "Empirical_Value": "39,516 orders (out of 46,921 total commercial invoices)",
+      "Raw_Numeric_Value": 39516,
+      "Formula": "Total Completed Orders = COUNT(DISTINCT Invoice) WHERE InvoiceStatus = 'Completed' AND Is_Merchandise = 1",
+      "Business_Meaning": "Total volume of fulfilled customer checkout batches processed by warehouse and billing operations.",
+      "Assumed_Target_Benchmark": "38,000 Completed Orders (Proposed / Assumed 2-Year Target)",
+      "Status_vs_Assumed_Target": "ON TARGET (39,516 completed; 7,405 cancelled)",
+      "Data_Source": "Invoices / Sales Table (InvoiceStatus='Completed', is_merchandise=1)"
+    },
+    {
+      "KPI_ID": "KPI-03",
+      "KPI_Name": "Total Customers (Active Registered Buyers)",
+      "Empirical_Value": "5,852 active buyers (5,875 total in commercial layer; 5,942 in raw DB)",
+      "Raw_Numeric_Value": 5852,
+      "Formula": "Total Active Registered Customers = COUNT(DISTINCT Customer_ID) WHERE Customer_ID > 0 AND InvoiceStatus = 'Completed'",
+      "Business_Meaning": "Size of the identifiable registered B2B/B2C customer base placing completed merchandise orders (excludes Guest ID=0 per BR-05).",
+      "Assumed_Target_Benchmark": "5,500 Active Registered Buyers (Proposed / Assumed Target)",
+      "Status_vs_Assumed_Target": "ON TARGET (+6.40% vs assumed target)",
+      "Data_Source": "Customers Dimension Table (customer_id > 0, total_completed_orders >= 1)"
+    },
+    {
+      "KPI_ID": "KPI-04",
+      "KPI_Name": "Total Products (Active Merchandise Catalog SKUs)",
+      "Empirical_Value": "4,738 active merchandise SKUs (4,705 with positive net revenue; 5,131 total canonical codes)",
+      "Raw_Numeric_Value": 4738,
+      "Formula": "Total Merchandise Products = COUNT(DISTINCT CanonicalStockCode) WHERE Is_Merchandise = 1",
+      "Business_Meaning": "Breadth of physical retail giftware product catalog actively transacted during the operating window.",
+      "Assumed_Target_Benchmark": "4,500 Active SKUs with >=80% revenue from top 25% SKUs (Proposed / Assumed)",
+      "Status_vs_Assumed_Target": "ACTIVE CATALOG (22.04% Class A SKUs drive 79.99% revenue)",
+      "Data_Source": "Products Dimension & Sales Fact Table (is_merchandise=1)"
+    },
+    {
+      "KPI_ID": "KPI-05",
+      "KPI_Name": "Total Units Sold (Net & Gross Physical Merchandise Volume)",
+      "Empirical_Value": "10,720,305 net units (11,188,044 gross units sold; 467,739 cancelled units)",
+      "Raw_Numeric_Value": 10720305,
+      "Formula": "Net Units Sold = SUM(Quantity) WHERE Is_Merchandise = 1 AND Analytics_Scope IN ('Sales','Returns')",
+      "Business_Meaning": "Measures physical item throughput picked, packed, and shipped by warehouse operations.",
+      "Assumed_Target_Benchmark": "10,000,000 Net Units (Proposed / Assumed 2-Year Volume Target)",
+      "Status_vs_Assumed_Target": "ON TARGET (10.72M net units; 11.19M gross units)",
+      "Data_Source": "Sales Fact Table (is_merchandise=1)"
+    },
+    {
+      "KPI_ID": "KPI-06",
+      "KPI_Name": "Average Order Value (AOV \u2014 Gross & Net Realized)",
+      "Empirical_Value": "\u00a3497.11 Gross AOV | \u00a3478.98 Net Realized AOV (283.1 avg units/order)",
+      "Raw_Numeric_Value": 497.11,
+      "Formula": "Gross AOV = Gross Completed Revenue / Completed Orders | Net AOV = Net Revenue / Completed Orders",
+      "Business_Meaning": "Measures average monetary basket size per completed order; critical driver of fulfillment margin efficiency.",
+      "Assumed_Target_Benchmark": "\u00a3480.00 Gross AOV / \u00a3465.00 Net AOV (Proposed / Assumed B2B/B2C Blended Target)",
+      "Status_vs_Assumed_Target": "ON TARGET (Gross AOV grew +8.82% from \u00a3477.63 in 2010 to \u00a3519.76 in 2011)",
+      "Data_Source": "Sales & Invoices Tables (KPI-01B / KPI-02)"
+    },
+    {
+      "KPI_ID": "KPI-07",
+      "KPI_Name": "Revenue Growth % (MoM, QoQ & Comparable YoY Growth)",
+      "Empirical_Value": "+2.33% Comparable Jan-Nov YoY Net Growth (+1.04% Full-Year Gross YoY; +5.98% Avg Monthly MoM)",
+      "Raw_Numeric_Value": 2.33,
+      "Formula": "Growth % = ((Current Period Revenue - Prior Period Revenue) / Prior Period Revenue) * 100",
+      "Business_Meaning": "Tracks commercial expansion velocity across months (MoM), quarters (QoQ), and comparable annual windows (YoY).",
+      "Assumed_Target_Benchmark": "+5.00% Annual YoY Growth / +2.00% Avg Monthly MoM (Proposed / Assumed Target)",
+      "Status_vs_Assumed_Target": "MODERATE / MIXED (Q3 2011 grew +12.76% YoY, but 2011 cancellations dragged full-year Net by -1.34%)",
+      "Data_Source": "Sales + Date Dimension (kpi_monthly_series.csv & kpi_quarterly_series.csv)"
+    },
+    {
+      "KPI_ID": "KPI-08",
+      "KPI_Name": "Customer Retention % (Annual 2010 -> 2011 Cohort Retention)",
+      "Empirical_Value": "63.16% (2,656 of 4,205 active 2010 buyers returned in 2011)",
+      "Raw_Numeric_Value": 63.16,
+      "Formula": "Annual Customer Retention % = (Customers Active in Both 2010 and 2011 / Total Active Customers in 2010) * 100",
+      "Business_Meaning": "Measures year-over-year buyer loyalty and quantifies annual customer churn (36.84% churned after 2010).",
+      "Assumed_Target_Benchmark": "60.00% Annual B2B/B2C Retention Benchmark (Proposed / Assumed Target)",
+      "Status_vs_Assumed_Target": "ON TARGET (63.16% achieved; target 70% via At-Risk RFM outreach)",
+      "Data_Source": "Sales + Date Cohort Intersection (SQL Q17)"
+    },
+    {
+      "KPI_ID": "KPI-09",
+      "KPI_Name": "Repeat Customer % (Buyer Count Share & Revenue Concentration)",
+      "Empirical_Value": "72.35% of registered buyers (4,234 / 5,852) driving 83.57% of Total Company Net Revenue",
+      "Raw_Numeric_Value": 72.35,
+      "Formula": "Repeat Customer % = (Registered Customers with >=2 Completed Orders / Total Active Registered Buyers) * 100",
+      "Business_Meaning": "Measures conversion from first-time buyers to repeat accounts; repeat buyers generate \u00a315.82M (96.68% of registered net sales).",
+      "Assumed_Target_Benchmark": "65.00% Repeat Buyer Ratio (Proposed / Assumed Target)",
+      "Status_vs_Assumed_Target": "STRONG LOYALTY (+7.35 percentage points above assumed benchmark)",
+      "Data_Source": "Customers Dimension Table (customer_loyalty_type = 'Repeat')"
+    },
+    {
+      "KPI_ID": "KPI-10",
+      "KPI_Name": "Cancellation Rate (Revenue Loss % & Invoice Count %)",
+      "Empirical_Value": "3.65% Revenue Cancellation Loss (\u00a3716,425.97 / \u00a319,643,861.62) | 15.78% Invoice Cancellation Rate (7,405 / 46,921)",
+      "Raw_Numeric_Value": 3.65,
+      "Formula": "Revenue Cancellation Rate % = (|Cancelled Revenue| / Gross Completed Revenue) * 100 | Invoice Rate % = (Cancelled Invoices / Total Commercial Invoices) * 100",
+      "Business_Meaning": "Quantifies commercial revenue leakage and operational order fulfillment friction from cancelled/returned orders ('C' invoices).",
+      "Assumed_Target_Benchmark": "<= 3.00% Revenue Cancellation Loss / <= 15.00% Invoice Rate (Proposed / Assumed Target)",
+      "Status_vs_Assumed_Target": "WATCH / ACTION REQUIRED (Spiked from 2.54% in 2010 to 4.84% in 2011; 7.59% in 2011-Q4)",
+      "Data_Source": "Sales & Invoices Tables (InvoiceStatus='Cancelled', is_merchandise=1)"
+    },
+    {
+      "KPI_ID": "KPI-11",
+      "KPI_Name": "Average Revenue per Customer (Registered Buyer Lifetime Value)",
+      "Empirical_Value": "\u00a32,795.39 Net Revenue per Buyer (\u00a32,916.71 Gross per Buyer across 5,852 active buyers)",
+      "Raw_Numeric_Value": 2795.39,
+      "Formula": "Avg Net Revenue per Registered Customer = Total Registered Customer Net Revenue (\u00a316,360,035.42) / Active Registered Buyers (5,852)",
+      "Business_Meaning": "Measures average 2-year monetary value generated per registered account (strictly excluding Guest ID=0 per Two-Tier Rule BR-05).",
+      "Assumed_Target_Benchmark": "\u00a32,500.00 Net Revenue per Registered Customer (Proposed / Assumed 2-Year Target)",
+      "Status_vs_Assumed_Target": "ON TARGET (+11.83% vs assumed benchmark; VIP segment averages \u00a38,597.69)",
+      "Data_Source": "Customers & Sales Tables (WHERE customer_id > 0 AND is_merchandise = 1)"
+    }
+  ],
+  "annual_breakdown": {
+    "2010_jan_nov_net_rev_gbp": 8377774.41,
+    "2011_jan_nov_net_rev_gbp": 8572828.1,
+    "comparable_jan_nov_yoy_net_growth_pct": 2.33,
+    "2010_full_gross_rev_gbp": 9374379.5,
+    "2011_full_gross_rev_gbp": 9471580.96,
+    "full_year_gross_yoy_growth_pct": 1.04,
+    "guest_net_revenue_gbp": 2568806.36,
+    "registered_net_revenue_gbp": 16358629.29
+  }
+}

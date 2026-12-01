@@ -1,0 +1,44 @@
+country_id,country_name,is_domestic_uk,region_group
+1,United Kingdom,1,UK Domestic
+2,Australia,0,Asia-Pacific
+3,Austria,0,Europe
+4,Bahrain,0,Middle East & Africa
+5,Belgium,0,Europe
+6,Bermuda,0,Americas
+7,Brazil,0,Americas
+8,Canada,0,Americas
+9,Channel Islands,0,Europe
+10,Cyprus,0,Europe
+11,Czech Republic,0,Europe
+12,Denmark,0,Europe
+13,EIRE,0,Europe
+14,European Community,0,Europe
+15,Finland,0,Europe
+16,France,0,Europe
+17,Germany,0,Europe
+18,Greece,0,Europe
+19,Hong Kong,0,Asia-Pacific
+20,Iceland,0,Europe
+21,Israel,0,Middle East & Africa
+22,Italy,0,Europe
+23,Japan,0,Asia-Pacific
+24,Korea,0,Asia-Pacific
+25,Lebanon,0,Middle East & Africa
+26,Lithuania,0,Europe
+27,Malta,0,Europe
+28,Netherlands,0,Europe
+29,Nigeria,0,Middle East & Africa
+30,Norway,0,Europe
+31,Poland,0,Europe
+32,Portugal,0,Europe
+33,RSA,0,Middle East & Africa
+34,Saudi Arabia,0,Middle East & Africa
+35,Singapore,0,Asia-Pacific
+36,Spain,0,Europe
+37,Sweden,0,Europe
+38,Switzerland,0,Europe
+39,Thailand,0,Asia-Pacific
+40,USA,0,Americas
+41,United Arab Emirates,0,Middle East & Africa
+42,Unspecified,0,Unspecified
+43,West Indies,0,Americas

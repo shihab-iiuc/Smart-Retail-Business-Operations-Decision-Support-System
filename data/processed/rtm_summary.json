@@ -1,0 +1,32 @@
+{
+  "total_requirements": 30,
+  "functional": 20,
+  "non_functional": 10,
+  "status_counts": {
+    "VERIFIED": 29,
+    "VERIFIED (CONDITIONAL)": 1
+  },
+  "test_coverage_pct": 100.0,
+  "user_stories_traced": 15,
+  "user_story_ids": [
+    "US-001",
+    "US-002",
+    "US-003",
+    "US-004",
+    "US-005",
+    "US-006",
+    "US-007",
+    "US-008",
+    "US-009",
+    "US-010",
+    "US-011",
+    "US-012",
+    "US-013",
+    "US-014",
+    "US-015"
+  ],
+  "total_uat_cases": 29,
+  "orphan_tests_not_linked_to_baseline": [
+    "UAT-029"
+  ]
+}
